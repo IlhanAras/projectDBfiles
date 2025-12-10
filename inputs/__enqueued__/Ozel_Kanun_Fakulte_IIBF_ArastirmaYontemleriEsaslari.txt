@@ -1,0 +1,18 @@
+[METADATA]
+layer: faculty-law
+university: Hacettepe Üniversitesi
+faculty: İktisadi ve İdari Bilimler Fakültesi
+parent: Üniversite_Akademik_Standartlar
+law_title: Fakülte Araştırma Yöntemleri ve Etik Esasları
+version: 2023-Rev3
+
+[CONTENT]
+Bu belge, İİBF bünyesindeki araştırma faaliyetlerinin yöntem ve etik kurallarını belirler.
+
+Temel ilkeler:
+- Fakülte bünyesindeki tüm araştırmalar Etik Kurul onayına tabidir.
+- Ekonometrik çalışma yapan araştırmacılar veri kaynaklarını şeffaf şekilde belirtmek zorundadır.
+- Anket çalışmalarında katılımcı aydınlatma yükümlülüğü zorunludur.
+- Öğrenci lisans tezlerinde açık veri kullanımı teşvik edilir.
+
+Bu düzenleme fakültenin araştırma çıktılarında standartlaşmayı ve denetlenebilirliği sağlar.

@@ -1,0 +1,17 @@
+[METADATA]
+layer: university-law
+university: Hacettepe Üniversitesi
+parent: YÖK_Kalite_Güvencesi_Yönergesi
+law_title: Hacettepe Kurumsal Kalite Güvence Çerçevesi
+version: 2022-Rev1
+
+[CONTENT]
+Bu belge, Hacettepe Üniversitesi iç kalite güvence süreçlerini tanımlar.
+
+Ana noktalar:
+- Eğitim programlarının dönemlik değerlendirilmesi zorunludur.
+- Fakülteler kalite komisyonu bulundurmakla yükümlüdür.
+- Öğrenci geri bildirim raporları yılda iki kere toplanır.
+- Program çıktıları, YÖKAK standartlarıyla senkronize edilir.
+
+Belge, tüm akademik ve idari birimlerde kalite döngüsünün sürdürülebilirliğini garanti altına alır.

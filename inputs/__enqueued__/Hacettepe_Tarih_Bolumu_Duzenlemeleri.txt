@@ -1,0 +1,16 @@
+=== METADATA ===
+doc_id: HACETTEPE-EDB-HIST-302
+title: Tarih Bölümü Akademik Esasları
+level: 4
+path: ANAYASA/YOK/HACETTEPE/FAKULTE-EDEBIYAT/BOLUM-TARIH
+jurisdiction: hacettepe
+effective_date: 2023-04-03
+section_type: bölüm_kuralları
+priority: 3
+source: tarih_bolumu_kurulu_2023
+parent_id: HACETTEPE-EDB-300
+keywords: arşiv çalışmaları, dönem ödevi, kaynak gösterme kuralları
+================
+
+Tarih Bölümü öğrencileri dönem ödevlerinde özgün kaynak gösterme tekniklerini
+kullanmalıdır. Arşiv çalışmalarında üniversitenin bilimsel etik ilkeleri geçerlidir.

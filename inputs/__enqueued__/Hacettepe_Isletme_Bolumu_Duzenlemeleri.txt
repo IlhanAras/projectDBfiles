@@ -1,0 +1,17 @@
+=== METADATA ===
+doc_id: HACETTEPE-IIBF-BUS-011
+title: İşletme Bölümü Akademik Kuralları
+level: 4
+path: ANAYASA/YOK/HACETTEPE/FAKULTE-IIBF/BOLUM-ISLETME
+jurisdiction: hacettepe
+effective_date: 2023-03-22
+section_type: bölüm_kuralları
+priority: 3
+source: isletme_bolumu_kurulu_2023
+parent_id: HACETTEPE-IIBF-001
+keywords: proje sunumları, grup çalışmaları, ders geçme ölçütleri
+================
+
+İşletme Bölümü, dönem içi grup projelerinin notlandırılmasında bireysel katkı
+değerlendirmesini zorunlu tutmaktadır. Öğrenciler, dönem sonunda proje
+sunumu yapmakla yükümlüdür.

@@ -1,0 +1,26 @@
+=== METADATA ===
+doc_id: HACETTEPE-MF-003
+title: Mühendislik Fakültesi Öğretim ve Yapılanma Yönergesi
+level: 3
+path: ANAYASA/YOK/HACETTEPE/FAKULTE-MUHENDISLIK
+jurisdiction: hacettepe
+effective_date: 2023-02-15
+section_type: yönerge
+priority: 5
+source: hacettepe_muhendislik_fakultesi_kurul_2023
+parent_id: HACETTEPE-010
+keywords: kurullar, laboratuvar, bölüm açma ölçütleri, akademik süreçler
+================
+
+Hacettepe Üniversitesi Mühendislik Fakültesi, alt birimlerinin akademik
+işleyişini düzenleyen bu yönergeyi yürürlüğe koymuştur.
+
+Bölümlerin:
+- ders planı güncellemelerini yılda en az bir kez Fakülte Kuruluna sunması,
+- akreditasyon süreci için yıllık öz-değerlendirme raporu hazırlaması,
+- laboratuvarların güvenlik ve bakım standartlarına uygun denetim raporu
+düzenlemesi zorunludur.
+
+Yeni bölüm açılış taleplerinde asgari olarak 5 tam zamanlı öğretim üyesi
+bulunması, önerilen ders planının YÖK standartlarına uygun olması ve fakülte
+bünyesinde gerekli alt yapı kapasitesinin sağlanması gerekir.

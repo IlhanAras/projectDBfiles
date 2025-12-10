@@ -1,0 +1,16 @@
+=== METADATA ===
+doc_id: HACETTEPE-EDB-PSY-301
+title: Psikoloji Bölümü İç Düzenleme Metni
+level: 4
+path: ANAYASA/YOK/HACETTEPE/FAKULTE-EDEBIYAT/BOLUM-PSIKOLOJI
+jurisdiction: hacettepe
+effective_date: 2023-04-01
+section_type: bölüm_kuralları
+priority: 3
+source: psikoloji_bolumu_kurulu_2023
+parent_id: HACETTEPE-EDB-300
+keywords: araştırma yöntemleri, etik izin, laboratuvar çalışmaları
+================
+
+Psikoloji Bölümü öğrencileri araştırma projeleri için etik kurul onayı almakla
+yükümlüdür. Deneysel çalışmalar yalnızca bölüm laboratuvarlarında yürütülür.

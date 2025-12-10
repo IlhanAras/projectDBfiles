@@ -1,0 +1,23 @@
+=== METADATA ===
+doc_id: HACETTEPE-010
+title: Hacettepe Üniversitesi Akademik Yapılanma Genelgesi
+level: 2
+path: ANAYASA/YOK/HACETTEPE
+jurisdiction: hacettepe
+effective_date: 2022-09-01
+section_type: genelge
+priority: 7
+source: hacettepe_rektorluk_genelge_2022
+parent_id: YOK-001
+keywords: akademik takvim, program düzenleme, kalite güvence, kurul kararları
+================
+
+Hacettepe Üniversitesi, YÖK tarafından belirlenen yükseköğretim esaslarına
+uygun olarak fakültelerin ve bölümlerin akademik işleyişini düzenler.
+
+Tüm fakülteler, açacakları yeni program veya ders planı değişikliklerinde,
+üniversitenin kalite güvence komisyonuna yıllık rapor sunmakla yükümlüdür.
+
+2023 yılı itibarıyla her akademik birim için "Akademik Değerlendirme ve İzleme
+Kurulu" kurulmuş olup, tüm program çıktılarının yıllık periyotta ölçülmesi
+zorunlu hale getirilmiştir.

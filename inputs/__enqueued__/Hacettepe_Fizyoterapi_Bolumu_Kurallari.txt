@@ -1,0 +1,17 @@
+=== METADATA ===
+doc_id: HACETTEPE-SBF-FTR-201
+title: Fizyoterapi ve Rehabilitasyon Bölümü İç İşleyiş Kuralları
+level: 4
+path: ANAYASA/YOK/HACETTEPE/FAKULTE-SAGLIK/BOLUM-FIZYOTERAPI
+jurisdiction: hacettepe
+effective_date: 2023-02-10
+section_type: bölüm_kuralları
+priority: 3
+source: ftr_bolumu_kurulu_2023
+parent_id: HACETTEPE-SBF-100
+keywords: klinik uygulama, hasta güvenliği, ders devam şartı
+================
+
+Fizyoterapi Bölümü öğrencileri, klinik uygulamalara başlamadan önce hasta
+güvenliği eğitimi almak zorundadır. Uygulama derslerinde devam zorunluluğu
+%80’dir.

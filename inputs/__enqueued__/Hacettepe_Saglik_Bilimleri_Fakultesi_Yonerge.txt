@@ -1,0 +1,17 @@
+=== METADATA ===
+doc_id: HACETTEPE-SBF-100
+title: Sağlık Bilimleri Fakültesi Akademik Esaslar Yönergesi
+level: 3
+path: ANAYASA/YOK/HACETTEPE/FAKULTE-SAGLIK
+jurisdiction: hacettepe
+effective_date: 2022-11-14
+section_type: yönerge
+priority: 5
+source: saglik_bilimleri_fakultesi_kurul_2022
+parent_id: HACETTEPE-010
+keywords: klinik eğitim, uygulamalı dersler, staj esasları
+================
+
+Sağlık Bilimleri Fakültesi, klinik eğitim süreçlerini düzenleyen bu yönergeyi
+uygular. Tüm bölümlerin öğrencileri, dönem içinde uygulamalı derslerde
+yoklamaya tabidir.

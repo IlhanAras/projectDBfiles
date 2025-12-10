@@ -1,0 +1,18 @@
+[METADATA]
+layer: faculty-law
+university: Hacettepe Üniversitesi
+faculty: Mühendislik Fakültesi
+parent: Üniversite_Güvenlik_Yönergesi
+law_title: Laboratuvar Güvenliği ve Zorunlu Eğitim Esasları
+version: 2021-Rev2
+
+[CONTENT]
+Bu belge, mühendislik laboratuvarlarında uyulması gereken güvenlik protokollerini tanımlar.
+
+Başlıca hükümler:
+- Tüm öğrenciler “Zorunlu Temel Laboratuvar Güvenliği Eğitimi”ni almak zorundadır.
+- Kimyasal maddelerle çalışan bölümlerde yıllık risk analizi yapılır.
+- Laboratuvarlarda kişisel koruyucu ekipman kullanımı zorunludur.
+- Bölüm laboratuvar sorumluları, acil durum ekipmanlarının periyodik kontrolünden sorumludur.
+
+Bu belge, üniversitenin ana güvenlik yönergesinin mühendislik fakültesine uyarlanmış özel hükmüdür.

@@ -1,0 +1,19 @@
+[METADATA]
+layer: university-law
+university: Hacettepe Üniversitesi
+parent: Yükseköğretim Kurulu Kanunları
+law_title: 657 Akademik İstihdam Uygulama Esasları
+version: 2023-Rev2
+
+[CONTENT]
+Bu belge, Hacettepe Üniversitesi'nde 657 sayılı Devlet Memurları Kanunu’na bağlı olarak uygulanan
+“Akademik Personel İstihdam Esasları”nı açıklar.
+
+Ana hükümler:
+- Akademik personelin istihdamı sözleşmeli ve kadrolu pozisyonlar şeklinde tanımlanır.
+- Atama süreçlerinde YÖK çerçeve yönetmeliği esas alınır.
+- Üniversite bünyesindeki akademik birimlere yapılacak yeni atamalarda kontenjan,
+  üniversite senatosu ve rektörlük onayı ile belirlenir.
+
+Belge, üniversitenin genel personel politikasının Anayasa madde 130 ve YÖK çerçeve hükümleriyle
+uyumlu olmasını temin eder.

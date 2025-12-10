@@ -1,0 +1,23 @@
+=== METADATA ===
+doc_id: YOK-001
+title: Yükseköğretim Kurulu Temel İlke ve Düzenlemeleri
+level: 1
+path: ANAYASA/YOK
+jurisdiction: ulusal
+effective_date: 2020-07-01
+section_type: kurul_kararı
+priority: 10
+source: resmi_gazete_2020_07_01
+parent_id: ANAYASA-000
+keywords: yükseköğretim, kalite güvence, üniversite özerkliği
+================
+
+Yükseköğretim Kurulu, üniversitelerin akademik ve idari yapılanmalarına ilişkin
+temel ilkeleri belirler. Ülke genelindeki yükseköğretim kurumlarının program
+açma ve kapatma süreçleri, kalite güvence mekanizmaları ve akreditasyon
+çerçeveleri bu ilkelere göre düzenlenir.
+
+Kurul, tüm üniversitelerde bölüm açılabilmesi için gerekli minimum kadro,
+fiziksel altyapı ve öğretim planı standartlarını belirler. Bu standartlar,
+ilgili üniversite tarafından hazırlanacak yönetmeliklerde uyulması zorunlu
+esasları oluşturur.

@@ -1,0 +1,19 @@
+=== METADATA ===
+doc_id: HACETTEPE-IIBF-001
+title: İktisadi ve İdari Bilimler Fakültesi Akademik Yönergesi
+level: 3
+path: ANAYASA/YOK/HACETTEPE/FAKULTE-IIBF
+jurisdiction: hacettepe
+effective_date: 2023-01-10
+section_type: yönerge
+priority: 5
+source: iibf_fakulte_kurulu_2023
+parent_id: HACETTEPE-010
+keywords: fakülte kurulları, akademik işleyiş, ders planı, kalite yönetimi
+================
+
+İİBF bünyesindeki tüm bölümler, ders planlarını akademik yıl başında Fakülte
+Kuruluna sunmakla yükümlüdür. Fakülte, program çıktılarının ölçülmesi ve
+akreditasyon süreçlerinin yönetilmesi konusunda sorumludur.
+
+Öğrencilerin danışmanlık süreçleri fakülte yönergesine uygun şekilde yürütülür.

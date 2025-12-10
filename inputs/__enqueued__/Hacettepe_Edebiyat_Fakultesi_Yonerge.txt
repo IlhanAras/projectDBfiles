@@ -1,0 +1,16 @@
+=== METADATA ===
+doc_id: HACETTEPE-EDB-300
+title: Edebiyat Fakültesi Akademik Yönetmelik Esasları
+level: 3
+path: ANAYASA/YOK/HACETTEPE/FAKULTE-EDEBIYAT
+jurisdiction: hacettepe
+effective_date: 2023-01-25
+section_type: yönerge
+priority: 5
+source: edebiyat_fakultesi_kurulu_2023
+parent_id: HACETTEPE-010
+keywords: sosyal bilimler, lisans ders planı, öğrenci kuralları
+================
+
+Edebiyat Fakültesi, sosyal bilimlere yönelik temel akademik esasları belirler.
+Ders planlarının yıllık güncellenmesi, Fakülte Yönetim Kurulunun onayına tabidir.

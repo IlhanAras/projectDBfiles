@@ -1,0 +1,25 @@
+=== METADATA ===
+doc_id: HACETTEPE-MF-CS-101
+title: Bilgisayar Mühendisliği Bölümü İç Düzenlemeleri
+level: 4
+path: ANAYASA/YOK/HACETTEPE/FAKULTE-MUHENDISLIK/BOLUM-BILGISAYAR
+jurisdiction: hacettepe
+effective_date: 2023-03-01
+section_type: bölüm_kuralları
+priority: 3
+source: hacettepe_bilgisayar_bolumu_kurul_2023
+parent_id: HACETTEPE-MF-003
+keywords: proje dersleri, laboratuvar kuralları, akademik dürüstlük, sınav düzeni
+================
+
+Hacettepe Üniversitesi Bilgisayar Mühendisliği Bölümü öğrencileri, tüm proje
+ve uygulama derslerinde akademik dürüstlük kurallarına uygun hareket etmekle
+yükümlüdür.
+
+1. Bilgisayar laboratuvarlarında yetkisiz yazılım yüklenmesi ve ağ yapılandırması
+değişikliği yasaktır.
+2. Tüm bitirme projeleri jüri tarafından değerlendirilir ve süreç boyunca
+öğrencinin haftalık ilerleme raporu sunması zorunludur.
+3. Laboratuvar kullanım saatleri dışında sistem erişimi özel izin gerektirir.
+4. Zorunlu staj dersinin geçerli sayılması için öğrencinin en az 20 iş günü
+çalışmış olması ve kurum raporu sunması gerekir.

@@ -1,0 +1,16 @@
+=== METADATA ===
+doc_id: HACETTEPE-SBF-BD-202
+title: Beslenme ve Diyetetik Bölümü Akademik Kuralları
+level: 4
+path: ANAYASA/YOK/HACETTEPE/FAKULTE-SAGLIK/BOLUM-BESLENME
+jurisdiction: hacettepe
+effective_date: 2023-02-12
+section_type: bölüm_kuralları
+priority: 3
+source: beslenme_diyetetik_kurulu_2023
+parent_id: HACETTEPE-SBF-100
+keywords: laboratuvar hijyeni, uygulama dersleri, değerlendirme süreçleri
+================
+
+Beslenme ve Diyetetik Bölümü öğrencileri, laboratuvar derslerinde hijyen
+kurallarına uymakla yükümlüdür. Uygulama raporları dönem sonunda teslim edilir.

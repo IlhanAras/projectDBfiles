@@ -1,0 +1,17 @@
+=== METADATA ===
+doc_id: HACETTEPE-IIBF-ECON-010
+title: İktisat Bölümü İç Düzenleme Metni
+level: 4
+path: ANAYASA/YOK/HACETTEPE/FAKULTE-IIBF/BOLUM-IKTISAT
+jurisdiction: hacettepe
+effective_date: 2023-04-05
+section_type: bölüm_kuralları
+priority: 3
+source: iktisat_bolumu_kurulu_2023
+parent_id: HACETTEPE-IIBF-001
+keywords: sınav kuralları, seminer dersleri, mezuniyet koşulları
+================
+
+İktisat Bölümü öğrencileri, seminer dersi kapsamında dönem sonunda özgün bir
+araştırma makalesi hazırlamakla yükümlüdür. Ara sınavlar ve final sınavları,
+üniversitenin merkezi sınav yönetmeliğine uygun yürütülür.

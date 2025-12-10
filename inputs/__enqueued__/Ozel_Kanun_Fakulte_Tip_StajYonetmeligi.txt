@@ -1,0 +1,20 @@
+[METADATA]
+layer: faculty-law
+university: Hacettepe Üniversitesi
+faculty: Tıp Fakültesi
+parent: Üniversite_Ic_Staj_Yönergesi
+law_title: Tıp Fakültesi Zorunlu Staj Uygulama Yönetmeliği
+version: 2024-Rev1
+
+[CONTENT]
+Bu belge, Hacettepe Üniversitesi Tıp Fakültesi öğrencilerinin klinik ve preklinik dönem
+staj koşullarını düzenler.
+
+Ana maddeler:
+- Klinik stajlar eğitim-öğretim yılının 3. sınıfından itibaren başlar.
+- Öğrencilerin her staj dönemi sonunda değerlendirme formu doldurması zorunludur.
+- Staj devamsızlık sınırı %20’dir.
+- Staj sorumlusu öğretim üyeleri değerlendirme raporlarını dönem sonunda fakülte kurulu
+  sekreterliğine teslim eder.
+
+Belge, Tıp Fakültesine özel olarak hazırlanmış olup üniversite genel staj yönergesinin alt düzenlemesidir.
