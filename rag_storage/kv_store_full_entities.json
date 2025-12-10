@@ -1,0 +1,293 @@
+{
+  "doc-3f71a51c52164168ce28fdda1c0e5855": {
+    "entity_names": [
+      "Hacettepe Üniversitesi Bilgisayar Mühendisliği Bölümü",
+      "Metadatalar",
+      "Zorunlu Staj Dersi",
+      "Akademik Dürüstlük Kuralları",
+      "Bilgisayar Laboratuvarları",
+      "Tüm Proje ve Uygulama Dersleri",
+      "Laboratuvar Kullanım Saatleri"
+    ],
+    "count": 7,
+    "create_time": 1765286096,
+    "update_time": 1765286096,
+    "_id": "doc-3f71a51c52164168ce28fdda1c0e5855"
+  },
+  "doc-03fb27afe403a1a228a11272eeadf554": {
+    "entity_names": [
+      "Edebiyat Fakültesi",
+      "HACETTEPE-EDB-300",
+      "Hacettepe",
+      "YÖK",
+      "Ankara",
+      "Edebiyat Fakültesi Kurulu"
+    ],
+    "count": 6,
+    "create_time": 1765286241,
+    "update_time": 1765286241,
+    "_id": "doc-03fb27afe403a1a228a11272eeadf554"
+  },
+  "doc-16649cf90ebb35d015ac11b8b1e554dc": {
+    "entity_names": [
+      "Beslenme ve Diyetetik Kurulu",
+      "Laboratuvar Dersleri",
+      "Uygulama Raporları",
+      "Hacettepe",
+      "YÖK",
+      "Beslenme ve Diyetetik Bölümü"
+    ],
+    "count": 6,
+    "create_time": 1765286242,
+    "update_time": 1765286242,
+    "_id": "doc-16649cf90ebb35d015ac11b8b1e554dc"
+  },
+  "doc-e44b9a9c5e6c61a47f478a062c5538a8": {
+    "entity_names": [
+      "Ders Planı",
+      "Akademik Yıl",
+      "İİBF",
+      "Akademik Yıl Başında",
+      "HACETTEPE",
+      "Yönerge",
+      "Fakülte Kurulları",
+      "İktisadi ve İdari Bilimler Fakültesi"
+    ],
+    "count": 8,
+    "create_time": 1765286419,
+    "update_time": 1765286419,
+    "_id": "doc-e44b9a9c5e6c61a47f478a062c5538a8"
+  },
+  "doc-c35646b33216d1cd423aa783e7c56448": {
+    "entity_names": [
+      "Hacettepe University Faculty of Health Sciences",
+      "Fizyoterapi Bölümü öğrencileri",
+      "HACETTEPE-SBF-FTR-201",
+      "hasta güvenliği",
+      "klinik uygulama",
+      "hasta güvenliği eğitimi",
+      "YOK",
+      "ders devam şartı",
+      "Fizyoterapi ve Rehabilitasyon Bölümü"
+    ],
+    "count": 9,
+    "create_time": 1765286420,
+    "update_time": 1765286420,
+    "_id": "doc-c35646b33216d1cd423aa783e7c56448"
+  },
+  "doc-5401104e1cc87fdcc564cb1d91814621": {
+    "entity_names": [
+      "ara sınavlar ve final sınavları",
+      "Hacettepe Üniversitesi",
+      "İktisat Bölümü öğrenci adayları",
+      "İktisat Bölümü öğrencileri",
+      "araştırma makalesi",
+      "İktisat Bölümü",
+      "seminer dersleri"
+    ],
+    "count": 7,
+    "create_time": 1765286540,
+    "update_time": 1765286540,
+    "_id": "doc-5401104e1cc87fdcc564cb1d91814621"
+  },
+  "doc-14ac86eb0d95052192256382f4b0ca4d": {
+    "entity_names": [
+      "Ders Geçme Ölçütleri",
+      "Hacettepe Üniversitesi",
+      "İşletme Bölümü",
+      "Grup Çalışmaları",
+      "YÖK",
+      "Proje Sunumları"
+    ],
+    "count": 6,
+    "create_time": 1765286540,
+    "update_time": 1765286540,
+    "_id": "doc-14ac86eb0d95052192256382f4b0ca4d"
+  },
+  "doc-032f5071d0e5243079508ae6f7039490": {
+    "entity_names": [
+      "Klinik Eğitim",
+      "Tüm Bölümlerin Öğrencileri",
+      "Hacettepe",
+      "Dem",
+      "Staj Esasları",
+      "Uygulamalı Dersler",
+      "YOK",
+      "Hacettepe-SBF-100",
+      "Dönem İçinde",
+      "ANAYASA",
+      "Sağlık Bilimleri Fakültesi"
+    ],
+    "count": 11,
+    "create_time": 1765286703,
+    "update_time": 1765286703,
+    "_id": "doc-032f5071d0e5243079508ae6f7039490"
+  },
+  "doc-01f834e4cde6e65bd465a374d56610f6": {
+    "entity_names": [
+      "Hacettepe Üniversitesi",
+      "research proyecto",
+      "Anayasa",
+      "YÖK",
+      "Fakülte-Edebiyat",
+      "Psikoloji Bölümü",
+      "Psikoloji Bölümü İç Düzenleme Metni",
+      "research proyectos",
+      "HACETTEPE-EDB-PSY-301"
+    ],
+    "count": 9,
+    "create_time": 1765286704,
+    "update_time": 1765286704,
+    "_id": "doc-01f834e4cde6e65bd465a374d56610f6"
+  },
+  "doc-5115662827ce22b026b9d9c87eb1a801": {
+    "entity_names": [
+      "HACETTEPE-EDB-HIST-302",
+      "Arşiv Çalışmaları",
+      "Tarih Bölümü Kurulu 2023",
+      "Üniversitenin Bilimsel Etik İlkeleri",
+      "Tarih Bölümü",
+      "Fakülte-Edebiyat",
+      "HACETTEPE",
+      "YOK",
+      "ANAYASA"
+    ],
+    "count": 9,
+    "create_time": 1765286892,
+    "update_time": 1765286892,
+    "_id": "doc-5115662827ce22b026b9d9c87eb1a801"
+  },
+  "doc-178dfac6a54a061983550e24544941f3": {
+    "entity_names": [
+      "Hacettepe Üniversitesi",
+      "Tüm Fakülteler",
+      "YÖK",
+      "Akademik Takvim",
+      "Program Düzenleme",
+      "Kalite Güvence",
+      "Kalite Güvence Komisyonu",
+      "Yükseköğretim Kurulu"
+    ],
+    "count": 8,
+    "create_time": 1765286894,
+    "update_time": 1765286894,
+    "_id": "doc-178dfac6a54a061983550e24544941f3"
+  },
+  "doc-88071a7f4b538a317089e9404c7fbfd1": {
+    "entity_names": [
+      "yeni bölüm açma ölçütleri",
+      "Hacettepe Üniversitesi Mühendislik Fakültesi",
+      "Laboratuvarlar",
+      "Hacettepe",
+      "FAKULTE-MUHENDISLIK",
+      "Bölümler",
+      "Mühendislik Fakültesi Öğretim ve Yapılanma Yönergesi",
+      "hacettepe_muhendislik_fakultesi_kurul_2023",
+      "YOK",
+      "keywords",
+      "ANAYASA",
+      "jurisdiction"
+    ],
+    "count": 12,
+    "create_time": 1765287099,
+    "update_time": 1765287099,
+    "_id": "doc-88071a7f4b538a317089e9404c7fbfd1"
+  },
+  "doc-e5024abcab84fdfd5820bbe3c704f38e": {
+    "entity_names": [
+      "Hacettepe Üniversitesi",
+      "Mühendislik Fakültesi",
+      "Laboratuvar Güvenliği ve Zorunlu Eğitim Esasları",
+      "Zorunlu Temel Laboratuvar Güvenliği Eğitimi",
+      "Akil Tesisler",
+      "Kimyasal Maddeler",
+      "Üniversite_Güvenlik_Yönergesi",
+      "Bölüm Laboratuvar Sorumluları"
+    ],
+    "count": 8,
+    "create_time": 1765287099,
+    "update_time": 1765287099,
+    "_id": "doc-e5024abcab84fdfd5820bbe3c704f38e"
+  },
+  "doc-165bba9b32ac38693476835d6cee7c29": {
+    "entity_names": [
+      "Hacettepe Üniversitesi",
+      "2024-Rev1",
+      "Üniversite_Ic_Staj_Yönergesi",
+      "faculty-law",
+      "staj",
+      "Tıp Fakültesi Zorunlu Staj Uygulama Yönetmeliği",
+      "Tıp Fakültesi"
+    ],
+    "count": 7,
+    "create_time": 1765287250,
+    "update_time": 1765287250,
+    "_id": "doc-165bba9b32ac38693476835d6cee7c29"
+  },
+  "doc-12e577a2f6c0a6830495f85343b70c78": {
+    "entity_names": [
+      "Hacettepe Üniversitesi",
+      "Akademik Personel İstihdam Esasları",
+      "YÖK çerçeve yönetmeliği",
+      "657 sayılı Devlet Memurları Kanunu",
+      "Yükseköğretim Kurulu Kanunları",
+      "Anayasa madde 130"
+    ],
+    "count": 6,
+    "create_time": 1765287353,
+    "update_time": 1765287353,
+    "_id": "doc-12e577a2f6c0a6830495f85343b70c78"
+  },
+  "doc-2718d8e7b445b5ac5317aecfcf979db4": {
+    "entity_names": [
+      "Hacettepe Üniversitesi",
+      "YÖK_Kalite_Güvencesi_Yönergesi",
+      "Eğitim programlarının dönemlik değerlendirilmesi zorunludur.",
+      "Program çıktıları, YÖKAK standartlarıyla senkronize edilir.",
+      "Hacettepe Kurumsal Kalite Güvence Çerçevesi",
+      "YÖK",
+      "Öğrenci geri bildirim raporları yılda iki kere toplanır.",
+      "Fakülte kalite komisyonu bulundurmakla yükümlüdür."
+    ],
+    "count": 8,
+    "create_time": 1765287465,
+    "update_time": 1765287465,
+    "_id": "doc-2718d8e7b445b5ac5317aecfcf979db4"
+  },
+  "doc-e05bb3a49124cede3cdc81e97398a0f8": {
+    "entity_names": [
+      "minimum kadro standartları",
+      "fiziksel altyapı standartları",
+      "Kurul",
+      "Turkey",
+      "document",
+      "universities",
+      "Tüm Üniversiteler",
+      "öğretim planı standartları",
+      "program açma ve kapatma süreçleri",
+      "Temel İlke ve Düzenlemeleri",
+      "Yükseköğretim Kurulu"
+    ],
+    "count": 11,
+    "create_time": 1765287465,
+    "update_time": 1765287465,
+    "_id": "doc-e05bb3a49124cede3cdc81e97398a0f8"
+  },
+  "doc-0ded6e614525a040db3a57de81d5a8a3": {
+    "entity_names": [
+      "Hacettepe Üniversitesi",
+      "Ekonometrik çalışma",
+      "2023-Rev3",
+      "Üniversite_Akademik_Standartlar",
+      "Fakülte Araştırma Yöntemleri ve Etik Esasları",
+      "Öğrenci lisans tezlerinde açık veri kullanımı",
+      "Anket çalışmalarında katılımcı aydınlatma yükümlülüğü",
+      "Fakülte",
+      "İktisadi ve İdari Bilimler Fakültesi"
+    ],
+    "count": 9,
+    "create_time": 1765287692,
+    "update_time": 1765287692,
+    "_id": "doc-0ded6e614525a040db3a57de81d5a8a3"
+  }
+}

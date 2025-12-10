@@ -1,0 +1,1116 @@
+{
+  "Hacettepe Üniversitesi Bilgisayar Mühendisliği Bölümü": {
+    "chunk_ids": [
+      "chunk-3f71a51c52164168ce28fdda1c0e5855"
+    ],
+    "count": 1,
+    "create_time": 1765286091,
+    "update_time": 1765286091,
+    "_id": "Hacettepe Üniversitesi Bilgisayar Mühendisliği Bölümü"
+  },
+  "Bilgisayar Laboratuvarları": {
+    "chunk_ids": [
+      "chunk-3f71a51c52164168ce28fdda1c0e5855"
+    ],
+    "count": 1,
+    "create_time": 1765286091,
+    "update_time": 1765286091,
+    "_id": "Bilgisayar Laboratuvarları"
+  },
+  "Akademik Dürüstlük Kuralları": {
+    "chunk_ids": [
+      "chunk-3f71a51c52164168ce28fdda1c0e5855"
+    ],
+    "count": 1,
+    "create_time": 1765286091,
+    "update_time": 1765286091,
+    "_id": "Akademik Dürüstlük Kuralları"
+  },
+  "Tüm Proje ve Uygulama Dersleri": {
+    "chunk_ids": [
+      "chunk-3f71a51c52164168ce28fdda1c0e5855"
+    ],
+    "count": 1,
+    "create_time": 1765286091,
+    "update_time": 1765286091,
+    "_id": "Tüm Proje ve Uygulama Dersleri"
+  },
+  "Metadatalar": {
+    "chunk_ids": [
+      "chunk-3f71a51c52164168ce28fdda1c0e5855"
+    ],
+    "count": 1,
+    "create_time": 1765286091,
+    "update_time": 1765286091,
+    "_id": "Metadatalar"
+  },
+  "Zorunlu Staj Dersi": {
+    "chunk_ids": [
+      "chunk-3f71a51c52164168ce28fdda1c0e5855"
+    ],
+    "count": 1,
+    "create_time": 1765286095,
+    "update_time": 1765286095,
+    "_id": "Zorunlu Staj Dersi"
+  },
+  "Laboratuvar Kullanım Saatleri": {
+    "chunk_ids": [
+      "chunk-3f71a51c52164168ce28fdda1c0e5855"
+    ],
+    "count": 1,
+    "create_time": 1765286095,
+    "update_time": 1765286095,
+    "_id": "Laboratuvar Kullanım Saatleri"
+  },
+  "Beslenme ve Diyetetik Bölümü": {
+    "chunk_ids": [
+      "chunk-16649cf90ebb35d015ac11b8b1e554dc"
+    ],
+    "count": 1,
+    "create_time": 1765286226,
+    "update_time": 1765286226,
+    "_id": "Beslenme ve Diyetetik Bölümü"
+  },
+  "Laboratuvar Dersleri": {
+    "chunk_ids": [
+      "chunk-16649cf90ebb35d015ac11b8b1e554dc"
+    ],
+    "count": 1,
+    "create_time": 1765286226,
+    "update_time": 1765286226,
+    "_id": "Laboratuvar Dersleri"
+  },
+  "Uygulama Raporları": {
+    "chunk_ids": [
+      "chunk-16649cf90ebb35d015ac11b8b1e554dc"
+    ],
+    "count": 1,
+    "create_time": 1765286226,
+    "update_time": 1765286226,
+    "_id": "Uygulama Raporları"
+  },
+  "Hacettepe": {
+    "chunk_ids": [
+      "chunk-16649cf90ebb35d015ac11b8b1e554dc",
+      "chunk-03fb27afe403a1a228a11272eeadf554",
+      "chunk-032f5071d0e5243079508ae6f7039490",
+      "chunk-88071a7f4b538a317089e9404c7fbfd1"
+    ],
+    "count": 4,
+    "update_time": 1765287060,
+    "_id": "Hacettepe"
+  },
+  "YÖK": {
+    "chunk_ids": [
+      "chunk-16649cf90ebb35d015ac11b8b1e554dc",
+      "chunk-03fb27afe403a1a228a11272eeadf554",
+      "chunk-14ac86eb0d95052192256382f4b0ca4d",
+      "chunk-01f834e4cde6e65bd465a374d56610f6",
+      "chunk-178dfac6a54a061983550e24544941f3",
+      "chunk-2718d8e7b445b5ac5317aecfcf979db4"
+    ],
+    "count": 6,
+    "update_time": 1765287352,
+    "_id": "YÖK"
+  },
+  "Beslenme ve Diyetetik Kurulu": {
+    "chunk_ids": [
+      "chunk-16649cf90ebb35d015ac11b8b1e554dc"
+    ],
+    "count": 1,
+    "create_time": 1765286226,
+    "update_time": 1765286226,
+    "_id": "Beslenme ve Diyetetik Kurulu"
+  },
+  "Edebiyat Fakültesi": {
+    "chunk_ids": [
+      "chunk-03fb27afe403a1a228a11272eeadf554"
+    ],
+    "count": 1,
+    "create_time": 1765286236,
+    "update_time": 1765286236,
+    "_id": "Edebiyat Fakültesi"
+  },
+  "HACETTEPE-EDB-300": {
+    "chunk_ids": [
+      "chunk-03fb27afe403a1a228a11272eeadf554",
+      "chunk-01f834e4cde6e65bd465a374d56610f6"
+    ],
+    "count": 2,
+    "update_time": 1765286700,
+    "_id": "HACETTEPE-EDB-300"
+  },
+  "Edebiyat Fakültesi Kurulu": {
+    "chunk_ids": [
+      "chunk-03fb27afe403a1a228a11272eeadf554"
+    ],
+    "count": 1,
+    "create_time": 1765286236,
+    "update_time": 1765286236,
+    "_id": "Edebiyat Fakültesi Kurulu"
+  },
+  "Ankara": {
+    "chunk_ids": [
+      "chunk-03fb27afe403a1a228a11272eeadf554"
+    ],
+    "count": 1,
+    "create_time": 1765286236,
+    "update_time": 1765286236,
+    "_id": "Ankara"
+  },
+  "İktisadi ve İdari Bilimler Fakültesi": {
+    "chunk_ids": [
+      "chunk-e44b9a9c5e6c61a47f478a062c5538a8",
+      "chunk-0ded6e614525a040db3a57de81d5a8a3"
+    ],
+    "count": 2,
+    "update_time": 1765287686,
+    "_id": "İktisadi ve İdari Bilimler Fakültesi"
+  },
+  "HACETTEPE": {
+    "chunk_ids": [
+      "chunk-e44b9a9c5e6c61a47f478a062c5538a8",
+      "chunk-5115662827ce22b026b9d9c87eb1a801"
+    ],
+    "count": 2,
+    "update_time": 1765286873,
+    "_id": "HACETTEPE"
+  },
+  "İİBF": {
+    "chunk_ids": [
+      "chunk-e44b9a9c5e6c61a47f478a062c5538a8"
+    ],
+    "count": 1,
+    "create_time": 1765286401,
+    "update_time": 1765286401,
+    "_id": "İİBF"
+  },
+  "Ders Planı": {
+    "chunk_ids": [
+      "chunk-e44b9a9c5e6c61a47f478a062c5538a8"
+    ],
+    "count": 1,
+    "create_time": 1765286401,
+    "update_time": 1765286401,
+    "_id": "Ders Planı"
+  },
+  "Yönerge": {
+    "chunk_ids": [
+      "chunk-e44b9a9c5e6c61a47f478a062c5538a8"
+    ],
+    "count": 1,
+    "create_time": 1765286401,
+    "update_time": 1765286401,
+    "_id": "Yönerge"
+  },
+  "Akademik Yıl Başında": {
+    "chunk_ids": [
+      "chunk-e44b9a9c5e6c61a47f478a062c5538a8"
+    ],
+    "count": 1,
+    "create_time": 1765286401,
+    "update_time": 1765286401,
+    "_id": "Akademik Yıl Başında"
+  },
+  "Akademik Yıl": {
+    "chunk_ids": [
+      "chunk-e44b9a9c5e6c61a47f478a062c5538a8"
+    ],
+    "count": 1,
+    "create_time": 1765286401,
+    "update_time": 1765286401,
+    "_id": "Akademik Yıl"
+  },
+  "Fakülte Kurulları": {
+    "chunk_ids": [
+      "chunk-e44b9a9c5e6c61a47f478a062c5538a8"
+    ],
+    "count": 1,
+    "create_time": 1765286401,
+    "update_time": 1765286401,
+    "_id": "Fakülte Kurulları"
+  },
+  "HACETTEPE-SBF-FTR-201": {
+    "chunk_ids": [
+      "chunk-c35646b33216d1cd423aa783e7c56448"
+    ],
+    "count": 1,
+    "create_time": 1765286414,
+    "update_time": 1765286414,
+    "_id": "HACETTEPE-SBF-FTR-201"
+  },
+  "Fizyoterapi ve Rehabilitasyon Bölümü": {
+    "chunk_ids": [
+      "chunk-c35646b33216d1cd423aa783e7c56448"
+    ],
+    "count": 1,
+    "create_time": 1765286414,
+    "update_time": 1765286414,
+    "_id": "Fizyoterapi ve Rehabilitasyon Bölümü"
+  },
+  "Hacettepe University Faculty of Health Sciences": {
+    "chunk_ids": [
+      "chunk-c35646b33216d1cd423aa783e7c56448"
+    ],
+    "count": 1,
+    "create_time": 1765286414,
+    "update_time": 1765286414,
+    "_id": "Hacettepe University Faculty of Health Sciences"
+  },
+  "Fizyoterapi Bölümü öğrencileri": {
+    "chunk_ids": [
+      "chunk-c35646b33216d1cd423aa783e7c56448"
+    ],
+    "count": 1,
+    "create_time": 1765286414,
+    "update_time": 1765286414,
+    "_id": "Fizyoterapi Bölümü öğrencileri"
+  },
+  "klinik uygulama": {
+    "chunk_ids": [
+      "chunk-c35646b33216d1cd423aa783e7c56448"
+    ],
+    "count": 1,
+    "create_time": 1765286414,
+    "update_time": 1765286414,
+    "_id": "klinik uygulama"
+  },
+  "hasta güvenliği": {
+    "chunk_ids": [
+      "chunk-c35646b33216d1cd423aa783e7c56448"
+    ],
+    "count": 1,
+    "create_time": 1765286414,
+    "update_time": 1765286414,
+    "_id": "hasta güvenliği"
+  },
+  "ders devam şartı": {
+    "chunk_ids": [
+      "chunk-c35646b33216d1cd423aa783e7c56448"
+    ],
+    "count": 1,
+    "create_time": 1765286414,
+    "update_time": 1765286414,
+    "_id": "ders devam şartı"
+  },
+  "YOK": {
+    "chunk_ids": [
+      "chunk-c35646b33216d1cd423aa783e7c56448",
+      "chunk-032f5071d0e5243079508ae6f7039490",
+      "chunk-5115662827ce22b026b9d9c87eb1a801",
+      "chunk-88071a7f4b538a317089e9404c7fbfd1"
+    ],
+    "count": 4,
+    "update_time": 1765287060,
+    "_id": "YOK"
+  },
+  "hasta güvenliği eğitimi": {
+    "chunk_ids": [
+      "chunk-c35646b33216d1cd423aa783e7c56448"
+    ],
+    "count": 1,
+    "create_time": 1765286418,
+    "update_time": 1765286418,
+    "_id": "hasta güvenliği eğitimi"
+  },
+  "İktisat Bölümü": {
+    "chunk_ids": [
+      "chunk-5401104e1cc87fdcc564cb1d91814621"
+    ],
+    "count": 1,
+    "create_time": 1765286524,
+    "update_time": 1765286524,
+    "_id": "İktisat Bölümü"
+  },
+  "Hacettepe Üniversitesi": {
+    "chunk_ids": [
+      "chunk-5401104e1cc87fdcc564cb1d91814621",
+      "chunk-14ac86eb0d95052192256382f4b0ca4d",
+      "chunk-01f834e4cde6e65bd465a374d56610f6",
+      "chunk-178dfac6a54a061983550e24544941f3",
+      "chunk-e5024abcab84fdfd5820bbe3c704f38e",
+      "chunk-165bba9b32ac38693476835d6cee7c29",
+      "chunk-12e577a2f6c0a6830495f85343b70c78",
+      "chunk-2718d8e7b445b5ac5317aecfcf979db4",
+      "chunk-0ded6e614525a040db3a57de81d5a8a3"
+    ],
+    "count": 9,
+    "update_time": 1765287686,
+    "_id": "Hacettepe Üniversitesi"
+  },
+  "İktisat Bölümü öğrencileri": {
+    "chunk_ids": [
+      "chunk-5401104e1cc87fdcc564cb1d91814621"
+    ],
+    "count": 1,
+    "create_time": 1765286524,
+    "update_time": 1765286524,
+    "_id": "İktisat Bölümü öğrencileri"
+  },
+  "İktisat Bölümü öğrenci adayları": {
+    "chunk_ids": [
+      "chunk-5401104e1cc87fdcc564cb1d91814621"
+    ],
+    "count": 1,
+    "create_time": 1765286524,
+    "update_time": 1765286524,
+    "_id": "İktisat Bölümü öğrenci adayları"
+  },
+  "İşletme Bölümü": {
+    "chunk_ids": [
+      "chunk-14ac86eb0d95052192256382f4b0ca4d"
+    ],
+    "count": 1,
+    "create_time": 1765286535,
+    "update_time": 1765286535,
+    "_id": "İşletme Bölümü"
+  },
+  "Proje Sunumları": {
+    "chunk_ids": [
+      "chunk-14ac86eb0d95052192256382f4b0ca4d"
+    ],
+    "count": 1,
+    "create_time": 1765286535,
+    "update_time": 1765286535,
+    "_id": "Proje Sunumları"
+  },
+  "Grup Çalışmaları": {
+    "chunk_ids": [
+      "chunk-14ac86eb0d95052192256382f4b0ca4d"
+    ],
+    "count": 1,
+    "create_time": 1765286535,
+    "update_time": 1765286535,
+    "_id": "Grup Çalışmaları"
+  },
+  "Ders Geçme Ölçütleri": {
+    "chunk_ids": [
+      "chunk-14ac86eb0d95052192256382f4b0ca4d"
+    ],
+    "count": 1,
+    "create_time": 1765286535,
+    "update_time": 1765286535,
+    "_id": "Ders Geçme Ölçütleri"
+  },
+  "seminer dersleri": {
+    "chunk_ids": [
+      "chunk-5401104e1cc87fdcc564cb1d91814621"
+    ],
+    "count": 1,
+    "create_time": 1765286537,
+    "update_time": 1765286537,
+    "_id": "seminer dersleri"
+  },
+  "ara sınavlar ve final sınavları": {
+    "chunk_ids": [
+      "chunk-5401104e1cc87fdcc564cb1d91814621"
+    ],
+    "count": 1,
+    "create_time": 1765286538,
+    "update_time": 1765286538,
+    "_id": "ara sınavlar ve final sınavları"
+  },
+  "araştırma makalesi": {
+    "chunk_ids": [
+      "chunk-5401104e1cc87fdcc564cb1d91814621"
+    ],
+    "count": 1,
+    "create_time": 1765286538,
+    "update_time": 1765286538,
+    "_id": "araştırma makalesi"
+  },
+  "Psikoloji Bölümü İç Düzenleme Metni": {
+    "chunk_ids": [
+      "chunk-01f834e4cde6e65bd465a374d56610f6"
+    ],
+    "count": 1,
+    "create_time": 1765286671,
+    "update_time": 1765286671,
+    "_id": "Psikoloji Bölümü İç Düzenleme Metni"
+  },
+  "HACETTEPE-EDB-PSY-301": {
+    "chunk_ids": [
+      "chunk-01f834e4cde6e65bd465a374d56610f6"
+    ],
+    "count": 1,
+    "create_time": 1765286671,
+    "update_time": 1765286671,
+    "_id": "HACETTEPE-EDB-PSY-301"
+  },
+  "Psikoloji Bölümü": {
+    "chunk_ids": [
+      "chunk-01f834e4cde6e65bd465a374d56610f6"
+    ],
+    "count": 1,
+    "create_time": 1765286671,
+    "update_time": 1765286671,
+    "_id": "Psikoloji Bölümü"
+  },
+  "Anayasa": {
+    "chunk_ids": [
+      "chunk-01f834e4cde6e65bd465a374d56610f6"
+    ],
+    "count": 1,
+    "create_time": 1765286671,
+    "update_time": 1765286671,
+    "_id": "Anayasa"
+  },
+  "Fakülte-Edebiyat": {
+    "chunk_ids": [
+      "chunk-01f834e4cde6e65bd465a374d56610f6",
+      "chunk-5115662827ce22b026b9d9c87eb1a801"
+    ],
+    "count": 2,
+    "update_time": 1765286873,
+    "_id": "Fakülte-Edebiyat"
+  },
+  "research proyecto": {
+    "chunk_ids": [
+      "chunk-01f834e4cde6e65bd465a374d56610f6"
+    ],
+    "count": 1,
+    "create_time": 1765286671,
+    "update_time": 1765286671,
+    "_id": "research proyecto"
+  },
+  "Sağlık Bilimleri Fakültesi": {
+    "chunk_ids": [
+      "chunk-032f5071d0e5243079508ae6f7039490"
+    ],
+    "count": 1,
+    "create_time": 1765286695,
+    "update_time": 1765286695,
+    "_id": "Sağlık Bilimleri Fakültesi"
+  },
+  "Klinik Eğitim": {
+    "chunk_ids": [
+      "chunk-032f5071d0e5243079508ae6f7039490"
+    ],
+    "count": 1,
+    "create_time": 1765286695,
+    "update_time": 1765286695,
+    "_id": "Klinik Eğitim"
+  },
+  "Uygulamalı Dersler": {
+    "chunk_ids": [
+      "chunk-032f5071d0e5243079508ae6f7039490"
+    ],
+    "count": 1,
+    "create_time": 1765286695,
+    "update_time": 1765286695,
+    "_id": "Uygulamalı Dersler"
+  },
+  "Staj Esasları": {
+    "chunk_ids": [
+      "chunk-032f5071d0e5243079508ae6f7039490"
+    ],
+    "count": 1,
+    "create_time": 1765286695,
+    "update_time": 1765286695,
+    "_id": "Staj Esasları"
+  },
+  "Hacettepe-SBF-100": {
+    "chunk_ids": [
+      "chunk-032f5071d0e5243079508ae6f7039490"
+    ],
+    "count": 1,
+    "create_time": 1765286695,
+    "update_time": 1765286695,
+    "_id": "Hacettepe-SBF-100"
+  },
+  "ANAYASA": {
+    "chunk_ids": [
+      "chunk-032f5071d0e5243079508ae6f7039490",
+      "chunk-5115662827ce22b026b9d9c87eb1a801",
+      "chunk-88071a7f4b538a317089e9404c7fbfd1"
+    ],
+    "count": 3,
+    "update_time": 1765287060,
+    "_id": "ANAYASA"
+  },
+  "Dönem İçinde": {
+    "chunk_ids": [
+      "chunk-032f5071d0e5243079508ae6f7039490"
+    ],
+    "count": 1,
+    "create_time": 1765286699,
+    "update_time": 1765286699,
+    "_id": "Dönem İçinde"
+  },
+  "Tüm Bölümlerin Öğrencileri": {
+    "chunk_ids": [
+      "chunk-032f5071d0e5243079508ae6f7039490"
+    ],
+    "count": 1,
+    "create_time": 1765286699,
+    "update_time": 1765286699,
+    "_id": "Tüm Bölümlerin Öğrencileri"
+  },
+  "Dem": {
+    "chunk_ids": [
+      "chunk-032f5071d0e5243079508ae6f7039490"
+    ],
+    "count": 1,
+    "create_time": 1765286700,
+    "update_time": 1765286700,
+    "_id": "Dem"
+  },
+  "research proyectos": {
+    "chunk_ids": [
+      "chunk-01f834e4cde6e65bd465a374d56610f6"
+    ],
+    "count": 1,
+    "create_time": 1765286703,
+    "update_time": 1765286703,
+    "_id": "research proyectos"
+  },
+  "Tarih Bölümü": {
+    "chunk_ids": [
+      "chunk-5115662827ce22b026b9d9c87eb1a801"
+    ],
+    "count": 1,
+    "create_time": 1765286873,
+    "update_time": 1765286873,
+    "_id": "Tarih Bölümü"
+  },
+  "HACETTEPE-EDB-HIST-302": {
+    "chunk_ids": [
+      "chunk-5115662827ce22b026b9d9c87eb1a801"
+    ],
+    "count": 1,
+    "create_time": 1765286873,
+    "update_time": 1765286873,
+    "_id": "HACETTEPE-EDB-HIST-302"
+  },
+  "Tarih Bölümü Kurulu 2023": {
+    "chunk_ids": [
+      "chunk-5115662827ce22b026b9d9c87eb1a801"
+    ],
+    "count": 1,
+    "create_time": 1765286873,
+    "update_time": 1765286873,
+    "_id": "Tarih Bölümü Kurulu 2023"
+  },
+  "Arşiv Çalışmaları": {
+    "chunk_ids": [
+      "chunk-5115662827ce22b026b9d9c87eb1a801"
+    ],
+    "count": 1,
+    "create_time": 1765286873,
+    "update_time": 1765286873,
+    "_id": "Arşiv Çalışmaları"
+  },
+  "Akademik Takvim": {
+    "chunk_ids": [
+      "chunk-178dfac6a54a061983550e24544941f3"
+    ],
+    "count": 1,
+    "create_time": 1765286886,
+    "update_time": 1765286886,
+    "_id": "Akademik Takvim"
+  },
+  "Program Düzenleme": {
+    "chunk_ids": [
+      "chunk-178dfac6a54a061983550e24544941f3"
+    ],
+    "count": 1,
+    "create_time": 1765286886,
+    "update_time": 1765286886,
+    "_id": "Program Düzenleme"
+  },
+  "Kalite Güvence": {
+    "chunk_ids": [
+      "chunk-178dfac6a54a061983550e24544941f3"
+    ],
+    "count": 1,
+    "create_time": 1765286886,
+    "update_time": 1765286886,
+    "_id": "Kalite Güvence"
+  },
+  "Yükseköğretim Kurulu": {
+    "chunk_ids": [
+      "chunk-178dfac6a54a061983550e24544941f3",
+      "chunk-e05bb3a49124cede3cdc81e97398a0f8"
+    ],
+    "count": 2,
+    "update_time": 1765287459,
+    "_id": "Yükseköğretim Kurulu"
+  },
+  "Üniversitenin Bilimsel Etik İlkeleri": {
+    "chunk_ids": [
+      "chunk-5115662827ce22b026b9d9c87eb1a801"
+    ],
+    "count": 1,
+    "create_time": 1765286888,
+    "update_time": 1765286888,
+    "_id": "Üniversitenin Bilimsel Etik İlkeleri"
+  },
+  "Kalite Güvence Komisyonu": {
+    "chunk_ids": [
+      "chunk-178dfac6a54a061983550e24544941f3"
+    ],
+    "count": 1,
+    "create_time": 1765286891,
+    "update_time": 1765286891,
+    "_id": "Kalite Güvence Komisyonu"
+  },
+  "Tüm Fakülteler": {
+    "chunk_ids": [
+      "chunk-178dfac6a54a061983550e24544941f3"
+    ],
+    "count": 1,
+    "create_time": 1765286892,
+    "update_time": 1765286892,
+    "_id": "Tüm Fakülteler"
+  },
+  "Hacettepe Üniversitesi Mühendislik Fakültesi": {
+    "chunk_ids": [
+      "chunk-88071a7f4b538a317089e9404c7fbfd1"
+    ],
+    "count": 1,
+    "create_time": 1765287060,
+    "update_time": 1765287060,
+    "_id": "Hacettepe Üniversitesi Mühendislik Fakültesi"
+  },
+  "Mühendislik Fakültesi Öğretim ve Yapılanma Yönergesi": {
+    "chunk_ids": [
+      "chunk-88071a7f4b538a317089e9404c7fbfd1"
+    ],
+    "count": 1,
+    "create_time": 1765287060,
+    "update_time": 1765287060,
+    "_id": "Mühendislik Fakültesi Öğretim ve Yapılanma Yönergesi"
+  },
+  "FAKULTE-MUHENDISLIK": {
+    "chunk_ids": [
+      "chunk-88071a7f4b538a317089e9404c7fbfd1"
+    ],
+    "count": 1,
+    "create_time": 1765287060,
+    "update_time": 1765287060,
+    "_id": "FAKULTE-MUHENDISLIK"
+  },
+  "jurisdiction": {
+    "chunk_ids": [
+      "chunk-88071a7f4b538a317089e9404c7fbfd1"
+    ],
+    "count": 1,
+    "create_time": 1765287060,
+    "update_time": 1765287060,
+    "_id": "jurisdiction"
+  },
+  "hacettepe_muhendislik_fakultesi_kurul_2023": {
+    "chunk_ids": [
+      "chunk-88071a7f4b538a317089e9404c7fbfd1"
+    ],
+    "count": 1,
+    "create_time": 1765287060,
+    "update_time": 1765287060,
+    "_id": "hacettepe_muhendislik_fakultesi_kurul_2023"
+  },
+  "Mühendislik Fakültesi": {
+    "chunk_ids": [
+      "chunk-e5024abcab84fdfd5820bbe3c704f38e"
+    ],
+    "count": 1,
+    "create_time": 1765287092,
+    "update_time": 1765287092,
+    "_id": "Mühendislik Fakültesi"
+  },
+  "Üniversite_Güvenlik_Yönergesi": {
+    "chunk_ids": [
+      "chunk-e5024abcab84fdfd5820bbe3c704f38e"
+    ],
+    "count": 1,
+    "create_time": 1765287092,
+    "update_time": 1765287092,
+    "_id": "Üniversite_Güvenlik_Yönergesi"
+  },
+  "Laboratuvar Güvenliği ve Zorunlu Eğitim Esasları": {
+    "chunk_ids": [
+      "chunk-e5024abcab84fdfd5820bbe3c704f38e"
+    ],
+    "count": 1,
+    "create_time": 1765287092,
+    "update_time": 1765287092,
+    "_id": "Laboratuvar Güvenliği ve Zorunlu Eğitim Esasları"
+  },
+  "Zorunlu Temel Laboratuvar Güvenliği Eğitimi": {
+    "chunk_ids": [
+      "chunk-e5024abcab84fdfd5820bbe3c704f38e"
+    ],
+    "count": 1,
+    "create_time": 1765287092,
+    "update_time": 1765287092,
+    "_id": "Zorunlu Temel Laboratuvar Güvenliği Eğitimi"
+  },
+  "Kimyasal Maddeler": {
+    "chunk_ids": [
+      "chunk-e5024abcab84fdfd5820bbe3c704f38e"
+    ],
+    "count": 1,
+    "create_time": 1765287092,
+    "update_time": 1765287092,
+    "_id": "Kimyasal Maddeler"
+  },
+  "Bölüm Laboratuvar Sorumluları": {
+    "chunk_ids": [
+      "chunk-e5024abcab84fdfd5820bbe3c704f38e"
+    ],
+    "count": 1,
+    "create_time": 1765287092,
+    "update_time": 1765287092,
+    "_id": "Bölüm Laboratuvar Sorumluları"
+  },
+  "Akil Tesisler": {
+    "chunk_ids": [
+      "chunk-e5024abcab84fdfd5820bbe3c704f38e"
+    ],
+    "count": 1,
+    "create_time": 1765287092,
+    "update_time": 1765287092,
+    "_id": "Akil Tesisler"
+  },
+  "keywords": {
+    "chunk_ids": [
+      "chunk-88071a7f4b538a317089e9404c7fbfd1"
+    ],
+    "count": 1,
+    "create_time": 1765287094,
+    "update_time": 1765287094,
+    "_id": "keywords"
+  },
+  "yeni bölüm açma ölçütleri": {
+    "chunk_ids": [
+      "chunk-88071a7f4b538a317089e9404c7fbfd1"
+    ],
+    "count": 1,
+    "create_time": 1765287095,
+    "update_time": 1765287095,
+    "_id": "yeni bölüm açma ölçütleri"
+  },
+  "Bölümler": {
+    "chunk_ids": [
+      "chunk-88071a7f4b538a317089e9404c7fbfd1"
+    ],
+    "count": 1,
+    "create_time": 1765287097,
+    "update_time": 1765287097,
+    "_id": "Bölümler"
+  },
+  "Laboratuvarlar": {
+    "chunk_ids": [
+      "chunk-88071a7f4b538a317089e9404c7fbfd1"
+    ],
+    "count": 1,
+    "create_time": 1765287097,
+    "update_time": 1765287097,
+    "_id": "Laboratuvarlar"
+  },
+  "Tıp Fakültesi": {
+    "chunk_ids": [
+      "chunk-165bba9b32ac38693476835d6cee7c29"
+    ],
+    "count": 1,
+    "create_time": 1765287215,
+    "update_time": 1765287215,
+    "_id": "Tıp Fakültesi"
+  },
+  "Üniversite_Ic_Staj_Yönergesi": {
+    "chunk_ids": [
+      "chunk-165bba9b32ac38693476835d6cee7c29"
+    ],
+    "count": 1,
+    "create_time": 1765287215,
+    "update_time": 1765287215,
+    "_id": "Üniversite_Ic_Staj_Yönergesi"
+  },
+  "Tıp Fakültesi Zorunlu Staj Uygulama Yönetmeliği": {
+    "chunk_ids": [
+      "chunk-165bba9b32ac38693476835d6cee7c29"
+    ],
+    "count": 1,
+    "create_time": 1765287215,
+    "update_time": 1765287215,
+    "_id": "Tıp Fakültesi Zorunlu Staj Uygulama Yönetmeliği"
+  },
+  "2024-Rev1": {
+    "chunk_ids": [
+      "chunk-165bba9b32ac38693476835d6cee7c29"
+    ],
+    "count": 1,
+    "create_time": 1765287215,
+    "update_time": 1765287215,
+    "_id": "2024-Rev1"
+  },
+  "faculty-law": {
+    "chunk_ids": [
+      "chunk-165bba9b32ac38693476835d6cee7c29"
+    ],
+    "count": 1,
+    "create_time": 1765287215,
+    "update_time": 1765287215,
+    "_id": "faculty-law"
+  },
+  "staj": {
+    "chunk_ids": [
+      "chunk-165bba9b32ac38693476835d6cee7c29"
+    ],
+    "count": 1,
+    "create_time": 1765287215,
+    "update_time": 1765287215,
+    "_id": "staj"
+  },
+  "Yükseköğretim Kurulu Kanunları": {
+    "chunk_ids": [
+      "chunk-12e577a2f6c0a6830495f85343b70c78"
+    ],
+    "count": 1,
+    "create_time": 1765287246,
+    "update_time": 1765287246,
+    "_id": "Yükseköğretim Kurulu Kanunları"
+  },
+  "657 sayılı Devlet Memurları Kanunu": {
+    "chunk_ids": [
+      "chunk-12e577a2f6c0a6830495f85343b70c78"
+    ],
+    "count": 1,
+    "create_time": 1765287246,
+    "update_time": 1765287246,
+    "_id": "657 sayılı Devlet Memurları Kanunu"
+  },
+  "Akademik Personel İstihdam Esasları": {
+    "chunk_ids": [
+      "chunk-12e577a2f6c0a6830495f85343b70c78"
+    ],
+    "count": 1,
+    "create_time": 1765287246,
+    "update_time": 1765287246,
+    "_id": "Akademik Personel İstihdam Esasları"
+  },
+  "Anayasa madde 130": {
+    "chunk_ids": [
+      "chunk-12e577a2f6c0a6830495f85343b70c78"
+    ],
+    "count": 1,
+    "create_time": 1765287246,
+    "update_time": 1765287246,
+    "_id": "Anayasa madde 130"
+  },
+  "YÖK çerçeve yönetmeliği": {
+    "chunk_ids": [
+      "chunk-12e577a2f6c0a6830495f85343b70c78"
+    ],
+    "count": 1,
+    "create_time": 1765287327,
+    "update_time": 1765287327,
+    "_id": "YÖK çerçeve yönetmeliği"
+  },
+  "YÖK_Kalite_Güvencesi_Yönergesi": {
+    "chunk_ids": [
+      "chunk-2718d8e7b445b5ac5317aecfcf979db4"
+    ],
+    "count": 1,
+    "create_time": 1765287352,
+    "update_time": 1765287352,
+    "_id": "YÖK_Kalite_Güvencesi_Yönergesi"
+  },
+  "Hacettepe Kurumsal Kalite Güvence Çerçevesi": {
+    "chunk_ids": [
+      "chunk-2718d8e7b445b5ac5317aecfcf979db4"
+    ],
+    "count": 1,
+    "create_time": 1765287410,
+    "update_time": 1765287410,
+    "_id": "Hacettepe Kurumsal Kalite Güvence Çerçevesi"
+  },
+  "universities": {
+    "chunk_ids": [
+      "chunk-e05bb3a49124cede3cdc81e97398a0f8"
+    ],
+    "count": 1,
+    "create_time": 1765287459,
+    "update_time": 1765287459,
+    "_id": "universities"
+  },
+  "Turkey": {
+    "chunk_ids": [
+      "chunk-e05bb3a49124cede3cdc81e97398a0f8"
+    ],
+    "count": 1,
+    "create_time": 1765287459,
+    "update_time": 1765287459,
+    "_id": "Turkey"
+  },
+  "Temel İlke ve Düzenlemeleri": {
+    "chunk_ids": [
+      "chunk-e05bb3a49124cede3cdc81e97398a0f8"
+    ],
+    "count": 1,
+    "create_time": 1765287459,
+    "update_time": 1765287459,
+    "_id": "Temel İlke ve Düzenlemeleri"
+  },
+  "document": {
+    "chunk_ids": [
+      "chunk-e05bb3a49124cede3cdc81e97398a0f8"
+    ],
+    "count": 1,
+    "create_time": 1765287459,
+    "update_time": 1765287459,
+    "_id": "document"
+  },
+  "Kurul": {
+    "chunk_ids": [
+      "chunk-e05bb3a49124cede3cdc81e97398a0f8"
+    ],
+    "count": 1,
+    "create_time": 1765287460,
+    "update_time": 1765287460,
+    "_id": "Kurul"
+  },
+  "Eğitim programlarının dönemlik değerlendirilmesi zorunludur.": {
+    "chunk_ids": [
+      "chunk-2718d8e7b445b5ac5317aecfcf979db4"
+    ],
+    "count": 1,
+    "create_time": 1765287461,
+    "update_time": 1765287461,
+    "_id": "Eğitim programlarının dönemlik değerlendirilmesi zorunludur."
+  },
+  "Tüm Üniversiteler": {
+    "chunk_ids": [
+      "chunk-e05bb3a49124cede3cdc81e97398a0f8"
+    ],
+    "count": 1,
+    "create_time": 1765287461,
+    "update_time": 1765287461,
+    "_id": "Tüm Üniversiteler"
+  },
+  "program açma ve kapatma süreçleri": {
+    "chunk_ids": [
+      "chunk-e05bb3a49124cede3cdc81e97398a0f8"
+    ],
+    "count": 1,
+    "create_time": 1765287461,
+    "update_time": 1765287461,
+    "_id": "program açma ve kapatma süreçleri"
+  },
+  "Fakülte kalite komisyonu bulundurmakla yükümlüdür.": {
+    "chunk_ids": [
+      "chunk-2718d8e7b445b5ac5317aecfcf979db4"
+    ],
+    "count": 1,
+    "create_time": 1765287462,
+    "update_time": 1765287462,
+    "_id": "Fakülte kalite komisyonu bulundurmakla yükümlüdür."
+  },
+  "minimum kadro standartları": {
+    "chunk_ids": [
+      "chunk-e05bb3a49124cede3cdc81e97398a0f8"
+    ],
+    "count": 1,
+    "create_time": 1765287463,
+    "update_time": 1765287463,
+    "_id": "minimum kadro standartları"
+  },
+  "Öğrenci geri bildirim raporları yılda iki kere toplanır.": {
+    "chunk_ids": [
+      "chunk-2718d8e7b445b5ac5317aecfcf979db4"
+    ],
+    "count": 1,
+    "create_time": 1765287463,
+    "update_time": 1765287463,
+    "_id": "Öğrenci geri bildirim raporları yılda iki kere toplanır."
+  },
+  "fiziksel altyapı standartları": {
+    "chunk_ids": [
+      "chunk-e05bb3a49124cede3cdc81e97398a0f8"
+    ],
+    "count": 1,
+    "create_time": 1765287463,
+    "update_time": 1765287463,
+    "_id": "fiziksel altyapı standartları"
+  },
+  "Program çıktıları, YÖKAK standartlarıyla senkronize edilir.": {
+    "chunk_ids": [
+      "chunk-2718d8e7b445b5ac5317aecfcf979db4"
+    ],
+    "count": 1,
+    "create_time": 1765287464,
+    "update_time": 1765287464,
+    "_id": "Program çıktıları, YÖKAK standartlarıyla senkronize edilir."
+  },
+  "öğretim planı standartları": {
+    "chunk_ids": [
+      "chunk-e05bb3a49124cede3cdc81e97398a0f8"
+    ],
+    "count": 1,
+    "create_time": 1765287464,
+    "update_time": 1765287464,
+    "_id": "öğretim planı standartları"
+  },
+  "Fakülte": {
+    "chunk_ids": [
+      "chunk-0ded6e614525a040db3a57de81d5a8a3"
+    ],
+    "count": 1,
+    "create_time": 1765287686,
+    "update_time": 1765287686,
+    "_id": "Fakülte"
+  },
+  "Üniversite_Akademik_Standartlar": {
+    "chunk_ids": [
+      "chunk-0ded6e614525a040db3a57de81d5a8a3"
+    ],
+    "count": 1,
+    "create_time": 1765287686,
+    "update_time": 1765287686,
+    "_id": "Üniversite_Akademik_Standartlar"
+  },
+  "Fakülte Araştırma Yöntemleri ve Etik Esasları": {
+    "chunk_ids": [
+      "chunk-0ded6e614525a040db3a57de81d5a8a3"
+    ],
+    "count": 1,
+    "create_time": 1765287686,
+    "update_time": 1765287686,
+    "_id": "Fakülte Araştırma Yöntemleri ve Etik Esasları"
+  },
+  "2023-Rev3": {
+    "chunk_ids": [
+      "chunk-0ded6e614525a040db3a57de81d5a8a3"
+    ],
+    "count": 1,
+    "create_time": 1765287686,
+    "update_time": 1765287686,
+    "_id": "2023-Rev3"
+  },
+  "Öğrenci lisans tezlerinde açık veri kullanımı": {
+    "chunk_ids": [
+      "chunk-0ded6e614525a040db3a57de81d5a8a3"
+    ],
+    "count": 1,
+    "create_time": 1765287690,
+    "update_time": 1765287690,
+    "_id": "Öğrenci lisans tezlerinde açık veri kullanımı"
+  },
+  "Ekonometrik çalışma": {
+    "chunk_ids": [
+      "chunk-0ded6e614525a040db3a57de81d5a8a3"
+    ],
+    "count": 1,
+    "create_time": 1765287690,
+    "update_time": 1765287690,
+    "_id": "Ekonometrik çalışma"
+  },
+  "Anket çalışmalarında katılımcı aydınlatma yükümlülüğü": {
+    "chunk_ids": [
+      "chunk-0ded6e614525a040db3a57de81d5a8a3"
+    ],
+    "count": 1,
+    "create_time": 1765287691,
+    "update_time": 1765287691,
+    "_id": "Anket çalışmalarında katılımcı aydınlatma yükümlülüğü"
+  }
+}

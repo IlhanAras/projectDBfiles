@@ -1,0 +1,254 @@
+{
+  "chunk-3f71a51c52164168ce28fdda1c0e5855": {
+    "tokens": 323,
+    "content": "=== METADATA ===\r\ndoc_id: HACETTEPE-MF-CS-101\r\ntitle: Bilgisayar Mühendisliği Bölümü İç Düzenlemeleri\r\nlevel: 4\r\npath: ANAYASA/YOK/HACETTEPE/FAKULTE-MUHENDISLIK/BOLUM-BILGISAYAR\r\njurisdiction: hacettepe\r\neffective_date: 2023-03-01\r\nsection_type: bölüm_kuralları\r\npriority: 3\r\nsource: hacettepe_bilgisayar_bolumu_kurul_2023\r\nparent_id: HACETTEPE-MF-003\r\nkeywords: proje dersleri, laboratuvar kuralları, akademik dürüstlük, sınav düzeni\r\n================\r\n\r\nHacettepe Üniversitesi Bilgisayar Mühendisliği Bölümü öğrencileri, tüm proje\r\nve uygulama derslerinde akademik dürüstlük kurallarına uygun hareket etmekle\r\nyükümlüdür.\r\n\r\n1. Bilgisayar laboratuvarlarında yetkisiz yazılım yüklenmesi ve ağ yapılandırması\r\ndeğişikliği yasaktır.\r\n2. Tüm bitirme projeleri jüri tarafından değerlendirilir ve süreç boyunca\r\nöğrencinin haftalık ilerleme raporu sunması zorunludur.\r\n3. Laboratuvar kullanım saatleri dışında sistem erişimi özel izin gerektirir.\r\n4. Zorunlu staj dersinin geçerli sayılması için öğrencinin en az 20 iş günü\r\nçalışmış olması ve kurum raporu sunması gerekir.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-3f71a51c52164168ce28fdda1c0e5855",
+    "file_path": "bilgisayar.txt",
+    "llm_cache_list": [
+      "default:extract:3049c62ae7db43d5c919c1cca18ba1bb",
+      "default:extract:f08b1c4bcf6d518b88661fa80cd04c88"
+    ],
+    "create_time": 1765285991,
+    "update_time": 1765286091,
+    "_id": "chunk-3f71a51c52164168ce28fdda1c0e5855"
+  },
+  "chunk-16649cf90ebb35d015ac11b8b1e554dc": {
+    "tokens": 192,
+    "content": "=== METADATA ===\r\ndoc_id: HACETTEPE-SBF-BD-202\r\ntitle: Beslenme ve Diyetetik Bölümü Akademik Kuralları\r\nlevel: 4\r\npath: ANAYASA/YOK/HACETTEPE/FAKULTE-SAGLIK/BOLUM-BESLENME\r\njurisdiction: hacettepe\r\neffective_date: 2023-02-12\r\nsection_type: bölüm_kuralları\r\npriority: 3\r\nsource: beslenme_diyetetik_kurulu_2023\r\nparent_id: HACETTEPE-SBF-100\r\nkeywords: laboratuvar hijyeni, uygulama dersleri, değerlendirme süreçleri\r\n================\r\n\r\nBeslenme ve Diyetetik Bölümü öğrencileri, laboratuvar derslerinde hijyen\r\nkurallarına uymakla yükümlüdür. Uygulama raporları dönem sonunda teslim edilir.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-16649cf90ebb35d015ac11b8b1e554dc",
+    "file_path": "Hacettepe_Beslenme_Diyetetik_Bolumu_Kurallari.txt",
+    "llm_cache_list": [
+      "default:extract:5ab3a32f0f671dad2731aa62676e28bf",
+      "default:extract:a6c3a28ea49417b7d9477f6b00caf361"
+    ],
+    "create_time": 1765286097,
+    "update_time": 1765286226,
+    "_id": "chunk-16649cf90ebb35d015ac11b8b1e554dc"
+  },
+  "chunk-03fb27afe403a1a228a11272eeadf554": {
+    "tokens": 185,
+    "content": "=== METADATA ===\r\ndoc_id: HACETTEPE-EDB-300\r\ntitle: Edebiyat Fakültesi Akademik Yönetmelik Esasları\r\nlevel: 3\r\npath: ANAYASA/YOK/HACETTEPE/FAKULTE-EDEBIYAT\r\njurisdiction: hacettepe\r\neffective_date: 2023-01-25\r\nsection_type: yönerge\r\npriority: 5\r\nsource: edebiyat_fakultesi_kurulu_2023\r\nparent_id: HACETTEPE-010\r\nkeywords: sosyal bilimler, lisans ders planı, öğrenci kuralları\r\n================\r\n\r\nEdebiyat Fakültesi, sosyal bilimlere yönelik temel akademik esasları belirler.\r\nDers planlarının yıllık güncellenmesi, Fakülte Yönetim Kurulunun onayına tabidir.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-03fb27afe403a1a228a11272eeadf554",
+    "file_path": "Hacettepe_Edebiyat_Fakultesi_Yonerge.txt",
+    "llm_cache_list": [
+      "default:extract:5806e93f91eac21da6b4edf67853621d",
+      "default:extract:1355d27f55790f8535cf4c705a46d395"
+    ],
+    "create_time": 1765286097,
+    "update_time": 1765286236,
+    "_id": "chunk-03fb27afe403a1a228a11272eeadf554"
+  },
+  "chunk-c35646b33216d1cd423aa783e7c56448": {
+    "tokens": 199,
+    "content": "=== METADATA ===\r\ndoc_id: HACETTEPE-SBF-FTR-201\r\ntitle: Fizyoterapi ve Rehabilitasyon Bölümü İç İşleyiş Kuralları\r\nlevel: 4\r\npath: ANAYASA/YOK/HACETTEPE/FAKULTE-SAGLIK/BOLUM-FIZYOTERAPI\r\njurisdiction: hacettepe\r\neffective_date: 2023-02-10\r\nsection_type: bölüm_kuralları\r\npriority: 3\r\nsource: ftr_bolumu_kurulu_2023\r\nparent_id: HACETTEPE-SBF-100\r\nkeywords: klinik uygulama, hasta güvenliği, ders devam şartı\r\n================\r\n\r\nFizyoterapi Bölümü öğrencileri, klinik uygulamalara başlamadan önce hasta\r\ngüvenliği eğitimi almak zorundadır. Uygulama derslerinde devam zorunluluğu\r\n%80’dir.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-c35646b33216d1cd423aa783e7c56448",
+    "file_path": "Hacettepe_Fizyoterapi_Bolumu_Kurallari.txt",
+    "llm_cache_list": [
+      "default:extract:2ae30e0efc15bf6ab35963543abf7417",
+      "default:extract:c29d5abba1a0674200e08ab898b4b9a1"
+    ],
+    "create_time": 1765286241,
+    "update_time": 1765286414,
+    "_id": "chunk-c35646b33216d1cd423aa783e7c56448"
+  },
+  "chunk-e44b9a9c5e6c61a47f478a062c5538a8": {
+    "tokens": 231,
+    "content": "=== METADATA ===\r\ndoc_id: HACETTEPE-IIBF-001\r\ntitle: İktisadi ve İdari Bilimler Fakültesi Akademik Yönergesi\r\nlevel: 3\r\npath: ANAYASA/YOK/HACETTEPE/FAKULTE-IIBF\r\njurisdiction: hacettepe\r\neffective_date: 2023-01-10\r\nsection_type: yönerge\r\npriority: 5\r\nsource: iibf_fakulte_kurulu_2023\r\nparent_id: HACETTEPE-010\r\nkeywords: fakülte kurulları, akademik işleyiş, ders planı, kalite yönetimi\r\n================\r\n\r\nİİBF bünyesindeki tüm bölümler, ders planlarını akademik yıl başında Fakülte\r\nKuruluna sunmakla yükümlüdür. Fakülte, program çıktılarının ölçülmesi ve\r\nakreditasyon süreçlerinin yönetilmesi konusunda sorumludur.\r\n\r\nÖğrencilerin danışmanlık süreçleri fakülte yönergesine uygun şekilde yürütülür.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-e44b9a9c5e6c61a47f478a062c5538a8",
+    "file_path": "Hacettepe_Iktisadi_Idari_Bilimler_Fakultesi_Yonerge.txt",
+    "llm_cache_list": [
+      "default:extract:32c9835b89b9952a359970607c022e71",
+      "default:extract:dc8d877f432a2e9ce4bdae57940f25b2"
+    ],
+    "create_time": 1765286242,
+    "update_time": 1765286401,
+    "_id": "chunk-e44b9a9c5e6c61a47f478a062c5538a8"
+  },
+  "chunk-5401104e1cc87fdcc564cb1d91814621": {
+    "tokens": 209,
+    "content": "=== METADATA ===\r\ndoc_id: HACETTEPE-IIBF-ECON-010\r\ntitle: İktisat Bölümü İç Düzenleme Metni\r\nlevel: 4\r\npath: ANAYASA/YOK/HACETTEPE/FAKULTE-IIBF/BOLUM-IKTISAT\r\njurisdiction: hacettepe\r\neffective_date: 2023-04-05\r\nsection_type: bölüm_kuralları\r\npriority: 3\r\nsource: iktisat_bolumu_kurulu_2023\r\nparent_id: HACETTEPE-IIBF-001\r\nkeywords: sınav kuralları, seminer dersleri, mezuniyet koşulları\r\n================\r\n\r\nİktisat Bölümü öğrencileri, seminer dersi kapsamında dönem sonunda özgün bir\r\naraştırma makalesi hazırlamakla yükümlüdür. Ara sınavlar ve final sınavları,\r\nüniversitenin merkezi sınav yönetmeliğine uygun yürütülür.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-5401104e1cc87fdcc564cb1d91814621",
+    "file_path": "Hacettepe_Iktisat_Bolumu_Duzenlemeleri.txt",
+    "llm_cache_list": [
+      "default:extract:487eb6af33519ef728e2536ffd6389d7",
+      "default:extract:4b946e38b62cef06b3cd0132f0e50a5c"
+    ],
+    "create_time": 1765286419,
+    "update_time": 1765286524,
+    "_id": "chunk-5401104e1cc87fdcc564cb1d91814621"
+  },
+  "chunk-14ac86eb0d95052192256382f4b0ca4d": {
+    "tokens": 201,
+    "content": "=== METADATA ===\r\ndoc_id: HACETTEPE-IIBF-BUS-011\r\ntitle: İşletme Bölümü Akademik Kuralları\r\nlevel: 4\r\npath: ANAYASA/YOK/HACETTEPE/FAKULTE-IIBF/BOLUM-ISLETME\r\njurisdiction: hacettepe\r\neffective_date: 2023-03-22\r\nsection_type: bölüm_kuralları\r\npriority: 3\r\nsource: isletme_bolumu_kurulu_2023\r\nparent_id: HACETTEPE-IIBF-001\r\nkeywords: proje sunumları, grup çalışmaları, ders geçme ölçütleri\r\n================\r\n\r\nİşletme Bölümü, dönem içi grup projelerinin notlandırılmasında bireysel katkı\r\ndeğerlendirmesini zorunlu tutmaktadır. Öğrenciler, dönem sonunda proje\r\nsunumu yapmakla yükümlüdür.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-14ac86eb0d95052192256382f4b0ca4d",
+    "file_path": "Hacettepe_Isletme_Bolumu_Duzenlemeleri.txt",
+    "llm_cache_list": [
+      "default:extract:0d2b103f7802c4b9c509e285b43b6714",
+      "default:extract:d8bc4add6ab11883e917e47a129611a5"
+    ],
+    "create_time": 1765286420,
+    "update_time": 1765286535,
+    "_id": "chunk-14ac86eb0d95052192256382f4b0ca4d"
+  },
+  "chunk-01f834e4cde6e65bd465a374d56610f6": {
+    "tokens": 187,
+    "content": "=== METADATA ===\r\ndoc_id: HACETTEPE-EDB-PSY-301\r\ntitle: Psikoloji Bölümü İç Düzenleme Metni\r\nlevel: 4\r\npath: ANAYASA/YOK/HACETTEPE/FAKULTE-EDEBIYAT/BOLUM-PSIKOLOJI\r\njurisdiction: hacettepe\r\neffective_date: 2023-04-01\r\nsection_type: bölüm_kuralları\r\npriority: 3\r\nsource: psikoloji_bolumu_kurulu_2023\r\nparent_id: HACETTEPE-EDB-300\r\nkeywords: araştırma yöntemleri, etik izin, laboratuvar çalışmaları\r\n================\r\n\r\nPsikoloji Bölümü öğrencileri araştırma projeleri için etik kurul onayı almakla\r\nyükümlüdür. Deneysel çalışmalar yalnızca bölüm laboratuvarlarında yürütülür.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-01f834e4cde6e65bd465a374d56610f6",
+    "file_path": "Hacettepe_Psikoloji_Bolumu_Duzenlemeleri.txt",
+    "llm_cache_list": [
+      "default:extract:e4b72ed3f600159d0967e7700c53ce6c",
+      "default:extract:168520060d18a84f649276ba1f999865"
+    ],
+    "create_time": 1765286540,
+    "update_time": 1765286671,
+    "_id": "chunk-01f834e4cde6e65bd465a374d56610f6"
+  },
+  "chunk-032f5071d0e5243079508ae6f7039490": {
+    "tokens": 190,
+    "content": "=== METADATA ===\r\ndoc_id: HACETTEPE-SBF-100\r\ntitle: Sağlık Bilimleri Fakültesi Akademik Esaslar Yönergesi\r\nlevel: 3\r\npath: ANAYASA/YOK/HACETTEPE/FAKULTE-SAGLIK\r\njurisdiction: hacettepe\r\neffective_date: 2022-11-14\r\nsection_type: yönerge\r\npriority: 5\r\nsource: saglik_bilimleri_fakultesi_kurul_2022\r\nparent_id: HACETTEPE-010\r\nkeywords: klinik eğitim, uygulamalı dersler, staj esasları\r\n================\r\n\r\nSağlık Bilimleri Fakültesi, klinik eğitim süreçlerini düzenleyen bu yönergeyi\r\nuygular. Tüm bölümlerin öğrencileri, dönem içinde uygulamalı derslerde\r\nyoklamaya tabidir.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-032f5071d0e5243079508ae6f7039490",
+    "file_path": "Hacettepe_Saglik_Bilimleri_Fakultesi_Yonerge.txt",
+    "llm_cache_list": [
+      "default:extract:f4597c285e68bb0fecc88971cb3497b1",
+      "default:extract:34678854e2192c2c30a49c9159bb13c1"
+    ],
+    "create_time": 1765286540,
+    "update_time": 1765286695,
+    "_id": "chunk-032f5071d0e5243079508ae6f7039490"
+  },
+  "chunk-5115662827ce22b026b9d9c87eb1a801": {
+    "tokens": 185,
+    "content": "=== METADATA ===\r\ndoc_id: HACETTEPE-EDB-HIST-302\r\ntitle: Tarih Bölümü Akademik Esasları\r\nlevel: 4\r\npath: ANAYASA/YOK/HACETTEPE/FAKULTE-EDEBIYAT/BOLUM-TARIH\r\njurisdiction: hacettepe\r\neffective_date: 2023-04-03\r\nsection_type: bölüm_kuralları\r\npriority: 3\r\nsource: tarih_bolumu_kurulu_2023\r\nparent_id: HACETTEPE-EDB-300\r\nkeywords: arşiv çalışmaları, dönem ödevi, kaynak gösterme kuralları\r\n================\r\n\r\nTarih Bölümü öğrencileri dönem ödevlerinde özgün kaynak gösterme tekniklerini\r\nkullanmalıdır. Arşiv çalışmalarında üniversitenin bilimsel etik ilkeleri geçerlidir.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-5115662827ce22b026b9d9c87eb1a801",
+    "file_path": "Hacettepe_Tarih_Bolumu_Duzenlemeleri.txt",
+    "llm_cache_list": [
+      "default:extract:a01a1b3f033cda3a2ead5e429f690c43",
+      "default:extract:36f348a0bdbdef7377fe3d4e80967a0d"
+    ],
+    "create_time": 1765286703,
+    "update_time": 1765286873,
+    "_id": "chunk-5115662827ce22b026b9d9c87eb1a801"
+  },
+  "chunk-178dfac6a54a061983550e24544941f3": {
+    "tokens": 256,
+    "content": "=== METADATA ===\r\ndoc_id: HACETTEPE-010\r\ntitle: Hacettepe Üniversitesi Akademik Yapılanma Genelgesi\r\nlevel: 2\r\npath: ANAYASA/YOK/HACETTEPE\r\njurisdiction: hacettepe\r\neffective_date: 2022-09-01\r\nsection_type: genelge\r\npriority: 7\r\nsource: hacettepe_rektorluk_genelge_2022\r\nparent_id: YOK-001\r\nkeywords: akademik takvim, program düzenleme, kalite güvence, kurul kararları\r\n================\r\n\r\nHacettepe Üniversitesi, YÖK tarafından belirlenen yükseköğretim esaslarına\r\nuygun olarak fakültelerin ve bölümlerin akademik işleyişini düzenler.\r\n\r\nTüm fakülteler, açacakları yeni program veya ders planı değişikliklerinde,\r\nüniversitenin kalite güvence komisyonuna yıllık rapor sunmakla yükümlüdür.\r\n\r\n2023 yılı itibarıyla her akademik birim için \"Akademik Değerlendirme ve İzleme\r\nKurulu\" kurulmuş olup, tüm program çıktılarının yıllık periyotta ölçülmesi\r\nzorunlu hale getirilmiştir.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-178dfac6a54a061983550e24544941f3",
+    "file_path": "hacettepe.txt",
+    "llm_cache_list": [
+      "default:extract:c76bd0ae9679cbe27e7e6e43ee2c8d03",
+      "default:extract:43a60d60e3f5bd949d227951d630ee96"
+    ],
+    "create_time": 1765286704,
+    "update_time": 1765286886,
+    "_id": "chunk-178dfac6a54a061983550e24544941f3"
+  },
+  "chunk-88071a7f4b538a317089e9404c7fbfd1": {
+    "tokens": 322,
+    "content": "=== METADATA ===\r\ndoc_id: HACETTEPE-MF-003\r\ntitle: Mühendislik Fakültesi Öğretim ve Yapılanma Yönergesi\r\nlevel: 3\r\npath: ANAYASA/YOK/HACETTEPE/FAKULTE-MUHENDISLIK\r\njurisdiction: hacettepe\r\neffective_date: 2023-02-15\r\nsection_type: yönerge\r\npriority: 5\r\nsource: hacettepe_muhendislik_fakultesi_kurul_2023\r\nparent_id: HACETTEPE-010\r\nkeywords: kurullar, laboratuvar, bölüm açma ölçütleri, akademik süreçler\r\n================\r\n\r\nHacettepe Üniversitesi Mühendislik Fakültesi, alt birimlerinin akademik\r\nişleyişini düzenleyen bu yönergeyi yürürlüğe koymuştur.\r\n\r\nBölümlerin:\r\n- ders planı güncellemelerini yılda en az bir kez Fakülte Kuruluna sunması,\r\n- akreditasyon süreci için yıllık öz-değerlendirme raporu hazırlaması,\r\n- laboratuvarların güvenlik ve bakım standartlarına uygun denetim raporu\r\ndüzenlemesi zorunludur.\r\n\r\nYeni bölüm açılış taleplerinde asgari olarak 5 tam zamanlı öğretim üyesi\r\nbulunması, önerilen ders planının YÖK standartlarına uygun olması ve fakülte\r\nbünyesinde gerekli alt yapı kapasitesinin sağlanması gerekir.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-88071a7f4b538a317089e9404c7fbfd1",
+    "file_path": "mühendislikfak.txt",
+    "llm_cache_list": [
+      "default:extract:b2b9eb905567a307d75a204d15e4b169",
+      "default:extract:a1a7ff43e9b619e765f183f2ec3628af"
+    ],
+    "create_time": 1765286892,
+    "update_time": 1765287060,
+    "_id": "chunk-88071a7f4b538a317089e9404c7fbfd1"
+  },
+  "chunk-0ded6e614525a040db3a57de81d5a8a3": {
+    "tokens": 212,
+    "content": "[METADATA]\r\nlayer: faculty-law\r\nuniversity: Hacettepe Üniversitesi\r\nfaculty: İktisadi ve İdari Bilimler Fakültesi\r\nparent: Üniversite_Akademik_Standartlar\r\nlaw_title: Fakülte Araştırma Yöntemleri ve Etik Esasları\r\nversion: 2023-Rev3\r\n\r\n[CONTENT]\r\nBu belge, İİBF bünyesindeki araştırma faaliyetlerinin yöntem ve etik kurallarını belirler.\r\n\r\nTemel ilkeler:\r\n- Fakülte bünyesindeki tüm araştırmalar Etik Kurul onayına tabidir.\r\n- Ekonometrik çalışma yapan araştırmacılar veri kaynaklarını şeffaf şekilde belirtmek zorundadır.\r\n- Anket çalışmalarında katılımcı aydınlatma yükümlülüğü zorunludur.\r\n- Öğrenci lisans tezlerinde açık veri kullanımı teşvik edilir.\r\n\r\nBu düzenleme fakültenin araştırma çıktılarında standartlaşmayı ve denetlenebilirliği sağlar.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-0ded6e614525a040db3a57de81d5a8a3",
+    "file_path": "Ozel_Kanun_Fakulte_IIBF_ArastirmaYontemleriEsaslari.txt",
+    "llm_cache_list": [
+      "default:extract:d4fc8ca4ac4f26271a68e81110013fc9",
+      "default:extract:7b785ddc41071ddfe476e329aae3eef3"
+    ],
+    "update_time": 1765287686,
+    "_id": "chunk-0ded6e614525a040db3a57de81d5a8a3",
+    "create_time": 0
+  },
+  "chunk-e5024abcab84fdfd5820bbe3c704f38e": {
+    "tokens": 223,
+    "content": "[METADATA]\r\nlayer: faculty-law\r\nuniversity: Hacettepe Üniversitesi\r\nfaculty: Mühendislik Fakültesi\r\nparent: Üniversite_Güvenlik_Yönergesi\r\nlaw_title: Laboratuvar Güvenliği ve Zorunlu Eğitim Esasları\r\nversion: 2021-Rev2\r\n\r\n[CONTENT]\r\nBu belge, mühendislik laboratuvarlarında uyulması gereken güvenlik protokollerini tanımlar.\r\n\r\nBaşlıca hükümler:\r\n- Tüm öğrenciler “Zorunlu Temel Laboratuvar Güvenliği Eğitimi”ni almak zorundadır.\r\n- Kimyasal maddelerle çalışan bölümlerde yıllık risk analizi yapılır.\r\n- Laboratuvarlarda kişisel koruyucu ekipman kullanımı zorunludur.\r\n- Bölüm laboratuvar sorumluları, acil durum ekipmanlarının periyodik kontrolünden sorumludur.\r\n\r\nBu belge, üniversitenin ana güvenlik yönergesinin mühendislik fakültesine uyarlanmış özel hükmüdür.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-e5024abcab84fdfd5820bbe3c704f38e",
+    "file_path": "Ozel_Kanun_Fakulte_Muhendislik_LabGuvenligi.txt",
+    "llm_cache_list": [
+      "default:extract:f35b4c2950bdf0253963df0be156945b",
+      "default:extract:da81b7b3b462c8be307e97a72ffcd774"
+    ],
+    "create_time": 1765286954,
+    "update_time": 1765287092,
+    "_id": "chunk-e5024abcab84fdfd5820bbe3c704f38e"
+  },
+  "chunk-165bba9b32ac38693476835d6cee7c29": {
+    "tokens": 235,
+    "content": "[METADATA]\r\nlayer: faculty-law\r\nuniversity: Hacettepe Üniversitesi\r\nfaculty: Tıp Fakültesi\r\nparent: Üniversite_Ic_Staj_Yönergesi\r\nlaw_title: Tıp Fakültesi Zorunlu Staj Uygulama Yönetmeliği\r\nversion: 2024-Rev1\r\n\r\n[CONTENT]\r\nBu belge, Hacettepe Üniversitesi Tıp Fakültesi öğrencilerinin klinik ve preklinik dönem\r\nstaj koşullarını düzenler.\r\n\r\nAna maddeler:\r\n- Klinik stajlar eğitim-öğretim yılının 3. sınıfından itibaren başlar.\r\n- Öğrencilerin her staj dönemi sonunda değerlendirme formu doldurması zorunludur.\r\n- Staj devamsızlık sınırı %20’dir.\r\n- Staj sorumlusu öğretim üyeleri değerlendirme raporlarını dönem sonunda fakülte kurulu\r\n  sekreterliğine teslim eder.\r\n\r\nBelge, Tıp Fakültesine özel olarak hazırlanmış olup üniversite genel staj yönergesinin alt düzenlemesidir.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-165bba9b32ac38693476835d6cee7c29",
+    "file_path": "Ozel_Kanun_Fakulte_Tip_StajYonetmeligi.txt",
+    "llm_cache_list": [
+      "default:extract:f2c25fb30318e2e90d917a7fd0adf627",
+      "default:extract:929df673eed6e39499b3c781658ff137"
+    ],
+    "create_time": 1765287099,
+    "update_time": 1765287215,
+    "_id": "chunk-165bba9b32ac38693476835d6cee7c29"
+  },
+  "chunk-12e577a2f6c0a6830495f85343b70c78": {
+    "tokens": 242,
+    "content": "[METADATA]\r\nlayer: university-law\r\nuniversity: Hacettepe Üniversitesi\r\nparent: Yükseköğretim Kurulu Kanunları\r\nlaw_title: 657 Akademik İstihdam Uygulama Esasları\r\nversion: 2023-Rev2\r\n\r\n[CONTENT]\r\nBu belge, Hacettepe Üniversitesi'nde 657 sayılı Devlet Memurları Kanunu’na bağlı olarak uygulanan\r\n“Akademik Personel İstihdam Esasları”nı açıklar.\r\n\r\nAna hükümler:\r\n- Akademik personelin istihdamı sözleşmeli ve kadrolu pozisyonlar şeklinde tanımlanır.\r\n- Atama süreçlerinde YÖK çerçeve yönetmeliği esas alınır.\r\n- Üniversite bünyesindeki akademik birimlere yapılacak yeni atamalarda kontenjan,\r\n  üniversite senatosu ve rektörlük onayı ile belirlenir.\r\n\r\nBelge, üniversitenin genel personel politikasının Anayasa madde 130 ve YÖK çerçeve hükümleriyle\r\nuyumlu olmasını temin eder.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-12e577a2f6c0a6830495f85343b70c78",
+    "file_path": "Ozel_Kanun_Uni_Hacettepe_657AkademikIstihdam.txt",
+    "llm_cache_list": [
+      "default:extract:7844cf99674763c77829735cde9e7aea",
+      "default:extract:fa399b7604ba34cea1f0e247a150a28e"
+    ],
+    "create_time": 1765287099,
+    "update_time": 1765287246,
+    "_id": "chunk-12e577a2f6c0a6830495f85343b70c78"
+  },
+  "chunk-2718d8e7b445b5ac5317aecfcf979db4": {
+    "tokens": 184,
+    "content": "[METADATA]\r\nlayer: university-law\r\nuniversity: Hacettepe Üniversitesi\r\nparent: YÖK_Kalite_Güvencesi_Yönergesi\r\nlaw_title: Hacettepe Kurumsal Kalite Güvence Çerçevesi\r\nversion: 2022-Rev1\r\n\r\n[CONTENT]\r\nBu belge, Hacettepe Üniversitesi iç kalite güvence süreçlerini tanımlar.\r\n\r\nAna noktalar:\r\n- Eğitim programlarının dönemlik değerlendirilmesi zorunludur.\r\n- Fakülteler kalite komisyonu bulundurmakla yükümlüdür.\r\n- Öğrenci geri bildirim raporları yılda iki kere toplanır.\r\n- Program çıktıları, YÖKAK standartlarıyla senkronize edilir.\r\n\r\nBelge, tüm akademik ve idari birimlerde kalite döngüsünün sürdürülebilirliğini garanti altına alır.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-2718d8e7b445b5ac5317aecfcf979db4",
+    "file_path": "Ozel_Kanun_Uni_Hacettepe_KaliteGuvence.txt",
+    "llm_cache_list": [
+      "default:extract:17c8c7287e52b839e88ce8c472c7c5a3",
+      "default:extract:bddfaf3902a80ee5cda311762d82f613"
+    ],
+    "create_time": 1765287250,
+    "update_time": 1765287352,
+    "_id": "chunk-2718d8e7b445b5ac5317aecfcf979db4"
+  },
+  "chunk-e05bb3a49124cede3cdc81e97398a0f8": {
+    "tokens": 265,
+    "content": "=== METADATA ===\r\ndoc_id: YOK-001\r\ntitle: Yükseköğretim Kurulu Temel İlke ve Düzenlemeleri\r\nlevel: 1\r\npath: ANAYASA/YOK\r\njurisdiction: ulusal\r\neffective_date: 2020-07-01\r\nsection_type: kurul_kararı\r\npriority: 10\r\nsource: resmi_gazete_2020_07_01\r\nparent_id: ANAYASA-000\r\nkeywords: yükseköğretim, kalite güvence, üniversite özerkliği\r\n================\r\n\r\nYükseköğretim Kurulu, üniversitelerin akademik ve idari yapılanmalarına ilişkin\r\ntemel ilkeleri belirler. Ülke genelindeki yükseköğretim kurumlarının program\r\naçma ve kapatma süreçleri, kalite güvence mekanizmaları ve akreditasyon\r\nçerçeveleri bu ilkelere göre düzenlenir.\r\n\r\nKurul, tüm üniversitelerde bölüm açılabilmesi için gerekli minimum kadro,\r\nfiziksel altyapı ve öğretim planı standartlarını belirler. Bu standartlar,\r\nilgili üniversite tarafından hazırlanacak yönetmeliklerde uyulması zorunlu\r\nesasları oluşturur.",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-e05bb3a49124cede3cdc81e97398a0f8",
+    "file_path": "yükseköğretimkurumu.txt",
+    "llm_cache_list": [
+      "default:extract:8761eb1da239debaae79326f85ab58aa",
+      "default:extract:c4c88312f438db7d8896674688110e13"
+    ],
+    "create_time": 1765287354,
+    "update_time": 1765287459,
+    "_id": "chunk-e05bb3a49124cede3cdc81e97398a0f8"
+  }
+}

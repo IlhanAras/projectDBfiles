@@ -1,0 +1,1974 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d13" for="edge" attr.name="truncate" attr.type="string" />
+  <key id="d12" for="edge" attr.name="created_at" attr.type="long" />
+  <key id="d11" for="edge" attr.name="file_path" attr.type="string" />
+  <key id="d10" for="edge" attr.name="source_id" attr.type="string" />
+  <key id="d9" for="edge" attr.name="keywords" attr.type="string" />
+  <key id="d8" for="edge" attr.name="description" attr.type="string" />
+  <key id="d7" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d6" for="node" attr.name="truncate" attr.type="string" />
+  <key id="d5" for="node" attr.name="created_at" attr.type="long" />
+  <key id="d4" for="node" attr.name="file_path" attr.type="string" />
+  <key id="d3" for="node" attr.name="source_id" attr.type="string" />
+  <key id="d2" for="node" attr.name="description" attr.type="string" />
+  <key id="d1" for="node" attr.name="entity_type" attr.type="string" />
+  <key id="d0" for="node" attr.name="entity_id" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="Hacettepe Üniversitesi Bilgisayar Mühendisliği Bölümü">
+      <data key="d0">Hacettepe Üniversitesi Bilgisayar Mühendisliği Bölümü</data>
+      <data key="d1">organization</data>
+      <data key="d2">Hacettepe University Department of Computer Engineering is responsible for various academic activities.</data>
+      <data key="d3">chunk-3f71a51c52164168ce28fdda1c0e5855</data>
+      <data key="d4">bilgisayar.txt</data>
+      <data key="d5">1765286091</data>
+      <data key="d6" />
+    </node>
+    <node id="Bilgisayar Laboratuvarları">
+      <data key="d0">Bilgisayar Laboratuvarları</data>
+      <data key="d1">location</data>
+      <data key="d2">Computer laboratories are where students conduct their experiments and projects.</data>
+      <data key="d3">chunk-3f71a51c52164168ce28fdda1c0e5855</data>
+      <data key="d4">bilgisayar.txt</data>
+      <data key="d5">1765286091</data>
+      <data key="d6" />
+    </node>
+    <node id="Akademik Dürüstlük Kuralları">
+      <data key="d0">Akademik Dürüstlük Kuralları</data>
+      <data key="d1">category</data>
+      <data key="d2">Academic Integrity Rules govern the behavior of students in academic settings.</data>
+      <data key="d3">chunk-3f71a51c52164168ce28fdda1c0e5855</data>
+      <data key="d4">bilgisayar.txt</data>
+      <data key="d5">1765286091</data>
+      <data key="d6" />
+    </node>
+    <node id="Tüm Proje ve Uygulama Dersleri">
+      <data key="d0">Tüm Proje ve Uygulama Dersleri</data>
+      <data key="d1">event</data>
+      <data key="d2">All project and application courses are subject to these rules.</data>
+      <data key="d3">chunk-3f71a51c52164168ce28fdda1c0e5855</data>
+      <data key="d4">bilgisayar.txt</data>
+      <data key="d5">1765286091</data>
+      <data key="d6" />
+    </node>
+    <node id="Metadatalar">
+      <data key="d0">Metadatalar</data>
+      <data key="d1">category</data>
+      <data key="d2">Metadata information is provided at the beginning of the text.</data>
+      <data key="d3">chunk-3f71a51c52164168ce28fdda1c0e5855</data>
+      <data key="d4">bilgisayar.txt</data>
+      <data key="d5">1765286091</data>
+      <data key="d6" />
+    </node>
+    <node id="Zorunlu Staj Dersi">
+      <data key="d0">Zorunlu Staj Dersi</data>
+      <data key="d3">chunk-3f71a51c52164168ce28fdda1c0e5855</data>
+      <data key="d2">The compulsory internship course is a requirement for students of Hacettepe University Department of Computer Engineering.&lt;SEP&gt;The Department of Computer Engineering is responsible for the compulsory internship course.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">bilgisayar.txt</data>
+      <data key="d5">1765286095</data>
+      <data key="d6" />
+    </node>
+    <node id="Laboratuvar Kullanım Saatleri">
+      <data key="d0">Laboratuvar Kullanım Saatleri</data>
+      <data key="d3">chunk-3f71a51c52164168ce28fdda1c0e5855</data>
+      <data key="d2">Laboratory usage hours are subject to specific regulations and require permission for use outside designated times.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">bilgisayar.txt</data>
+      <data key="d5">1765286095</data>
+      <data key="d6" />
+    </node>
+    <node id="Beslenme ve Diyetetik Bölümü">
+      <data key="d0">Beslenme ve Diyetetik Bölümü</data>
+      <data key="d1">organization</data>
+      <data key="d2">Beslenme ve Diyetetik Bölümü students are required to follow hygiene rules during laboratory classes.</data>
+      <data key="d3">chunk-16649cf90ebb35d015ac11b8b1e554dc</data>
+      <data key="d4">Hacettepe_Beslenme_Diyetetik_Bolumu_Kurallari.txt</data>
+      <data key="d5">1765286226</data>
+      <data key="d6" />
+    </node>
+    <node id="Laboratuvar Dersleri">
+      <data key="d0">Laboratuvar Dersleri</data>
+      <data key="d1">event</data>
+      <data key="d2">Laboratory classes for nutrition and dietetics students</data>
+      <data key="d3">chunk-16649cf90ebb35d015ac11b8b1e554dc</data>
+      <data key="d4">Hacettepe_Beslenme_Diyetetik_Bolumu_Kurallari.txt</data>
+      <data key="d5">1765286226</data>
+      <data key="d6" />
+    </node>
+    <node id="Uygulama Raporları">
+      <data key="d0">Uygulama Raporları</data>
+      <data key="d1">content</data>
+      <data key="d2">Application reports submitted by students at the end of each semester</data>
+      <data key="d3">chunk-16649cf90ebb35d015ac11b8b1e554dc</data>
+      <data key="d4">Hacettepe_Beslenme_Diyetetik_Bolumu_Kurallari.txt</data>
+      <data key="d5">1765286226</data>
+      <data key="d6" />
+    </node>
+    <node id="Hacettepe">
+      <data key="d0">Hacettepe</data>
+      <data key="d1">location</data>
+      <data key="d2">Hacettepe is a university in Turkey.&lt;SEP&gt;Hacettepe is a university in Ankara, Turkey.&lt;SEP&gt;Hacettepe is the university where the faculty of health sciences is located.&lt;SEP&gt;Hacettepe is a location associated with Hacettepe Üniversitesi Mühendislik Fakültesi.</data>
+      <data key="d3">chunk-16649cf90ebb35d015ac11b8b1e554dc&lt;SEP&gt;chunk-03fb27afe403a1a228a11272eeadf554&lt;SEP&gt;chunk-032f5071d0e5243079508ae6f7039490&lt;SEP&gt;chunk-88071a7f4b538a317089e9404c7fbfd1</data>
+      <data key="d4">Hacettepe_Beslenme_Diyetetik_Bolumu_Kurallari.txt&lt;SEP&gt;Hacettepe_Edebiyat_Fakultesi_Yonerge.txt&lt;SEP&gt;Hacettepe_Saglik_Bilimleri_Fakultesi_Yonerge.txt&lt;SEP&gt;mühendislikfak.txt</data>
+      <data key="d5">1765287060</data>
+      <data key="d6" />
+    </node>
+    <node id="YÖK">
+      <data key="d0">YÖK</data>
+      <data key="d1">organization</data>
+      <data key="d2">YÖK (Higher Education Council) governs higher education in Turkey.&lt;SEP&gt;YÖK stands for YÖK, an abbreviation referring to the Higher Education Board in Turkey.&lt;SEP&gt;YÖK is the Council of Higher Education governing academic policies across Turkey.&lt;SEP&gt;YÖK represents the Higher Education Board, overseeing higher education in Turkey.&lt;SEP&gt;YÖK (Yükseköğretim Kurulu) is the Council of Higher Education in Turkey, which sets the standards for higher education institutions.&lt;SEP&gt;The YÖK is the governing body for universities.</data>
+      <data key="d3">chunk-16649cf90ebb35d015ac11b8b1e554dc&lt;SEP&gt;chunk-03fb27afe403a1a228a11272eeadf554&lt;SEP&gt;chunk-14ac86eb0d95052192256382f4b0ca4d&lt;SEP&gt;chunk-01f834e4cde6e65bd465a374d56610f6&lt;SEP&gt;chunk-178dfac6a54a061983550e24544941f3&lt;SEP&gt;chunk-2718d8e7b445b5ac5317aecfcf979db4</data>
+      <data key="d4">Hacettepe_Beslenme_Diyetetik_Bolumu_Kurallari.txt&lt;SEP&gt;Hacettepe_Edebiyat_Fakultesi_Yonerge.txt&lt;SEP&gt;Hacettepe_Isletme_Bolumu_Duzenlemeleri.txt&lt;SEP&gt;Hacettepe_Psikoloji_Bolumu_Duzenlemeleri.txt&lt;SEP&gt;hacettepe.txt&lt;SEP&gt;Ozel_Kanun_Uni_Hacettepe_KaliteGuvence.txt</data>
+      <data key="d5">1765287352</data>
+      <data key="d6" />
+    </node>
+    <node id="Beslenme ve Diyetetik Kurulu">
+      <data key="d0">Beslenme ve Diyetetik Kurulu</data>
+      <data key="d1">organization</data>
+      <data key="d2">The Beslenme ve Diyetetik Kurulu (Nutrition and Dietetics Council) oversees the department's curriculum and policies.</data>
+      <data key="d3">chunk-16649cf90ebb35d015ac11b8b1e554dc</data>
+      <data key="d4">Hacettepe_Beslenme_Diyetetik_Bolumu_Kurallari.txt</data>
+      <data key="d5">1765286226</data>
+      <data key="d6" />
+    </node>
+    <node id="Edebiyat Fakültesi">
+      <data key="d0">Edebiyat Fakültesi</data>
+      <data key="d1">organization</data>
+      <data key="d2">Edebiyat Fakültesi is a faculty that determines the fundamental academic principles for social sciences.</data>
+      <data key="d3">chunk-03fb27afe403a1a228a11272eeadf554</data>
+      <data key="d4">Hacettepe_Edebiyat_Fakultesi_Yonerge.txt</data>
+      <data key="d5">1765286236</data>
+      <data key="d6" />
+    </node>
+    <node id="HACETTEPE-EDB-300">
+      <data key="d0">HACETTEPE-EDB-300</data>
+      <data key="d1">document</data>
+      <data key="d2">HACETTEPE-EDB-300 is a document containing the rules and regulations of Edebiyat Fakültesi.</data>
+      <data key="d3">chunk-03fb27afe403a1a228a11272eeadf554&lt;SEP&gt;chunk-01f834e4cde6e65bd465a374d56610f6</data>
+      <data key="d4">Hacettepe_Edebiyat_Fakultesi_Yonerge.txt</data>
+      <data key="d5">1765286236</data>
+      <data key="d6" />
+    </node>
+    <node id="Edebiyat Fakültesi Kurulu">
+      <data key="d0">Edebiyat Fakültesi Kurulu</data>
+      <data key="d1">organization</data>
+      <data key="d2">Edebiyat Fakültesi Kurulu is an administrative body of the Edebiyat Fakültesi.</data>
+      <data key="d3">chunk-03fb27afe403a1a228a11272eeadf554</data>
+      <data key="d4">Hacettepe_Edebiyat_Fakultesi_Yonerge.txt</data>
+      <data key="d5">1765286236</data>
+      <data key="d6" />
+    </node>
+    <node id="Ankara">
+      <data key="d0">Ankara</data>
+      <data key="d1">location</data>
+      <data key="d2">Ankara is a city where Hacettepe University is located.</data>
+      <data key="d3">chunk-03fb27afe403a1a228a11272eeadf554</data>
+      <data key="d4">Hacettepe_Edebiyat_Fakultesi_Yonerge.txt</data>
+      <data key="d5">1765286236</data>
+      <data key="d6" />
+    </node>
+    <node id="İktisadi ve İdari Bilimler Fakültesi">
+      <data key="d0">İktisadi ve İdari Bilimler Fakültesi</data>
+      <data key="d1">organization</data>
+      <data key="d2">The Economics and Administrative Sciences Faculty is responsible for overseeing the academic functioning of its departments.&lt;SEP&gt;İktisadi ve İdari Bilimler Fakültesi is the name of the faculty, which translates to "Faculty of Economic and Administrative Sciences" within Hacettepe Üniversitesi.</data>
+      <data key="d3">chunk-e44b9a9c5e6c61a47f478a062c5538a8&lt;SEP&gt;chunk-0ded6e614525a040db3a57de81d5a8a3</data>
+      <data key="d4">Hacettepe_Iktisadi_Idari_Bilimler_Fakultesi_Yonerge.txt&lt;SEP&gt;Ozel_Kanun_Fakulte_IIBF_ArastirmaYontemleriEsaslari.txt</data>
+      <data key="d5">1765287686</data>
+      <data key="d6" />
+    </node>
+    <node id="HACETTEPE">
+      <data key="d0">HACETTEPE</data>
+      <data key="d1">university</data>
+      <data key="d2">Hacettepe University is a public university located in Ankara, Turkey.&lt;SEP&gt;Hacettepe University, where the Department of History is located.</data>
+      <data key="d3">chunk-e44b9a9c5e6c61a47f478a062c5538a8&lt;SEP&gt;chunk-5115662827ce22b026b9d9c87eb1a801</data>
+      <data key="d4">Hacettepe_Iktisadi_Idari_Bilimler_Fakultesi_Yonerge.txt&lt;SEP&gt;Hacettepe_Tarih_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d5">1765286873</data>
+      <data key="d6" />
+    </node>
+    <node id="İİBF">
+      <data key="d0">İİBF</data>
+      <data key="d1">organization</data>
+      <data key="d2">The Institute of Social Sciences (İİBF) is an administrative unit within Hacettepe University.</data>
+      <data key="d3">chunk-e44b9a9c5e6c61a47f478a062c5538a8</data>
+      <data key="d4">Hacettepe_Iktisadi_Idari_Bilimler_Fakultesi_Yonerge.txt</data>
+      <data key="d5">1765286401</data>
+      <data key="d6" />
+    </node>
+    <node id="Ders Planı">
+      <data key="d0">Ders Planı</data>
+      <data key="d1">category</data>
+      <data key="d2">A course plan is a detailed outline of the curriculum and academic requirements for a specific program or course.</data>
+      <data key="d3">chunk-e44b9a9c5e6c61a47f478a062c5538a8</data>
+      <data key="d4">Hacettepe_Iktisadi_Idari_Bilimler_Fakultesi_Yonerge.txt</data>
+      <data key="d5">1765286401</data>
+      <data key="d6" />
+    </node>
+    <node id="Yönerge">
+      <data key="d0">Yönerge</data>
+      <data key="d1">document</data>
+      <data key="d2">A regulation or guideline is a formal, authoritative document outlining policies and procedures for an organization.</data>
+      <data key="d3">chunk-e44b9a9c5e6c61a47f478a062c5538a8</data>
+      <data key="d4">Hacettepe_Iktisadi_Idari_Bilimler_Fakultesi_Yonerge.txt</data>
+      <data key="d5">1765286401</data>
+      <data key="d6" />
+    </node>
+    <node id="Akademik Yıl Başında">
+      <data key="d0">Akademik Yıl Başında</data>
+      <data key="d1">time</data>
+      <data key="d2">At the beginning of the academic year, faculties are responsible for submitting course plans to the relevant authorities.</data>
+      <data key="d3">chunk-e44b9a9c5e6c61a47f478a062c5538a8</data>
+      <data key="d4">Hacettepe_Iktisadi_Idari_Bilimler_Fakultesi_Yonerge.txt</data>
+      <data key="d5">1765286401</data>
+      <data key="d6" />
+    </node>
+    <node id="Akademik Yıl">
+      <data key="d0">Akademik Yıl</data>
+      <data key="d1">time</data>
+      <data key="d2">The academic year is a period of time used for organizational and educational purposes.</data>
+      <data key="d3">chunk-e44b9a9c5e6c61a47f478a062c5538a8</data>
+      <data key="d4">Hacettepe_Iktisadi_Idari_Bilimler_Fakultesi_Yonerge.txt</data>
+      <data key="d5">1765286401</data>
+      <data key="d6" />
+    </node>
+    <node id="Fakülte Kurulları">
+      <data key="d0">Fakülte Kurulları</data>
+      <data key="d1">category</data>
+      <data key="d2">Faculty councils are governing bodies responsible for decision-making within faculties.</data>
+      <data key="d3">chunk-e44b9a9c5e6c61a47f478a062c5538a8</data>
+      <data key="d4">Hacettepe_Iktisadi_Idari_Bilimler_Fakultesi_Yonerge.txt</data>
+      <data key="d5">1765286401</data>
+      <data key="d6" />
+    </node>
+    <node id="HACETTEPE-SBF-FTR-201">
+      <data key="d0">HACETTEPE-SBF-FTR-201</data>
+      <data key="d1">document</data>
+      <data key="d2">HACETTEPE-SBF-FTR-201 is a metadata document containing rules for the Fizyoterapi ve Rehabilitasyon Bölüm.</data>
+      <data key="d3">chunk-c35646b33216d1cd423aa783e7c56448</data>
+      <data key="d4">Hacettepe_Fizyoterapi_Bolumu_Kurallari.txt</data>
+      <data key="d5">1765286414</data>
+      <data key="d6" />
+    </node>
+    <node id="Fizyoterapi ve Rehabilitasyon Bölümü">
+      <data key="d0">Fizyoterapi ve Rehabilitasyon Bölümü</data>
+      <data key="d1">organization</data>
+      <data key="d2">Fizyoterapi ve Rehabilitasyon Bölümü is a department within Hacettepe University Faculty of Health Sciences that deals with physical therapy and rehabilitation.</data>
+      <data key="d3">chunk-c35646b33216d1cd423aa783e7c56448</data>
+      <data key="d4">Hacettepe_Fizyoterapi_Bolumu_Kurallari.txt</data>
+      <data key="d5">1765286414</data>
+      <data key="d6" />
+    </node>
+    <node id="Hacettepe University Faculty of Health Sciences">
+      <data key="d0">Hacettepe University Faculty of Health Sciences</data>
+      <data key="d1">organization</data>
+      <data key="d2">Hacettepe University Faculty of Health Sciences is an institution that offers various health sciences programs, including physical therapy and rehabilitation.</data>
+      <data key="d3">chunk-c35646b33216d1cd423aa783e7c56448</data>
+      <data key="d4">Hacettepe_Fizyoterapi_Bolumu_Kurallari.txt</data>
+      <data key="d5">1765286414</data>
+      <data key="d6" />
+    </node>
+    <node id="Fizyoterapi Bölümü öğrencileri">
+      <data key="d0">Fizyoterapi Bölümü öğrencileri</data>
+      <data key="d1">group</data>
+      <data key="d2">Fizyoterapi Bölümü students are individuals enrolled in the Fizyoterapi ve Rehabilitasyon Bölümü department at Hacettepe University Faculty of Health Sciences.</data>
+      <data key="d3">chunk-c35646b33216d1cd423aa783e7c56448</data>
+      <data key="d4">Hacettepe_Fizyoterapi_Bolumu_Kurallari.txt</data>
+      <data key="d5">1765286414</data>
+      <data key="d6" />
+    </node>
+    <node id="klinik uygulama">
+      <data key="d0">klinik uygulama</data>
+      <data key="d1">concept</data>
+      <data key="d2">Klinik Uygulama is a concept referring to clinical applications or practices in physical therapy and rehabilitation.</data>
+      <data key="d3">chunk-c35646b33216d1cd423aa783e7c56448</data>
+      <data key="d4">Hacettepe_Fizyoterapi_Bolumu_Kurallari.txt</data>
+      <data key="d5">1765286414</data>
+      <data key="d6" />
+    </node>
+    <node id="hasta güvenliği">
+      <data key="d0">hasta güvenliği</data>
+      <data key="d1">concept</data>
+      <data key="d2">Hasta Güvenliği is a concept emphasizing patient safety in medical procedures, particularly relevant in physical therapy and rehabilitation settings.</data>
+      <data key="d3">chunk-c35646b33216d1cd423aa783e7c56448</data>
+      <data key="d4">Hacettepe_Fizyoterapi_Bolumu_Kurallari.txt</data>
+      <data key="d5">1765286414</data>
+      <data key="d6" />
+    </node>
+    <node id="ders devam şartı">
+      <data key="d0">ders devam şartı</data>
+      <data key="d1">concept</data>
+      <data key="d2">Ders Devam Şartı refers to the condition of continuing classes or courses, specifically mentioned as 80% attendance requirement for Fizyoterapi Bölümü students.</data>
+      <data key="d3">chunk-c35646b33216d1cd423aa783e7c56448</data>
+      <data key="d4">Hacettepe_Fizyoterapi_Bolumu_Kurallari.txt</data>
+      <data key="d5">1765286414</data>
+      <data key="d6" />
+    </node>
+    <node id="YOK">
+      <data key="d0">YOK</data>
+      <data key="d1">organization</data>
+      <data key="d2">YÖK stands for Yükseköğretim Kurulu, which is the Council of Higher Education in Turkey.&lt;SEP&gt;YOK stands for YÖK, which is an abbreviation for the Council of Higher Education.&lt;SEP&gt;The Council for Higher Education is responsible for overseeing higher education institutions in Turkey.&lt;SEP&gt;YOK is an organization that regulates universities like Hacettepe Üniversitesi Mühendislik Fakültesi.</data>
+      <data key="d3">chunk-c35646b33216d1cd423aa783e7c56448&lt;SEP&gt;chunk-032f5071d0e5243079508ae6f7039490&lt;SEP&gt;chunk-5115662827ce22b026b9d9c87eb1a801&lt;SEP&gt;chunk-88071a7f4b538a317089e9404c7fbfd1</data>
+      <data key="d4">Hacettepe_Fizyoterapi_Bolumu_Kurallari.txt&lt;SEP&gt;Hacettepe_Saglik_Bilimleri_Fakultesi_Yonerge.txt&lt;SEP&gt;Hacettepe_Tarih_Bolumu_Duzenlemeleri.txt&lt;SEP&gt;mühendislikfak.txt</data>
+      <data key="d5">1765287060</data>
+      <data key="d6" />
+    </node>
+    <node id="hasta güvenliği eğitimi">
+      <data key="d0">hasta güvenliği eğitimi</data>
+      <data key="d3">chunk-c35646b33216d1cd423aa783e7c56448</data>
+      <data key="d2">Fizyoterapi Bölümü students are required to undergo an education on patient safety (Hasta Güvenliği Eğitimi) before engaging in clinical applications.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">Hacettepe_Fizyoterapi_Bolumu_Kurallari.txt</data>
+      <data key="d5">1765286418</data>
+      <data key="d6" />
+    </node>
+    <node id="İktisat Bölümü">
+      <data key="d0">İktisat Bölümü</data>
+      <data key="d1">organization</data>
+      <data key="d2">The Department of Economics at Hacettepe University is responsible for managing student affairs and academic programs.</data>
+      <data key="d3">chunk-5401104e1cc87fdcc564cb1d91814621</data>
+      <data key="d4">Hacettepe_Iktisat_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d5">1765286524</data>
+      <data key="d6" />
+    </node>
+    <node id="Hacettepe Üniversitesi">
+      <data key="d0">Hacettepe Üniversitesi</data>
+      <data key="d1">organization</data>
+      <data key="d2">Hacettepe Üniversitesi, a public research university in Turkey, oversees the activities of its departments, including İktisat Bölümü and the Psychology Department. As a Turkish university, it follows the high education guidelines set by YÖK (Yüksekögretim Kurulu). Hacettepe University is also home to the Tıp Fakültesi students who undergo clinical and preklinik staj.
+
+The institution is governed by the Yüksekögretim Kurulu Kanunları, indicating its adherence to Turkey's higher education laws. As a public university, it plays a significant role in Turkey's academic landscape.&lt;SEP&gt;Hacettepe Üniversitesi is a university that hosts various faculties, including the Fakülte.</data>
+      <data key="d3">chunk-5401104e1cc87fdcc564cb1d91814621&lt;SEP&gt;chunk-14ac86eb0d95052192256382f4b0ca4d&lt;SEP&gt;chunk-01f834e4cde6e65bd465a374d56610f6&lt;SEP&gt;chunk-178dfac6a54a061983550e24544941f3&lt;SEP&gt;chunk-e5024abcab84fdfd5820bbe3c704f38e&lt;SEP&gt;chunk-165bba9b32ac38693476835d6cee7c29&lt;SEP&gt;chunk-12e577a2f6c0a6830495f85343b70c78&lt;SEP&gt;chunk-2718d8e7b445b5ac5317aecfcf979db4&lt;SEP&gt;chunk-0ded6e614525a040db3a57de81d5a8a3</data>
+      <data key="d4">Hacettepe_Iktisat_Bolumu_Duzenlemeleri.txt&lt;SEP&gt;Hacettepe_Isletme_Bolumu_Duzenlemeleri.txt&lt;SEP&gt;Hacettepe_Psikoloji_Bolumu_Duzenlemeleri.txt&lt;SEP&gt;hacettepe.txt&lt;SEP&gt;Ozel_Kanun_Fakulte_Muhendislik_LabGuvenligi.txt&lt;SEP&gt;Ozel_Kanun_Fakulte_Tip_StajYonetmeligi.txt&lt;SEP&gt;Ozel_Kanun_Uni_Hacettepe_657AkademikIstihdam.txt&lt;SEP&gt;Ozel_Kanun_Uni_Hacettepe_KaliteGuvence.txt&lt;SEP&gt;Ozel_Kanun_Fakulte_IIBF_ArastirmaYontemleriEsaslari.txt</data>
+      <data key="d5">1765287686</data>
+      <data key="d6" />
+    </node>
+    <node id="İktisat Bölümü öğrencileri">
+      <data key="d0">İktisat Bölümü öğrencileri</data>
+      <data key="d1">group</data>
+      <data key="d2">The students of the Department of Economics are responsible for completing various academic requirements and projects.</data>
+      <data key="d3">chunk-5401104e1cc87fdcc564cb1d91814621</data>
+      <data key="d4">Hacettepe_Iktisat_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d5">1765286524</data>
+      <data key="d6" />
+    </node>
+    <node id="İktisat Bölümü öğrenci adayları">
+      <data key="d0">İktisat Bölümü öğrenci adayları</data>
+      <data key="d1">group</data>
+      <data key="d2">The students who apply to the Department of Economics are required to meet specific admission requirements.</data>
+      <data key="d3">chunk-5401104e1cc87fdcc564cb1d91814621</data>
+      <data key="d4">Hacettepe_Iktisat_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d5">1765286524</data>
+      <data key="d6" />
+    </node>
+    <node id="İşletme Bölümü">
+      <data key="d0">İşletme Bölümü</data>
+      <data key="d1">department</data>
+      <data key="d2">The Department of Business Administration is responsible for managing and overseeing its academic policies.</data>
+      <data key="d3">chunk-14ac86eb0d95052192256382f4b0ca4d</data>
+      <data key="d4">Hacettepe_Isletme_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d5">1765286535</data>
+      <data key="d6" />
+    </node>
+    <node id="Proje Sunumları">
+      <data key="d0">Proje Sunumları</data>
+      <data key="d1">content</data>
+      <data key="d2">Project presentations are an essential part of the program, where students present their projects to the faculty.</data>
+      <data key="d3">chunk-14ac86eb0d95052192256382f4b0ca4d</data>
+      <data key="d4">Hacettepe_Isletme_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d5">1765286535</data>
+      <data key="d6" />
+    </node>
+    <node id="Grup Çalışmaları">
+      <data key="d0">Grup Çalışmaları</data>
+      <data key="d1">concept</data>
+      <data key="d2">Group studies refer to collaborative efforts between students, which are encouraged in the department's curriculum.</data>
+      <data key="d3">chunk-14ac86eb0d95052192256382f4b0ca4d</data>
+      <data key="d4">Hacettepe_Isletme_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d5">1765286535</data>
+      <data key="d6" />
+    </node>
+    <node id="Ders Geçme Ölçütleri">
+      <data key="d0">Ders Geçme Ölçütleri</data>
+      <data key="d1">category</data>
+      <data key="d2">Course passing criteria refer to the standards that must be met by students to pass a course.</data>
+      <data key="d3">chunk-14ac86eb0d95052192256382f4b0ca4d</data>
+      <data key="d4">Hacettepe_Isletme_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d5">1765286535</data>
+      <data key="d6" />
+    </node>
+    <node id="seminer dersleri">
+      <data key="d0">seminer dersleri</data>
+      <data key="d3">chunk-5401104e1cc87fdcc564cb1d91814621</data>
+      <data key="d2">The students of the Department of Economics are required to complete seminar courses as part of their academic program.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">Hacettepe_Iktisat_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d5">1765286537</data>
+      <data key="d6" />
+    </node>
+    <node id="ara sınavlar ve final sınavları">
+      <data key="d0">ara sınavlar ve final sınavları</data>
+      <data key="d3">chunk-5401104e1cc87fdcc564cb1d91814621</data>
+      <data key="d2">The mid-term and final exams for the Department of Economics students are conducted according to the university's central examination regulations.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">Hacettepe_Iktisat_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d5">1765286538</data>
+      <data key="d6" />
+    </node>
+    <node id="araştırma makalesi">
+      <data key="d0">araştırma makalesi</data>
+      <data key="d3">chunk-5401104e1cc87fdcc564cb1d91814621</data>
+      <data key="d2">The seminar courses require students to prepare an original research paper as part of their academic project.&lt;SEP&gt;The original research paper is a key component of the seminar courses for the students of the Department of Economics.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">Hacettepe_Iktisat_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d5">1765286538</data>
+      <data key="d6" />
+    </node>
+    <node id="Psikoloji Bölümü İç Düzenleme Metni">
+      <data key="d0">Psikoloji Bölümü İç Düzenleme Metni</data>
+      <data key="d1">document</data>
+      <data key="d2">This document outlines the internal regulations of the Psychology Department.</data>
+      <data key="d3">chunk-01f834e4cde6e65bd465a374d56610f6</data>
+      <data key="d4">Hacettepe_Psikoloji_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d5">1765286671</data>
+      <data key="d6" />
+    </node>
+    <node id="HACETTEPE-EDB-PSY-301">
+      <data key="d0">HACETTEPE-EDB-PSY-301</data>
+      <data key="d1">documentid</data>
+      <data key="d2">The document is identified as HACETTEPE-EDB-PSY-301.</data>
+      <data key="d3">chunk-01f834e4cde6e65bd465a374d56610f6</data>
+      <data key="d4">Hacettepe_Psikoloji_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d5">1765286671</data>
+      <data key="d6" />
+    </node>
+    <node id="Psikoloji Bölümü">
+      <data key="d0">Psikoloji Bölümü</data>
+      <data key="d1">department</data>
+      <data key="d2">The Psychology Department is a faculty unit within the university.</data>
+      <data key="d3">chunk-01f834e4cde6e65bd465a374d56610f6</data>
+      <data key="d4">Hacettepe_Psikoloji_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d5">1765286671</data>
+      <data key="d6" />
+    </node>
+    <node id="Anayasa">
+      <data key="d0">Anayasa</data>
+      <data key="d1">organization</data>
+      <data key="d2">Anayasa refers to the regulatory framework governing the university's operations.</data>
+      <data key="d3">chunk-01f834e4cde6e65bd465a374d56610f6</data>
+      <data key="d4">Hacettepe_Psikoloji_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d5">1765286671</data>
+      <data key="d6" />
+    </node>
+    <node id="Fakülte-Edebiyat">
+      <data key="d0">Fakülte-Edebiyat</data>
+      <data key="d1">department</data>
+      <data key="d2">Fakülte-Edebiyat refers to the Faculty of Letters and Sciences at Hacettepe University.&lt;SEP&gt;The Faculty of Letters at Hacettepe University</data>
+      <data key="d3">chunk-01f834e4cde6e65bd465a374d56610f6&lt;SEP&gt;chunk-5115662827ce22b026b9d9c87eb1a801</data>
+      <data key="d4">Hacettepe_Psikoloji_Bolumu_Duzenlemeleri.txt&lt;SEP&gt;Hacettepe_Tarih_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d5">1765286873</data>
+      <data key="d6" />
+    </node>
+    <node id="research proyecto">
+      <data key="d0">research proyecto</data>
+      <data key="d1">category</data>
+      <data key="d2">Research projects are a crucial aspect of academic work.</data>
+      <data key="d3">chunk-01f834e4cde6e65bd465a374d56610f6</data>
+      <data key="d4">Hacettepe_Psikoloji_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d5">1765286671</data>
+      <data key="d6" />
+    </node>
+    <node id="Sağlık Bilimleri Fakültesi">
+      <data key="d0">Sağlık Bilimleri Fakültesi</data>
+      <data key="d1">organization</data>
+      <data key="d2">The department of health sciences faculty is responsible for implementing this regulation.</data>
+      <data key="d3">chunk-032f5071d0e5243079508ae6f7039490</data>
+      <data key="d4">Hacettepe_Saglik_Bilimleri_Fakultesi_Yonerge.txt</data>
+      <data key="d5">1765286695</data>
+      <data key="d6" />
+    </node>
+    <node id="Klinik Eğitim">
+      <data key="d0">Klinik Eğitim</data>
+      <data key="d1">concept</data>
+      <data key="d2">Clinical training is a process where students gain practical experience in their field.</data>
+      <data key="d3">chunk-032f5071d0e5243079508ae6f7039490</data>
+      <data key="d4">Hacettepe_Saglik_Bilimleri_Fakultesi_Yonerge.txt</data>
+      <data key="d5">1765286695</data>
+      <data key="d6" />
+    </node>
+    <node id="Uygulamalı Dersler">
+      <data key="d0">Uygulamalı Dersler</data>
+      <data key="d1">concept</data>
+      <data key="d2">Applied lessons are classes that focus on hands-on learning.</data>
+      <data key="d3">chunk-032f5071d0e5243079508ae6f7039490</data>
+      <data key="d4">Hacettepe_Saglik_Bilimleri_Fakultesi_Yonerge.txt</data>
+      <data key="d5">1765286695</data>
+      <data key="d6" />
+    </node>
+    <node id="Staj Esasları">
+      <data key="d0">Staj Esasları</data>
+      <data key="d1">concept</data>
+      <data key="d2">Internship guidelines outline the requirements for students to participate in internships.</data>
+      <data key="d3">chunk-032f5071d0e5243079508ae6f7039490</data>
+      <data key="d4">Hacettepe_Saglik_Bilimleri_Fakultesi_Yonerge.txt</data>
+      <data key="d5">1765286695</data>
+      <data key="d6" />
+    </node>
+    <node id="Hacettepe-SBF-100">
+      <data key="d0">Hacettepe-SBF-100</data>
+      <data key="d1">document</data>
+      <data key="d2">Hacettepe-SBF-100 is the document ID of this regulation.</data>
+      <data key="d3">chunk-032f5071d0e5243079508ae6f7039490</data>
+      <data key="d4">Hacettepe_Saglik_Bilimleri_Fakultesi_Yonerge.txt</data>
+      <data key="d5">1765286695</data>
+      <data key="d6" />
+    </node>
+    <node id="ANAYASA">
+      <data key="d0">ANAYASA</data>
+      <data key="d1">category</data>
+      <data key="d2">Anayasa is a category that includes regulations and policies.&lt;SEP&gt;The Constitution Department, part of Hacettepe University's educational system&lt;SEP&gt;ANAYASA is a category related to the regulation.</data>
+      <data key="d3">chunk-032f5071d0e5243079508ae6f7039490&lt;SEP&gt;chunk-5115662827ce22b026b9d9c87eb1a801&lt;SEP&gt;chunk-88071a7f4b538a317089e9404c7fbfd1</data>
+      <data key="d4">Hacettepe_Saglik_Bilimleri_Fakultesi_Yonerge.txt&lt;SEP&gt;Hacettepe_Tarih_Bolumu_Duzenlemeleri.txt&lt;SEP&gt;mühendislikfak.txt</data>
+      <data key="d5">1765287060</data>
+      <data key="d6" />
+    </node>
+    <node id="Dönem İçinde">
+      <data key="d0">Dönem İçinde</data>
+      <data key="d3">chunk-032f5071d0e5243079508ae6f7039490</data>
+      <data key="d2">Students participate in applied lessons throughout the semester.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">Hacettepe_Saglik_Bilimleri_Fakultesi_Yonerge.txt</data>
+      <data key="d5">1765286699</data>
+      <data key="d6" />
+    </node>
+    <node id="Tüm Bölümlerin Öğrencileri">
+      <data key="d0">Tüm Bölümlerin Öğrencileri</data>
+      <data key="d3">chunk-032f5071d0e5243079508ae6f7039490</data>
+      <data key="d2">All students from various departments are subject to the internship guidelines.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">Hacettepe_Saglik_Bilimleri_Fakultesi_Yonerge.txt</data>
+      <data key="d5">1765286699</data>
+      <data key="d6" />
+    </node>
+    <node id="Dem">
+      <data key="d0">Dem</data>
+      <data key="d3">chunk-032f5071d0e5243079508ae6f7039490</data>
+      <data key="d2">Students must participate in clinical training as a requirement for their degree.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">Hacettepe_Saglik_Bilimleri_Fakultesi_Yonerge.txt</data>
+      <data key="d5">1765286700</data>
+      <data key="d6" />
+    </node>
+    <node id="research proyectos">
+      <data key="d0">research proyectos</data>
+      <data key="d3">chunk-01f834e4cde6e65bd465a374d56610f6</data>
+      <data key="d2">This document outlines the regulations for conducting research in the Psychology Department.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">Hacettepe_Psikoloji_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d5">1765286703</data>
+      <data key="d6" />
+    </node>
+    <node id="Tarih Bölümü">
+      <data key="d0">Tarih Bölümü</data>
+      <data key="d1">organization</data>
+      <data key="d2">The Department of History emphasizes that students should use authentic source citation techniques in their term papers. The university's scientific ethics rules apply to archival work.</data>
+      <data key="d3">chunk-5115662827ce22b026b9d9c87eb1a801</data>
+      <data key="d4">Hacettepe_Tarih_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d5">1765286873</data>
+      <data key="d6" />
+    </node>
+    <node id="HACETTEPE-EDB-HIST-302">
+      <data key="d0">HACETTEPE-EDB-HIST-302</data>
+      <data key="d1">document</data>
+      <data key="d2">HACETTEPE-EDB-HIST-302 is a document titled "Tarih Bölümü Akademik Esasları" that outlines the academic policies of the department.</data>
+      <data key="d3">chunk-5115662827ce22b026b9d9c87eb1a801</data>
+      <data key="d4">Hacettepe_Tarih_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d5">1765286873</data>
+      <data key="d6" />
+    </node>
+    <node id="Tarih Bölümü Kurulu 2023">
+      <data key="d0">Tarih Bölümü Kurulu 2023</data>
+      <data key="d1">meeting</data>
+      <data key="d2">The 2023 Meeting of the Department of History, which established guidelines for archival work.</data>
+      <data key="d3">chunk-5115662827ce22b026b9d9c87eb1a801</data>
+      <data key="d4">Hacettepe_Tarih_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d5">1765286873</data>
+      <data key="d6" />
+    </node>
+    <node id="Arşiv Çalışmaları">
+      <data key="d0">Arşiv Çalışmaları</data>
+      <data key="d1">category</data>
+      <data key="d2">Arşiv studies are a crucial part of academic work.</data>
+      <data key="d3">chunk-5115662827ce22b026b9d9c87eb1a801</data>
+      <data key="d4">Hacettepe_Tarih_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d5">1765286873</data>
+      <data key="d6" />
+    </node>
+    <node id="Akademik Takvim">
+      <data key="d0">Akademik Takvim</data>
+      <data key="d1">concept</data>
+      <data key="d2">The Academic Calendar is a schedule outlining key dates and deadlines for academic activities at Hacettepe University.</data>
+      <data key="d3">chunk-178dfac6a54a061983550e24544941f3</data>
+      <data key="d4">hacettepe.txt</data>
+      <data key="d5">1765286886</data>
+      <data key="d6" />
+    </node>
+    <node id="Program Düzenleme">
+      <data key="d0">Program Düzenleme</data>
+      <data key="d1">concept</data>
+      <data key="d2">Program Planning refers to the process of organizing and structuring academic programs within a faculty or department at Hacettepe University.</data>
+      <data key="d3">chunk-178dfac6a54a061983550e24544941f3</data>
+      <data key="d4">hacettepe.txt</data>
+      <data key="d5">1765286886</data>
+      <data key="d6" />
+    </node>
+    <node id="Kalite Güvence">
+      <data key="d0">Kalite Güvence</data>
+      <data key="d1">concept</data>
+      <data key="d2">Quality Assurance is a system implemented by Hacettepe University to ensure compliance with established standards and quality guidelines in various aspects of university life, including academic activities.</data>
+      <data key="d3">chunk-178dfac6a54a061983550e24544941f3</data>
+      <data key="d4">hacettepe.txt</data>
+      <data key="d5">1765286886</data>
+      <data key="d6" />
+    </node>
+    <node id="Yükseköğretim Kurulu">
+      <data key="d0">Yükseköğretim Kurulu</data>
+      <data key="d1">organization</data>
+      <data key="d2">The Council of Higher Education in Turkey is the governing body that sets standards for higher education institutions.&lt;SEP&gt;Yükseköğretim Kurulu determines the basic principles for the academic and administrative structures of universities.</data>
+      <data key="d3">chunk-178dfac6a54a061983550e24544941f3&lt;SEP&gt;chunk-e05bb3a49124cede3cdc81e97398a0f8</data>
+      <data key="d4">hacettepe.txt&lt;SEP&gt;yükseköğretimkurumu.txt</data>
+      <data key="d5">1765287459</data>
+      <data key="d6" />
+    </node>
+    <node id="Üniversitenin Bilimsel Etik İlkeleri">
+      <data key="d0">Üniversitenin Bilimsel Etik İlkeleri</data>
+      <data key="d1">concept</data>
+      <data key="d2">The university's scientific ethics rules are essential for academic integrity and archival work.</data>
+      <data key="d3">chunk-5115662827ce22b026b9d9c87eb1a801</data>
+      <data key="d4">Hacettepe_Tarih_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d5">1765286888</data>
+      <data key="d6" />
+    </node>
+    <node id="Kalite Güvence Komisyonu">
+      <data key="d0">Kalite Güvence Komisyonu</data>
+      <data key="d3">chunk-178dfac6a54a061983550e24544941f3</data>
+      <data key="d2">The Quality Assurance Commission at Hacettepe University is responsible for ensuring that the institution adheres to established quality standards.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">hacettepe.txt</data>
+      <data key="d5">1765286891</data>
+      <data key="d6" />
+    </node>
+    <node id="Tüm Fakülteler">
+      <data key="d0">Tüm Fakülteler</data>
+      <data key="d3">chunk-178dfac6a54a061983550e24544941f3</data>
+      <data key="d2">All faculties within Hacettepe University are responsible for reporting to the university administration on an annual basis regarding program and curriculum changes.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">hacettepe.txt</data>
+      <data key="d5">1765286892</data>
+      <data key="d6" />
+    </node>
+    <node id="Hacettepe Üniversitesi Mühendislik Fakültesi">
+      <data key="d0">Hacettepe Üniversitesi Mühendislik Fakültesi</data>
+      <data key="d1">organization</data>
+      <data key="d2">Hacettepe Üniversitesi Mühendislik Fakültesi is a faculty that issues this regulation.</data>
+      <data key="d3">chunk-88071a7f4b538a317089e9404c7fbfd1</data>
+      <data key="d4">mühendislikfak.txt</data>
+      <data key="d5">1765287060</data>
+      <data key="d6" />
+    </node>
+    <node id="Mühendislik Fakültesi Öğretim ve Yapılanma Yönergesi">
+      <data key="d0">Mühendislik Fakültesi Öğretim ve Yapılanma Yönergesi</data>
+      <data key="d1">document</data>
+      <data key="d2">Mühendislik Fakültesi Öğretim ve Yapılanma Yönergesi is the title of the regulation.</data>
+      <data key="d3">chunk-88071a7f4b538a317089e9404c7fbfd1</data>
+      <data key="d4">mühendislikfak.txt</data>
+      <data key="d5">1765287060</data>
+      <data key="d6" />
+    </node>
+    <node id="FAKULTE-MUHENDISLIK">
+      <data key="d0">FAKULTE-MUHENDISLIK</data>
+      <data key="d1">category</data>
+      <data key="d2">FAKULTE-MUHENDISLIK is a category related to the regulation.</data>
+      <data key="d3">chunk-88071a7f4b538a317089e9404c7fbfd1</data>
+      <data key="d4">mühendislikfak.txt</data>
+      <data key="d5">1765287060</data>
+      <data key="d6" />
+    </node>
+    <node id="jurisdiction">
+      <data key="d0">jurisdiction</data>
+      <data key="d1">category</data>
+      <data key="d2">jurisdiction is a category associated with Hacettepe Üniversitesi Mühendislik Fakültesi.</data>
+      <data key="d3">chunk-88071a7f4b538a317089e9404c7fbfd1</data>
+      <data key="d4">mühendislikfak.txt</data>
+      <data key="d5">1765287060</data>
+      <data key="d6" />
+    </node>
+    <node id="hacettepe_muhendislik_fakultesi_kurul_2023">
+      <data key="d0">hacettepe_muhendislik_fakultesi_kurul_2023</data>
+      <data key="d1">document</data>
+      <data key="d2">hacettepe_muhendislik_fakultesi_kurul_2023 is a document related to the regulation.</data>
+      <data key="d3">chunk-88071a7f4b538a317089e9404c7fbfd1</data>
+      <data key="d4">mühendislikfak.txt</data>
+      <data key="d5">1765287060</data>
+      <data key="d6" />
+    </node>
+    <node id="Mühendislik Fakültesi">
+      <data key="d0">Mühendislik Fakültesi</data>
+      <data key="d1">organization</data>
+      <data key="d2">The Faculty of Engineering is a department at Hacettepe University that deals with engineering-related issues.</data>
+      <data key="d3">chunk-e5024abcab84fdfd5820bbe3c704f38e</data>
+      <data key="d4">Ozel_Kanun_Fakulte_Muhendislik_LabGuvenligi.txt</data>
+      <data key="d5">1765287092</data>
+      <data key="d6" />
+    </node>
+    <node id="Üniversite_Güvenlik_Yönergesi">
+      <data key="d0">Üniversite_Güvenlik_Yönergesi</data>
+      <data key="d1">document</data>
+      <data key="d2">This document outlines the security protocols for the university, specifically for engineering faculties.</data>
+      <data key="d3">chunk-e5024abcab84fdfd5820bbe3c704f38e</data>
+      <data key="d4">Ozel_Kanun_Fakulte_Muhendislik_LabGuvenligi.txt</data>
+      <data key="d5">1765287092</data>
+      <data key="d6" />
+    </node>
+    <node id="Laboratuvar Güvenliği ve Zorunlu Eğitim Esasları">
+      <data key="d0">Laboratuvar Güvenliği ve Zorunlu Eğitim Esasları</data>
+      <data key="d1">document</data>
+      <data key="d2">The Laboratory Safety and Mandatory Training Regulations is a document outlining safety protocols in laboratories at Hacettepe University.</data>
+      <data key="d3">chunk-e5024abcab84fdfd5820bbe3c704f38e</data>
+      <data key="d4">Ozel_Kanun_Fakulte_Muhendislik_LabGuvenligi.txt</data>
+      <data key="d5">1765287092</data>
+      <data key="d6" />
+    </node>
+    <node id="Zorunlu Temel Laboratuvar Güvenliği Eğitimi">
+      <data key="d0">Zorunlu Temel Laboratuvar Güvenliği Eğitimi</data>
+      <data key="d1">event</data>
+      <data key="d2">This training program is mandatory for all students who work with chemicals.</data>
+      <data key="d3">chunk-e5024abcab84fdfd5820bbe3c704f38e</data>
+      <data key="d4">Ozel_Kanun_Fakulte_Muhendislik_LabGuvenligi.txt</data>
+      <data key="d5">1765287092</data>
+      <data key="d6" />
+    </node>
+    <node id="Kimyasal Maddeler">
+      <data key="d0">Kimyasal Maddeler</data>
+      <data key="d1">category</data>
+      <data key="d2">Chemical substances are handled and used in various departments at Hacettepe University.</data>
+      <data key="d3">chunk-e5024abcab84fdfd5820bbe3c704f38e</data>
+      <data key="d4">Ozel_Kanun_Fakulte_Muhendislik_LabGuvenligi.txt</data>
+      <data key="d5">1765287092</data>
+      <data key="d6" />
+    </node>
+    <node id="Bölüm Laboratuvar Sorumluları">
+      <data key="d0">Bölüm Laboratuvar Sorumluları</data>
+      <data key="d1">group</data>
+      <data key="d2">The department laboratory administrators are responsible for ensuring that all laboratory protocols are followed and that necessary equipment is available.</data>
+      <data key="d3">chunk-e5024abcab84fdfd5820bbe3c704f38e</data>
+      <data key="d4">Ozel_Kanun_Fakulte_Muhendislik_LabGuvenligi.txt</data>
+      <data key="d5">1765287092</data>
+      <data key="d6" />
+    </node>
+    <node id="Akil Tesisler">
+      <data key="d0">Akil Tesisler</data>
+      <data key="d1">category</data>
+      <data key="d2">Emergency equipment and facilities are available in various locations at Hacettepe University to ensure prompt response to accidents or emergencies.</data>
+      <data key="d3">chunk-e5024abcab84fdfd5820bbe3c704f38e</data>
+      <data key="d4">Ozel_Kanun_Fakulte_Muhendislik_LabGuvenligi.txt</data>
+      <data key="d5">1765287092</data>
+      <data key="d6" />
+    </node>
+    <node id="keywords">
+      <data key="d0">keywords</data>
+      <data key="d1">category</data>
+      <data key="d2">keywords are relevant terms associated with the regulation.</data>
+      <data key="d3">chunk-88071a7f4b538a317089e9404c7fbfd1</data>
+      <data key="d4">mühendislikfak.txt</data>
+      <data key="d5">1765287094</data>
+      <data key="d6" />
+    </node>
+    <node id="yeni bölüm açma ölçütleri">
+      <data key="d0">yeni bölüm açma ölçütleri</data>
+      <data key="d1">concept</data>
+      <data key="d2">yeni bölüm açma ölçütleri refers to criteria for opening new departments.</data>
+      <data key="d3">chunk-88071a7f4b538a317089e9404c7fbfd1</data>
+      <data key="d4">mühendislikfak.txt</data>
+      <data key="d5">1765287095</data>
+      <data key="d6" />
+    </node>
+    <node id="Bölümler">
+      <data key="d0">Bölümler</data>
+      <data key="d3">chunk-88071a7f4b538a317089e9404c7fbfd1</data>
+      <data key="d2">Bölümlerin ders planı güncellemelerini yılda en az bir kez Fakülte Kuruluna sunması is a requirement for departments in the hacettepe_muhendislik_fakultesi_kurul_2023 document.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">mühendislikfak.txt</data>
+      <data key="d5">1765287097</data>
+      <data key="d6" />
+    </node>
+    <node id="Laboratuvarlar">
+      <data key="d0">Laboratuvarlar</data>
+      <data key="d3">chunk-88071a7f4b538a317089e9404c7fbfd1</data>
+      <data key="d2">Laboratuvarların güvenlik ve bakım standartlarına uygun denetim raporu düzenlemesi is a requirement for laboratories in the Mühendislik Fakültesi Öğretim ve Yapılanma Yönergesi.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">mühendislikfak.txt</data>
+      <data key="d5">1765287097</data>
+      <data key="d6" />
+    </node>
+    <node id="Tıp Fakültesi">
+      <data key="d0">Tıp Fakültesi</data>
+      <data key="d1">faculty</data>
+      <data key="d2">Tıp Fakültesi is a faculty at Hacettepe Üniversitesi that provides education and training to medical students.</data>
+      <data key="d3">chunk-165bba9b32ac38693476835d6cee7c29</data>
+      <data key="d4">Ozel_Kanun_Fakulte_Tip_StajYonetmeligi.txt</data>
+      <data key="d5">1765287215</data>
+      <data key="d6" />
+    </node>
+    <node id="Üniversite_Ic_Staj_Yönergesi">
+      <data key="d0">Üniversite_Ic_Staj_Yönergesi</data>
+      <data key="d1">document</data>
+      <data key="d2">Üniversite_Ic_Staj_Yönergesi is an internal university policy guiding staj procedures for all faculties.</data>
+      <data key="d3">chunk-165bba9b32ac38693476835d6cee7c29</data>
+      <data key="d4">Ozel_Kanun_Fakulte_Tip_StajYonetmeligi.txt</data>
+      <data key="d5">1765287215</data>
+      <data key="d6" />
+    </node>
+    <node id="Tıp Fakültesi Zorunlu Staj Uygulama Yönetmeliği">
+      <data key="d0">Tıp Fakültesi Zorunlu Staj Uygulama Yönetmeliği</data>
+      <data key="d1">document</data>
+      <data key="d2">Tıp Fakültesi Zorunlu Staj Uygulama Yönetmeliği is a faculty-specific regulation outlining the rules and requirements for staj in Tıp Fakültesi.</data>
+      <data key="d3">chunk-165bba9b32ac38693476835d6cee7c29</data>
+      <data key="d4">Ozel_Kanun_Fakulte_Tip_StajYonetmeligi.txt</data>
+      <data key="d5">1765287215</data>
+      <data key="d6" />
+    </node>
+    <node id="2024-Rev1">
+      <data key="d0">2024-Rev1</data>
+      <data key="d1">version</data>
+      <data key="d2">The version 2024-Rev1 of the document provides updated information on staj procedures and regulations.</data>
+      <data key="d3">chunk-165bba9b32ac38693476835d6cee7c29</data>
+      <data key="d4">Ozel_Kanun_Fakulte_Tip_StajYonetmeligi.txt</data>
+      <data key="d5">1765287215</data>
+      <data key="d6" />
+    </node>
+    <node id="faculty-law">
+      <data key="d0">faculty-law</data>
+      <data key="d1">category</data>
+      <data key="d2">The faculty-law category refers to a specific subset of regulations and policies within the university.</data>
+      <data key="d3">chunk-165bba9b32ac38693476835d6cee7c29</data>
+      <data key="d4">Ozel_Kanun_Fakulte_Tip_StajYonetmeligi.txt</data>
+      <data key="d5">1765287215</data>
+      <data key="d6" />
+    </node>
+    <node id="staj">
+      <data key="d0">staj</data>
+      <data key="d1">concept</data>
+      <data key="d2">Staj is a concept referring to the practical training experience for medical students in Turkey.</data>
+      <data key="d3">chunk-165bba9b32ac38693476835d6cee7c29</data>
+      <data key="d4">Ozel_Kanun_Fakulte_Tip_StajYonetmeligi.txt</data>
+      <data key="d5">1765287215</data>
+      <data key="d6" />
+    </node>
+    <node id="Yükseköğretim Kurulu Kanunları">
+      <data key="d0">Yükseköğretim Kurulu Kanunları</data>
+      <data key="d1">category</data>
+      <data key="d2">The Yükseköğretim Kurulu Kanunları are laws governing higher education in Turkey.</data>
+      <data key="d3">chunk-12e577a2f6c0a6830495f85343b70c78</data>
+      <data key="d4">Ozel_Kanun_Uni_Hacettepe_657AkademikIstihdam.txt</data>
+      <data key="d5">1765287246</data>
+      <data key="d6" />
+    </node>
+    <node id="657 sayılı Devlet Memurları Kanunu">
+      <data key="d0">657 sayılı Devlet Memurları Kanunu</data>
+      <data key="d1">category</data>
+      <data key="d2">The 657 sayılı Devlet Memurları Kanunu is a Turkish law regulating public sector employment.</data>
+      <data key="d3">chunk-12e577a2f6c0a6830495f85343b70c78</data>
+      <data key="d4">Ozel_Kanun_Uni_Hacettepe_657AkademikIstihdam.txt</data>
+      <data key="d5">1765287246</data>
+      <data key="d6" />
+    </node>
+    <node id="Akademik Personel İstihdam Esasları">
+      <data key="d0">Akademik Personel İstihdam Esasları</data>
+      <data key="d1">category</data>
+      <data key="d2">The Akademik Personel İstihdam Esasları are regulations governing the employment of academic staff at Hacettepe Üniversitesi.</data>
+      <data key="d3">chunk-12e577a2f6c0a6830495f85343b70c78</data>
+      <data key="d4">Ozel_Kanun_Uni_Hacettepe_657AkademikIstihdam.txt</data>
+      <data key="d5">1765287246</data>
+      <data key="d6" />
+    </node>
+    <node id="Anayasa madde 130">
+      <data key="d0">Anayasa madde 130</data>
+      <data key="d1">category</data>
+      <data key="d2">Anayasa madde 130 is a Turkish constitutional article that outlines the framework for higher education.</data>
+      <data key="d3">chunk-12e577a2f6c0a6830495f85343b70c78</data>
+      <data key="d4">Ozel_Kanun_Uni_Hacettepe_657AkademikIstihdam.txt</data>
+      <data key="d5">1765287246</data>
+      <data key="d6" />
+    </node>
+    <node id="YÖK çerçeve yönetmeliği">
+      <data key="d0">YÖK çerçeve yönetmeliği</data>
+      <data key="d3">chunk-12e577a2f6c0a6830495f85343b70c78</data>
+      <data key="d2">The YÖK çerçeve yönetmeliği provides guidelines for the employment of academic staff at Hacettepe Üniversitesi.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">Ozel_Kanun_Uni_Hacettepe_657AkademikIstihdam.txt</data>
+      <data key="d5">1765287327</data>
+      <data key="d6" />
+    </node>
+    <node id="YÖK_Kalite_Güvencesi_Yönergesi">
+      <data key="d0">YÖK_Kalite_Güvencesi_Yönergesi</data>
+      <data key="d1">document</data>
+      <data key="d2">The YÖK_Kalite_Güvencesi_Yönergesi is an official document outlining quality assurance standards for universities.</data>
+      <data key="d3">chunk-2718d8e7b445b5ac5317aecfcf979db4</data>
+      <data key="d4">Ozel_Kanun_Uni_Hacettepe_KaliteGuvence.txt</data>
+      <data key="d5">1765287352</data>
+      <data key="d6" />
+    </node>
+    <node id="Hacettepe Kurumsal Kalite Güvence Çerçevesi">
+      <data key="d0">Hacettepe Kurumsal Kalite Güvence Çerçevesi</data>
+      <data key="d3">chunk-2718d8e7b445b5ac5317aecfcf979db4</data>
+      <data key="d2">The Hacettepe Kurumsal Kalite Güvence Çerçevesi is a quality framework implemented by the Hacettepe Üniversitesi.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">Ozel_Kanun_Uni_Hacettepe_KaliteGuvence.txt</data>
+      <data key="d5">1765287410</data>
+      <data key="d6" />
+    </node>
+    <node id="universities">
+      <data key="d0">universities</data>
+      <data key="d1">category</data>
+      <data key="d2">Universities are institutions that provide higher education under the supervision of Yükseköğretim Kurulu.</data>
+      <data key="d3">chunk-e05bb3a49124cede3cdc81e97398a0f8</data>
+      <data key="d4">yükseköğretimkurumu.txt</data>
+      <data key="d5">1765287459</data>
+      <data key="d6" />
+    </node>
+    <node id="Turkey">
+      <data key="d0">Turkey</data>
+      <data key="d1">location</data>
+      <data key="d2">This document applies to Turkey.</data>
+      <data key="d3">chunk-e05bb3a49124cede3cdc81e97398a0f8</data>
+      <data key="d4">yükseköğretimkurumu.txt</data>
+      <data key="d5">1765287459</data>
+      <data key="d6" />
+    </node>
+    <node id="Temel İlke ve Düzenlemeleri">
+      <data key="d0">Temel İlke ve Düzenlemeleri</data>
+      <data key="d1">document</data>
+      <data key="d2">Temel İlke ve Düzenlemeleri refers to the Basic Principles and Regulations of Yükseköğretim Kurulu.</data>
+      <data key="d3">chunk-e05bb3a49124cede3cdc81e97398a0f8</data>
+      <data key="d4">yükseköğretimkurumu.txt</data>
+      <data key="d5">1765287459</data>
+      <data key="d6" />
+    </node>
+    <node id="document">
+      <data key="d0">document</data>
+      <data key="d1">category</data>
+      <data key="d2">The document Temel İlke ve Düzenlemeleri refers to the Basic Principles and Regulations of Yükseköğretim Kurulu.</data>
+      <data key="d3">chunk-e05bb3a49124cede3cdc81e97398a0f8</data>
+      <data key="d4">yükseköğretimkurumu.txt</data>
+      <data key="d5">1765287459</data>
+      <data key="d6" />
+    </node>
+    <node id="Kurul">
+      <data key="d0">Kurul</data>
+      <data key="d3">chunk-e05bb3a49124cede3cdc81e97398a0f8</data>
+      <data key="d2">Yükseköğretim Kurulu's regulations apply to all universities in Turkey.&lt;SEP&gt;All universities are subject to the regulations set by Yükseköğretim Kurulu.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">yükseköğretimkurumu.txt</data>
+      <data key="d5">1765287460</data>
+      <data key="d6" />
+    </node>
+    <node id="Eğitim programlarının dönemlik değerlendirilmesi zorunludur.">
+      <data key="d0">Eğitim programlarının dönemlik değerlendirilmesi zorunludur.</data>
+      <data key="d3">chunk-2718d8e7b445b5ac5317aecfcf979db4</data>
+      <data key="d2">The evaluation of educational programs is mandatory according to the Hacettepe Kurumsal Kalite Güvence Çerçevesi.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">Ozel_Kanun_Uni_Hacettepe_KaliteGuvence.txt</data>
+      <data key="d5">1765287461</data>
+      <data key="d6" />
+    </node>
+    <node id="Tüm Üniversiteler">
+      <data key="d0">Tüm Üniversiteler</data>
+      <data key="d3">chunk-e05bb3a49124cede3cdc81e97398a0f8</data>
+      <data key="d2">Yükseköğretim Kurulu's regulations apply to all universities in Turkey.&lt;SEP&gt;All universities are subject to the regulations set by Yükseköğretim Kurulu.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">yükseköğretimkurumu.txt</data>
+      <data key="d5">1765287461</data>
+      <data key="d6" />
+    </node>
+    <node id="program açma ve kapatma süreçleri">
+      <data key="d0">program açma ve kapatma süreçleri</data>
+      <data key="d3">chunk-e05bb3a49124cede3cdc81e97398a0f8</data>
+      <data key="d2">Universities follow specific procedures for opening and closing programs according to the regulations set by Yükseköğretim Kurulu.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">yükseköğretimkurumu.txt</data>
+      <data key="d5">1765287461</data>
+      <data key="d6" />
+    </node>
+    <node id="Fakülte kalite komisyonu bulundurmakla yükümlüdür.">
+      <data key="d0">Fakülte kalite komisyonu bulundurmakla yükümlüdür.</data>
+      <data key="d3">chunk-2718d8e7b445b5ac5317aecfcf979db4</data>
+      <data key="d2">Each faculty must have a quality commission according to the Hacettepe Kurumsal Kalite Güvence Çerçevesi.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">Ozel_Kanun_Uni_Hacettepe_KaliteGuvence.txt</data>
+      <data key="d5">1765287462</data>
+      <data key="d6" />
+    </node>
+    <node id="minimum kadro standartları">
+      <data key="d0">minimum kadro standartları</data>
+      <data key="d3">chunk-e05bb3a49124cede3cdc81e97398a0f8</data>
+      <data key="d2">Yükseköğretim Kurulu's regulations specify minimum staffing requirements for all universities in Turkey.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">yükseköğretimkurumu.txt</data>
+      <data key="d5">1765287463</data>
+      <data key="d6" />
+    </node>
+    <node id="Öğrenci geri bildirim raporları yılda iki kere toplanır.">
+      <data key="d0">Öğrenci geri bildirim raporları yılda iki kere toplanır.</data>
+      <data key="d3">chunk-2718d8e7b445b5ac5317aecfcf979db4</data>
+      <data key="d2">Student feedback reports are held twice a year according to the Hacettepe Kurumsal Kalite Güvence Çerçevesi.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">Ozel_Kanun_Uni_Hacettepe_KaliteGuvence.txt</data>
+      <data key="d5">1765287463</data>
+      <data key="d6" />
+    </node>
+    <node id="fiziksel altyapı standartları">
+      <data key="d0">fiziksel altyapı standartları</data>
+      <data key="d3">chunk-e05bb3a49124cede3cdc81e97398a0f8</data>
+      <data key="d2">Universities must meet the physical infrastructure standards set by Yükseköğretim Kurulu.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">yükseköğretimkurumu.txt</data>
+      <data key="d5">1765287463</data>
+      <data key="d6" />
+    </node>
+    <node id="Program çıktıları, YÖKAK standartlarıyla senkronize edilir.">
+      <data key="d0">Program çıktıları, YÖKAK standartlarıyla senkronize edilir.</data>
+      <data key="d3">chunk-2718d8e7b445b5ac5317aecfcf979db4</data>
+      <data key="d2">The program outputs are synchronized with the YÖKAK standards according to the Hacettepe Kurumsal Kalite Güvence Çerçevesi.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">Ozel_Kanun_Uni_Hacettepe_KaliteGuvence.txt</data>
+      <data key="d5">1765287464</data>
+      <data key="d6" />
+    </node>
+    <node id="öğretim planı standartları">
+      <data key="d0">öğretim planı standartları</data>
+      <data key="d3">chunk-e05bb3a49124cede3cdc81e97398a0f8</data>
+      <data key="d2">Yükseköğretim Kurulu's regulations specify curriculum standards for all universities in Turkey.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">yükseköğretimkurumu.txt</data>
+      <data key="d5">1765287464</data>
+      <data key="d6" />
+    </node>
+    <node id="Fakülte">
+      <data key="d0">Fakülte</data>
+      <data key="d1">organization</data>
+      <data key="d2">The Fakülte refers to a faculty within the university that oversees research activities.</data>
+      <data key="d3">chunk-0ded6e614525a040db3a57de81d5a8a3</data>
+      <data key="d4">Ozel_Kanun_Fakulte_IIBF_ArastirmaYontemleriEsaslari.txt</data>
+      <data key="d5">1765287686</data>
+      <data key="d6" />
+    </node>
+    <node id="Üniversite_Akademik_Standartlar">
+      <data key="d0">Üniversite_Akademik_Standartlar</data>
+      <data key="d1">category</data>
+      <data key="d2">Üniversite_Akademik_Standartlar refers to academic standards within the university framework.</data>
+      <data key="d3">chunk-0ded6e614525a040db3a57de81d5a8a3</data>
+      <data key="d4">Ozel_Kanun_Fakulte_IIBF_ArastirmaYontemleriEsaslari.txt</data>
+      <data key="d5">1765287686</data>
+      <data key="d6" />
+    </node>
+    <node id="Fakülte Araştırma Yöntemleri ve Etik Esasları">
+      <data key="d0">Fakülte Araştırma Yöntemleri ve Etik Esasları</data>
+      <data key="d1">document</data>
+      <data key="d2">Fakülte Araştırma Yöntemleri ve Etik Esasları is a document outlining research methods and ethics for the faculty.</data>
+      <data key="d3">chunk-0ded6e614525a040db3a57de81d5a8a3</data>
+      <data key="d4">Ozel_Kanun_Fakulte_IIBF_ArastirmaYontemleriEsaslari.txt</data>
+      <data key="d5">1765287686</data>
+      <data key="d6" />
+    </node>
+    <node id="2023-Rev3">
+      <data key="d0">2023-Rev3</data>
+      <data key="d1">date</data>
+      <data key="d2">2023-Rev3 represents a specific version of the document, indicating a revision made in 2023.</data>
+      <data key="d3">chunk-0ded6e614525a040db3a57de81d5a8a3</data>
+      <data key="d4">Ozel_Kanun_Fakulte_IIBF_ArastirmaYontemleriEsaslari.txt</data>
+      <data key="d5">1765287686</data>
+      <data key="d6" />
+    </node>
+    <node id="Öğrenci lisans tezlerinde açık veri kullanımı">
+      <data key="d0">Öğrenci lisans tezlerinde açık veri kullanımı</data>
+      <data key="d3">chunk-0ded6e614525a040db3a57de81d5a8a3</data>
+      <data key="d2">Students in the İktisadi ve İdari Bilimler Fakültesi are encouraged to use open data in their undergraduate theses.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">Ozel_Kanun_Fakulte_IIBF_ArastirmaYontemleriEsaslari.txt</data>
+      <data key="d5">1765287690</data>
+      <data key="d6" />
+    </node>
+    <node id="Ekonometrik çalışma">
+      <data key="d0">Ekonometrik çalışma</data>
+      <data key="d3">chunk-0ded6e614525a040db3a57de81d5a8a3</data>
+      <data key="d2">Ekonometrik work is a type of research conducted within the Fakülte, emphasizing the importance of transparency in data sources.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">Ozel_Kanun_Fakulte_IIBF_ArastirmaYontemleriEsaslari.txt</data>
+      <data key="d5">1765287690</data>
+      <data key="d6" />
+    </node>
+    <node id="Anket çalışmalarında katılımcı aydınlatma yükümlülüğü">
+      <data key="d0">Anket çalışmalarında katılımcı aydınlatma yükümlülüğü</data>
+      <data key="d3">chunk-0ded6e614525a040db3a57de81d5a8a3</data>
+      <data key="d2">In surveys, participants must be informed about their rights and obligations within the Fakülte's research framework.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">Ozel_Kanun_Fakulte_IIBF_ArastirmaYontemleriEsaslari.txt</data>
+      <data key="d5">1765287691</data>
+      <data key="d6" />
+    </node>
+    <edge source="Hacettepe Üniversitesi Bilgisayar Mühendisliği Bölümü" target="Akademik Dürüstlük Kuralları">
+      <data key="d7">1.0</data>
+      <data key="d8">Students of Hacettepe University Department of Computer Engineering must adhere to Academic Integrity Rules in all project and application courses.</data>
+      <data key="d9">academic responsibility,student obligations</data>
+      <data key="d10">chunk-3f71a51c52164168ce28fdda1c0e5855</data>
+      <data key="d11">bilgisayar.txt</data>
+      <data key="d12">1765286094</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Hacettepe Üniversitesi Bilgisayar Mühendisliği Bölümü" target="Bilgisayar Laboratuvarları">
+      <data key="d7">1.0</data>
+      <data key="d8">Computer laboratories are facilities used by the Department of Computer Engineering for academic purposes.</data>
+      <data key="d9">departmental activities,location</data>
+      <data key="d10">chunk-3f71a51c52164168ce28fdda1c0e5855</data>
+      <data key="d11">bilgisayar.txt</data>
+      <data key="d12">1765286095</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Hacettepe Üniversitesi Bilgisayar Mühendisliği Bölümü" target="Zorunlu Staj Dersi">
+      <data key="d7">2.0</data>
+      <data key="d8">The compulsory internship course is a requirement for students of Hacettepe University Department of Computer Engineering.&lt;SEP&gt;The Department of Computer Engineering is responsible for the compulsory internship course.</data>
+      <data key="d9">course requirement,departmental involvement</data>
+      <data key="d10">chunk-3f71a51c52164168ce28fdda1c0e5855</data>
+      <data key="d11">bilgisayar.txt</data>
+      <data key="d12">1765286096</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Hacettepe Üniversitesi Bilgisayar Mühendisliği Bölümü" target="Tüm Proje ve Uygulama Dersleri">
+      <data key="d7">1.0</data>
+      <data key="d8">Students in all project and application courses are part of Hacettepe University Department of Computer Engineering.</data>
+      <data key="d9">academic responsibility,course participation</data>
+      <data key="d10">chunk-3f71a51c52164168ce28fdda1c0e5855</data>
+      <data key="d11">bilgisayar.txt</data>
+      <data key="d12">1765286096</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Bilgisayar Laboratuvarları" target="Laboratuvar Kullanım Saatleri">
+      <data key="d7">1.0</data>
+      <data key="d8">Laboratory usage hours are subject to specific regulations and require permission for use outside designated times.</data>
+      <data key="d9">facility usage,scheduling</data>
+      <data key="d10">chunk-3f71a51c52164168ce28fdda1c0e5855</data>
+      <data key="d11">bilgisayar.txt</data>
+      <data key="d12">1765286096</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Bilgisayar Laboratuvarları" target="Metadatalar">
+      <data key="d7">1.0</data>
+      <data key="d8">Computer laboratories have metadata information associated with them.</data>
+      <data key="d9">facility usage,metadata inclusion</data>
+      <data key="d10">chunk-3f71a51c52164168ce28fdda1c0e5855</data>
+      <data key="d11">bilgisayar.txt</data>
+      <data key="d12">1765286096</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Akademik Dürüstlük Kuralları" target="Tüm Proje ve Uygulama Dersleri">
+      <data key="d7">2.0</data>
+      <data key="d8">All project and application courses must follow the Academic Integrity Rules.&lt;SEP&gt;The Academic Integrity Rules apply to all project and application courses.</data>
+      <data key="d9">academic rules,course requirements</data>
+      <data key="d10">chunk-3f71a51c52164168ce28fdda1c0e5855</data>
+      <data key="d11">bilgisayar.txt</data>
+      <data key="d12">1765286095</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Beslenme ve Diyetetik Bölümü" target="Laboratuvar Dersleri">
+      <data key="d7">1.0</data>
+      <data key="d8">Students in Beslenme ve Diyetetik Bölümü are required to follow hygiene rules during laboratory classes.</data>
+      <data key="d9">hygiene rules,student responsibility</data>
+      <data key="d10">chunk-16649cf90ebb35d015ac11b8b1e554dc</data>
+      <data key="d11">Hacettepe_Beslenme_Diyetetik_Bolumu_Kurallari.txt</data>
+      <data key="d12">1765286238</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Beslenme ve Diyetetik Bölümü" target="Uygulama Raporları">
+      <data key="d7">1.0</data>
+      <data key="d8">Application reports are submitted by students at the end of each semester and evaluated as part of their academic requirements in Beslenme ve Diyetetik Bölümü.</data>
+      <data key="d9">academic evaluation,assignment submission</data>
+      <data key="d10">chunk-16649cf90ebb35d015ac11b8b1e554dc</data>
+      <data key="d11">Hacettepe_Beslenme_Diyetetik_Bolumu_Kurallari.txt</data>
+      <data key="d12">1765286240</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Beslenme ve Diyetetik Bölümü" target="Hacettepe">
+      <data key="d7">1.0</data>
+      <data key="d8">The Beslenme ve Diyetetik Bölümü is part of Hacettepe University's academic programs.</data>
+      <data key="d9">academic program,student enrollment</data>
+      <data key="d10">chunk-16649cf90ebb35d015ac11b8b1e554dc</data>
+      <data key="d11">Hacettepe_Beslenme_Diyetetik_Bolumu_Kurallari.txt</data>
+      <data key="d12">1765286240</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Beslenme ve Diyetetik Bölümü" target="Beslenme ve Diyetetik Kurulu">
+      <data key="d7">1.0</data>
+      <data key="d8">The Beslenme ve Diyetetik Bölümü is governed by the Beslenme ve Diyetetik Kurulu.</data>
+      <data key="d9">academic oversight,departmental governance</data>
+      <data key="d10">chunk-16649cf90ebb35d015ac11b8b1e554dc</data>
+      <data key="d11">Hacettepe_Beslenme_Diyetetik_Bolumu_Kurallari.txt</data>
+      <data key="d12">1765286241</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Laboratuvar Dersleri" target="Uygulama Raporları">
+      <data key="d7">1.0</data>
+      <data key="d8">Submission of application reports is a requirement for students participating in laboratuvar dersleri.</data>
+      <data key="d9">academic requirement,laboratory work</data>
+      <data key="d10">chunk-16649cf90ebb35d015ac11b8b1e554dc</data>
+      <data key="d11">Hacettepe_Beslenme_Diyetetik_Bolumu_Kurallari.txt</data>
+      <data key="d12">1765286239</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Hacettepe" target="YÖK">
+      <data key="d7">2.0</data>
+      <data key="d8">Hacettepe University is accredited and regulated by YÖK.&lt;SEP&gt;YÖK governs Hacettepe University as part of its administrative responsibilities.</data>
+      <data key="d9">governing body,institutional affiliation,regulatory body,university accreditation</data>
+      <data key="d10">chunk-16649cf90ebb35d015ac11b8b1e554dc&lt;SEP&gt;chunk-03fb27afe403a1a228a11272eeadf554</data>
+      <data key="d11">Hacettepe_Beslenme_Diyetetik_Bolumu_Kurallari.txt&lt;SEP&gt;Hacettepe_Edebiyat_Fakultesi_Yonerge.txt</data>
+      <data key="d12">1765286240</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Hacettepe" target="Edebiyat Fakültesi">
+      <data key="d7">1.0</data>
+      <data key="d8">Edebiyat Fakültesi is located within Hacettepe University.</data>
+      <data key="d9">institutional affiliation,location</data>
+      <data key="d10">chunk-03fb27afe403a1a228a11272eeadf554</data>
+      <data key="d11">Hacettepe_Edebiyat_Fakultesi_Yonerge.txt</data>
+      <data key="d12">1765286241</data>
+      <data key="d13" />
+    </edge>
+    <edge source="YÖK" target="Edebiyat Fakültesi">
+      <data key="d7">1.0</data>
+      <data key="d8">Edebiyat Fakültesi is governed by YÖK with respect to academic principles.</data>
+      <data key="d9">governing body,regulatory authority</data>
+      <data key="d10">chunk-03fb27afe403a1a228a11272eeadf554</data>
+      <data key="d11">Hacettepe_Edebiyat_Fakultesi_Yonerge.txt</data>
+      <data key="d12">1765286240</data>
+      <data key="d13" />
+    </edge>
+    <edge source="YÖK" target="Hacettepe Üniversitesi">
+      <data key="d7">3.0</data>
+      <data key="d8">Hacettepe University operates under the regulations and guidelines set by YÖK.&lt;SEP&gt;Hacettepe University is governed by the guidelines set by YÖK for higher education institutions in Turkey.&lt;SEP&gt;The Hacettepe Üniversitesi operates under the regulatory framework of the YÖK.</data>
+      <data key="d9">government institution,higher education regulation,regulatory body,regulatory relationship,university governance</data>
+      <data key="d10">chunk-14ac86eb0d95052192256382f4b0ca4d&lt;SEP&gt;chunk-178dfac6a54a061983550e24544941f3&lt;SEP&gt;chunk-2718d8e7b445b5ac5317aecfcf979db4</data>
+      <data key="d11">Hacettepe_Isletme_Bolumu_Duzenlemeleri.txt&lt;SEP&gt;hacettepe.txt&lt;SEP&gt;Ozel_Kanun_Uni_Hacettepe_KaliteGuvence.txt</data>
+      <data key="d12">1765287461</data>
+      <data key="d13" />
+    </edge>
+    <edge source="YÖK" target="Psikoloji Bölümü İç Düzenleme Metni">
+      <data key="d7">1.0</data>
+      <data key="d8">This document adheres to the regulatory requirements of YÖK governing higher education institutions in Turkey.</data>
+      <data key="d9">higher education in Turkey,regulatory authority</data>
+      <data key="d10">chunk-01f834e4cde6e65bd465a374d56610f6</data>
+      <data key="d11">Hacettepe_Psikoloji_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d12">1765286702</data>
+      <data key="d13" />
+    </edge>
+    <edge source="HACETTEPE-EDB-300" target="Edebiyat Fakültesi Kurulu">
+      <data key="d7">2.0</data>
+      <data key="d8">Edebiyat Fakültesi Kurulu was involved in the creation and publication of HACETTEPE-EDB-300.&lt;SEP&gt;The document HACETTEPE-EDB-300 was created and approved by Edebiyat Fakültesi Kurulu.</data>
+      <data key="d9">approval process,document creation,publication process</data>
+      <data key="d10">chunk-03fb27afe403a1a228a11272eeadf554</data>
+      <data key="d11">Hacettepe_Edebiyat_Fakultesi_Yonerge.txt</data>
+      <data key="d12">1765286239</data>
+      <data key="d13" />
+    </edge>
+    <edge source="HACETTEPE-EDB-300" target="Psikoloji Bölümü İç Düzenleme Metni">
+      <data key="d7">1.0</data>
+      <data key="d8">The document HACETTEPE-EDB-PSY-301 is related to the parent document HACETTEPE-EDB-300.</data>
+      <data key="d9">parent document,regulatory framework</data>
+      <data key="d10">chunk-01f834e4cde6e65bd465a374d56610f6</data>
+      <data key="d11">Hacettepe_Psikoloji_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d12">1765286701</data>
+      <data key="d13" />
+    </edge>
+    <edge source="İktisadi ve İdari Bilimler Fakültesi" target="Yönerge">
+      <data key="d7">1.0</data>
+      <data key="d8">The Economics and Administrative Sciences Faculty is governed by regulations (yönerge) that outline its roles and responsibilities.</data>
+      <data key="d9">faculty responsibilities,regulatory framework</data>
+      <data key="d10">chunk-e44b9a9c5e6c61a47f478a062c5538a8</data>
+      <data key="d11">Hacettepe_Iktisadi_Idari_Bilimler_Fakultesi_Yonerge.txt</data>
+      <data key="d12">1765286417</data>
+      <data key="d13" />
+    </edge>
+    <edge source="İktisadi ve İdari Bilimler Fakültesi" target="HACETTEPE">
+      <data key="d7">1.0</data>
+      <data key="d8">Hacettepe University oversees the activities of its faculties, including the Economics and Administrative Sciences Faculty.</data>
+      <data key="d9">administrative oversight,university-faculty relationship</data>
+      <data key="d10">chunk-e44b9a9c5e6c61a47f478a062c5538a8</data>
+      <data key="d11">Hacettepe_Iktisadi_Idari_Bilimler_Fakultesi_Yonerge.txt</data>
+      <data key="d12">1765286418</data>
+      <data key="d13" />
+    </edge>
+    <edge source="İktisadi ve İdari Bilimler Fakültesi" target="Fakülte Kurulları">
+      <data key="d7">1.0</data>
+      <data key="d8">Faculty councils play a crucial role in overseeing the activities of faculties like the Economics and Administrative Sciences Faculty.</data>
+      <data key="d9">faculty administration,governance structure</data>
+      <data key="d10">chunk-e44b9a9c5e6c61a47f478a062c5538a8</data>
+      <data key="d11">Hacettepe_Iktisadi_Idari_Bilimler_Fakultesi_Yonerge.txt</data>
+      <data key="d12">1765286418</data>
+      <data key="d13" />
+    </edge>
+    <edge source="İktisadi ve İdari Bilimler Fakültesi" target="Fakülte">
+      <data key="d7">1.0</data>
+      <data key="d8">The Fakülte is part of the İktisadi ve İdari Bilimler Fakültesi faculty within Hacettepe Üniversitesi.</data>
+      <data key="d9">faculties and departments,organization structure</data>
+      <data key="d10">chunk-0ded6e614525a040db3a57de81d5a8a3</data>
+      <data key="d11">Ozel_Kanun_Fakulte_IIBF_ArastirmaYontemleriEsaslari.txt</data>
+      <data key="d12">1765287690</data>
+      <data key="d13" />
+    </edge>
+    <edge source="İktisadi ve İdari Bilimler Fakültesi" target="Öğrenci lisans tezlerinde açık veri kullanımı">
+      <data key="d7">1.0</data>
+      <data key="d8">Students in the İktisadi ve İdari Bilimler Fakültesi are encouraged to use open data in their undergraduate theses.</data>
+      <data key="d9">data usage support,student thesis</data>
+      <data key="d10">chunk-0ded6e614525a040db3a57de81d5a8a3</data>
+      <data key="d11">Ozel_Kanun_Fakulte_IIBF_ArastirmaYontemleriEsaslari.txt</data>
+      <data key="d12">1765287691</data>
+      <data key="d13" />
+    </edge>
+    <edge source="İktisadi ve İdari Bilimler Fakültesi" target="Ekonometrik çalışma">
+      <data key="d7">1.0</data>
+      <data key="d8">Ekonometrik work is a type of research conducted within the İktisadi ve İdari Bilimler Fakültesi faculty.</data>
+      <data key="d9">departmental focus,research activities</data>
+      <data key="d10">chunk-0ded6e614525a040db3a57de81d5a8a3</data>
+      <data key="d11">Ozel_Kanun_Fakulte_IIBF_ArastirmaYontemleriEsaslari.txt</data>
+      <data key="d12">1765287691</data>
+      <data key="d13" />
+    </edge>
+    <edge source="İİBF" target="Ders Planı">
+      <data key="d7">1.0</data>
+      <data key="d8">The Institute of Social Sciences (İİBF) is responsible for creating course plans for its departments.</data>
+      <data key="d9">academic planning,departmental duties</data>
+      <data key="d10">chunk-e44b9a9c5e6c61a47f478a062c5538a8</data>
+      <data key="d11">Hacettepe_Iktisadi_Idari_Bilimler_Fakultesi_Yonerge.txt</data>
+      <data key="d12">1765286417</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Ders Planı" target="Yönerge">
+      <data key="d7">1.0</data>
+      <data key="d8">Regulations (yönerge) provide a framework for creating course plans that meet university standards.</data>
+      <data key="d9">academic guidelines,regulatory framework</data>
+      <data key="d10">chunk-e44b9a9c5e6c61a47f478a062c5538a8</data>
+      <data key="d11">Hacettepe_Iktisadi_Idari_Bilimler_Fakultesi_Yonerge.txt</data>
+      <data key="d12">1765286418</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Ders Planı" target="Akademik Yıl Başında">
+      <data key="d7">1.0</data>
+      <data key="d8">Course plans (ders planı) are typically created at the beginning of the academic year to outline the curriculum and requirements for specific programs or courses.</data>
+      <data key="d9">academic planning,course preparation</data>
+      <data key="d10">chunk-e44b9a9c5e6c61a47f478a062c5538a8</data>
+      <data key="d11">Hacettepe_Iktisadi_Idari_Bilimler_Fakultesi_Yonerge.txt</data>
+      <data key="d12">1765286419</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Hacettepe University Faculty of Health Sciences" target="Fizyoterapi Bölümü öğrencileri">
+      <data key="d7">1.0</data>
+      <data key="d8">Fizyoterapi Bölümü students are enrolled at Hacettepe University Faculty of Health Sciences.</data>
+      <data key="d9">institution,student enrollment</data>
+      <data key="d10">chunk-c35646b33216d1cd423aa783e7c56448</data>
+      <data key="d11">Hacettepe_Fizyoterapi_Bolumu_Kurallari.txt</data>
+      <data key="d12">1765286420</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Fizyoterapi Bölümü öğrencileri" target="klinik uygulama">
+      <data key="d7">1.0</data>
+      <data key="d8">Fizyoterapi Bölümü students must participate in clinical applications (Klinik Uygulama) as part of their education.</data>
+      <data key="d9">course requirements,student participation</data>
+      <data key="d10">chunk-c35646b33216d1cd423aa783e7c56448</data>
+      <data key="d11">Hacettepe_Fizyoterapi_Bolumu_Kurallari.txt</data>
+      <data key="d12">1765286417</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Fizyoterapi Bölümü öğrencileri" target="hasta güvenliği eğitimi">
+      <data key="d7">1.0</data>
+      <data key="d8">Fizyoterapi Bölümü students are required to undergo an education on patient safety (Hasta Güvenliği Eğitimi) before engaging in clinical applications.</data>
+      <data key="d9">education,patient safety</data>
+      <data key="d10">chunk-c35646b33216d1cd423aa783e7c56448</data>
+      <data key="d11">Hacettepe_Fizyoterapi_Bolumu_Kurallari.txt</data>
+      <data key="d12">1765286419</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Fizyoterapi Bölümü öğrencileri" target="ders devam şartı">
+      <data key="d7">1.0</data>
+      <data key="d8">Fizyoterapi Bölümü students must adhere to an 80% attendance requirement (Ders Devam Şartı) for class continuation.</data>
+      <data key="d9">course continuation,student requirements</data>
+      <data key="d10">chunk-c35646b33216d1cd423aa783e7c56448</data>
+      <data key="d11">Hacettepe_Fizyoterapi_Bolumu_Kurallari.txt</data>
+      <data key="d12">1765286420</data>
+      <data key="d13" />
+    </edge>
+    <edge source="YOK" target="Tüm Bölümlerin Öğrencileri">
+      <data key="d7">1.0</data>
+      <data key="d8">All students from various departments are affiliated with YÖK.</data>
+      <data key="d9">organization responsibility,student affiliation</data>
+      <data key="d10">chunk-032f5071d0e5243079508ae6f7039490</data>
+      <data key="d11">Hacettepe_Saglik_Bilimleri_Fakultesi_Yonerge.txt</data>
+      <data key="d12">1765286701</data>
+      <data key="d13" />
+    </edge>
+    <edge source="YOK" target="HACETTEPE-EDB-HIST-302">
+      <data key="d7">1.0</data>
+      <data key="d8">The document HACETTEPE-EDB-HIST-302 is relevant to the guidelines established by YOK (The Council for Higher Education).</data>
+      <data key="d9">document relevance,regulatory body</data>
+      <data key="d10">chunk-5115662827ce22b026b9d9c87eb1a801</data>
+      <data key="d11">Hacettepe_Tarih_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d12">1765286891</data>
+      <data key="d13" />
+    </edge>
+    <edge source="İktisat Bölümü" target="Hacettepe Üniversitesi">
+      <data key="d7">1.0</data>
+      <data key="d8">The Department of Economics is affiliated with Hacettepe University.</data>
+      <data key="d9">affiliation,department-organization</data>
+      <data key="d10">chunk-5401104e1cc87fdcc564cb1d91814621</data>
+      <data key="d11">Hacettepe_Iktisat_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d12">1765286537</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Hacettepe Üniversitesi" target="İşletme Bölümü">
+      <data key="d7">1.0</data>
+      <data key="d8">Hacettepe University governs and manages its various departments, including the Department of Business Administration.</data>
+      <data key="d9">academic governance,university department</data>
+      <data key="d10">chunk-14ac86eb0d95052192256382f4b0ca4d</data>
+      <data key="d11">Hacettepe_Isletme_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d12">1765286538</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Hacettepe Üniversitesi" target="Ders Geçme Ölçütleri">
+      <data key="d7">1.0</data>
+      <data key="d8">Hacettepe University sets and enforces course passing criteria for all its departments, including the Department of Business Administration.</data>
+      <data key="d9">academic standards,university policy</data>
+      <data key="d10">chunk-14ac86eb0d95052192256382f4b0ca4d</data>
+      <data key="d11">Hacettepe_Isletme_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d12">1765286539</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Hacettepe Üniversitesi" target="Psikoloji Bölümü">
+      <data key="d7">1.0</data>
+      <data key="d8">The Psychology Department is located within Hacettepe University.</data>
+      <data key="d9">department location,university institution</data>
+      <data key="d10">chunk-01f834e4cde6e65bd465a374d56610f6</data>
+      <data key="d11">Hacettepe_Psikoloji_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d12">1765286700</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Hacettepe Üniversitesi" target="Kalite Güvence Komisyonu">
+      <data key="d7">1.0</data>
+      <data key="d8">The Quality Assurance Commission at Hacettepe University is responsible for ensuring that the institution adheres to established quality standards.</data>
+      <data key="d9">quality control,university management</data>
+      <data key="d10">chunk-178dfac6a54a061983550e24544941f3</data>
+      <data key="d11">hacettepe.txt</data>
+      <data key="d12">1765286892</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Hacettepe Üniversitesi" target="Tüm Fakülteler">
+      <data key="d7">1.0</data>
+      <data key="d8">All faculties within Hacettepe University are responsible for reporting to the university administration on an annual basis regarding program and curriculum changes.</data>
+      <data key="d9">faculty involvement,university structure</data>
+      <data key="d10">chunk-178dfac6a54a061983550e24544941f3</data>
+      <data key="d11">hacettepe.txt</data>
+      <data key="d12">1765286893</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Hacettepe Üniversitesi" target="Akademik Takvim">
+      <data key="d7">1.0</data>
+      <data key="d8">Hacettepe University's Academic Calendar outlines key dates and deadlines for various academic activities.</data>
+      <data key="d9">scheduling,university activities</data>
+      <data key="d10">chunk-178dfac6a54a061983550e24544941f3</data>
+      <data key="d11">hacettepe.txt</data>
+      <data key="d12">1765286893</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Hacettepe Üniversitesi" target="Mühendislik Fakültesi">
+      <data key="d7">1.0</data>
+      <data key="d8">The Faculty of Engineering is part of Hacettepe University.</data>
+      <data key="d9">educational institution,parent-child relationship</data>
+      <data key="d10">chunk-e5024abcab84fdfd5820bbe3c704f38e</data>
+      <data key="d11">Ozel_Kanun_Fakulte_Muhendislik_LabGuvenligi.txt</data>
+      <data key="d12">1765287096</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Hacettepe Üniversitesi" target="Tıp Fakültesi">
+      <data key="d7">2.0</data>
+      <data key="d8">Hacettepe Üniversitesi is the parent university of Tıp Fakültesi.&lt;SEP&gt;Tıp Fakültesi is an integral part of Hacettepe Üniversitesi.</data>
+      <data key="d9">affiliation,education,faculty-university relationship,university-faculty relationship</data>
+      <data key="d10">chunk-165bba9b32ac38693476835d6cee7c29</data>
+      <data key="d11">Ozel_Kanun_Fakulte_Tip_StajYonetmeligi.txt</data>
+      <data key="d12">1765287249</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Hacettepe Üniversitesi" target="657 sayılı Devlet Memurları Kanunu">
+      <data key="d7">1.0</data>
+      <data key="d8">The employment of academic staff at Hacettepe Üniversitesi is regulated by the 657 sayılı Devlet Memurları Kanunu.</data>
+      <data key="d9">governance,regulation</data>
+      <data key="d10">chunk-12e577a2f6c0a6830495f85343b70c78</data>
+      <data key="d11">Ozel_Kanun_Uni_Hacettepe_657AkademikIstihdam.txt</data>
+      <data key="d12">1765287250</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Hacettepe Üniversitesi" target="Akademik Personel İstihdam Esasları">
+      <data key="d7">2.0</data>
+      <data key="d8">The Akademik Personel İstihdam Esasları provide guidelines for the employment of academic staff at Hacettepe Üniversitesi.</data>
+      <data key="d9">academic personnel management,policy</data>
+      <data key="d10">chunk-12e577a2f6c0a6830495f85343b70c78</data>
+      <data key="d11">Ozel_Kanun_Uni_Hacettepe_657AkademikIstihdam.txt</data>
+      <data key="d12">1765287250</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Hacettepe Üniversitesi" target="Yükseköğretim Kurulu Kanunları">
+      <data key="d7">2.0</data>
+      <data key="d8">Hacettepe Üniversitesi is subject to the laws and regulations outlined in the Yükseköğretim Kurulu Kanunları.&lt;SEP&gt;The employment of academic staff at Hacettepe Üniversitesi is subject to the laws and regulations outlined in the Yükseköğretim Kurulu Kanunları.</data>
+      <data key="d9">governance,regulation,university regulation</data>
+      <data key="d10">chunk-12e577a2f6c0a6830495f85343b70c78</data>
+      <data key="d11">Ozel_Kanun_Uni_Hacettepe_657AkademikIstihdam.txt</data>
+      <data key="d12">1765287251</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Hacettepe Üniversitesi" target="YÖK çerçeve yönetmeliği">
+      <data key="d7">1.0</data>
+      <data key="d8">The YÖK çerçeve yönetmeliği provides guidelines for the employment of academic staff at Hacettepe Üniversitesi.</data>
+      <data key="d9">academic personnel management,policy</data>
+      <data key="d10">chunk-12e577a2f6c0a6830495f85343b70c78</data>
+      <data key="d11">Ozel_Kanun_Uni_Hacettepe_657AkademikIstihdam.txt</data>
+      <data key="d12">1765287327</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Hacettepe Üniversitesi" target="YÖK_Kalite_Güvencesi_Yönergesi">
+      <data key="d7">1.0</data>
+      <data key="d8">The Hacettepe Üniversitesi complies with the YÖK_Kalite_Güvencesi_Yönergesi.</data>
+      <data key="d9">quality assurance,regulation adherence</data>
+      <data key="d10">chunk-2718d8e7b445b5ac5317aecfcf979db4</data>
+      <data key="d11">Ozel_Kanun_Uni_Hacettepe_KaliteGuvence.txt</data>
+      <data key="d12">1765287410</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Hacettepe Üniversitesi" target="Hacettepe Kurumsal Kalite Güvence Çerçevesi">
+      <data key="d7">1.0</data>
+      <data key="d8">The Hacettepe Kurumsal Kalite Güvence Çerçevesi is a quality framework implemented by the Hacettepe Üniversitesi.</data>
+      <data key="d9">quality framework,university implementation</data>
+      <data key="d10">chunk-2718d8e7b445b5ac5317aecfcf979db4</data>
+      <data key="d11">Ozel_Kanun_Uni_Hacettepe_KaliteGuvence.txt</data>
+      <data key="d12">1765287460</data>
+      <data key="d13" />
+    </edge>
+    <edge source="İktisat Bölümü öğrencileri" target="seminer dersleri">
+      <data key="d7">1.0</data>
+      <data key="d8">The students of the Department of Economics are required to complete seminar courses as part of their academic program.</data>
+      <data key="d9">academic requirement,student-coursework</data>
+      <data key="d10">chunk-5401104e1cc87fdcc564cb1d91814621</data>
+      <data key="d11">Hacettepe_Iktisat_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d12">1765286538</data>
+      <data key="d13" />
+    </edge>
+    <edge source="İktisat Bölümü öğrencileri" target="ara sınavlar ve final sınavları">
+      <data key="d7">1.0</data>
+      <data key="d8">The mid-term and final exams for the Department of Economics students are conducted according to the university's central examination regulations.</data>
+      <data key="d9">assessment,exams-students</data>
+      <data key="d10">chunk-5401104e1cc87fdcc564cb1d91814621</data>
+      <data key="d11">Hacettepe_Iktisat_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d12">1765286539</data>
+      <data key="d13" />
+    </edge>
+    <edge source="İşletme Bölümü" target="Proje Sunumları">
+      <data key="d7">1.0</data>
+      <data key="d8">The Department of Business Administration requires students to present their projects as part of the program.</data>
+      <data key="d9">academic requirement,student presentation</data>
+      <data key="d10">chunk-14ac86eb0d95052192256382f4b0ca4d</data>
+      <data key="d11">Hacettepe_Isletme_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d12">1765286537</data>
+      <data key="d13" />
+    </edge>
+    <edge source="seminer dersleri" target="araştırma makalesi">
+      <data key="d7">2.0</data>
+      <data key="d8">The seminar courses require students to prepare an original research paper as part of their academic project.&lt;SEP&gt;The original research paper is a key component of the seminar courses for the students of the Department of Economics.</data>
+      <data key="d9">academic project,academic project-coursework,coursework-research paper,research paper requirement</data>
+      <data key="d10">chunk-5401104e1cc87fdcc564cb1d91814621</data>
+      <data key="d11">Hacettepe_Iktisat_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d12">1765286539</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Psikoloji Bölümü İç Düzenleme Metni" target="Psikoloji Bölümü">
+      <data key="d7">1.0</data>
+      <data key="d8">This document outlines the internal regulations of the Psychology Department.</data>
+      <data key="d9">department regulations,document content</data>
+      <data key="d10">chunk-01f834e4cde6e65bd465a374d56610f6</data>
+      <data key="d11">Hacettepe_Psikoloji_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d12">1765286699</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Psikoloji Bölümü İç Düzenleme Metni" target="Anayasa">
+      <data key="d7">1.0</data>
+      <data key="d8">This document reflects the regulatory framework outlined in Anayasa governing the Psychology Department's internal regulations.</data>
+      <data key="d9">regulatory framework,university operations</data>
+      <data key="d10">chunk-01f834e4cde6e65bd465a374d56610f6</data>
+      <data key="d11">Hacettepe_Psikoloji_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d12">1765286701</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Psikoloji Bölümü İç Düzenleme Metni" target="research proyectos">
+      <data key="d7">1.0</data>
+      <data key="d8">This document outlines the regulations for conducting research in the Psychology Department.</data>
+      <data key="d9">document content,research requirements</data>
+      <data key="d10">chunk-01f834e4cde6e65bd465a374d56610f6</data>
+      <data key="d11">Hacettepe_Psikoloji_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d12">1765286703</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Sağlık Bilimleri Fakültesi" target="Klinik Eğitim">
+      <data key="d7">1.0</data>
+      <data key="d8">The department of health sciences implements clinical training processes for its students.</data>
+      <data key="d9">organization implementation,training process</data>
+      <data key="d10">chunk-032f5071d0e5243079508ae6f7039490</data>
+      <data key="d11">Hacettepe_Saglik_Bilimleri_Fakultesi_Yonerge.txt</data>
+      <data key="d12">1765286699</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Sağlık Bilimleri Fakültesi" target="Tüm Bölümlerin Öğrencileri">
+      <data key="d7">1.0</data>
+      <data key="d8">All students from various departments are affiliated with the department of health sciences.</data>
+      <data key="d9">faculty responsibility,student affiliation</data>
+      <data key="d10">chunk-032f5071d0e5243079508ae6f7039490</data>
+      <data key="d11">Hacettepe_Saglik_Bilimleri_Fakultesi_Yonerge.txt</data>
+      <data key="d12">1765286702</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Sağlık Bilimleri Fakültesi" target="Hacettepe-SBF-100">
+      <data key="d7">1.0</data>
+      <data key="d8">The department of health sciences faculty implements this regulation as indicated by Hacettepe-SBF-100.</data>
+      <data key="d9">document association,organization implementation</data>
+      <data key="d10">chunk-032f5071d0e5243079508ae6f7039490</data>
+      <data key="d11">Hacettepe_Saglik_Bilimleri_Fakultesi_Yonerge.txt</data>
+      <data key="d12">1765286702</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Klinik Eğitim" target="Dem">
+      <data key="d7">1.0</data>
+      <data key="d8">Students must participate in clinical training as a requirement for their degree.</data>
+      <data key="d9">requirement,training process</data>
+      <data key="d10">chunk-032f5071d0e5243079508ae6f7039490</data>
+      <data key="d11">Hacettepe_Saglik_Bilimleri_Fakultesi_Yonerge.txt</data>
+      <data key="d12">1765286701</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Uygulamalı Dersler" target="Dönem İçinde">
+      <data key="d7">1.0</data>
+      <data key="d8">Students participate in applied lessons throughout the semester.</data>
+      <data key="d9">lesson format,timing</data>
+      <data key="d10">chunk-032f5071d0e5243079508ae6f7039490</data>
+      <data key="d11">Hacettepe_Saglik_Bilimleri_Fakultesi_Yonerge.txt</data>
+      <data key="d12">1765286700</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Staj Esasları" target="Tüm Bölümlerin Öğrencileri">
+      <data key="d7">1.0</data>
+      <data key="d8">All students from various departments are subject to the internship guidelines.</data>
+      <data key="d9">internship guidelines,student affiliation</data>
+      <data key="d10">chunk-032f5071d0e5243079508ae6f7039490</data>
+      <data key="d11">Hacettepe_Saglik_Bilimleri_Fakultesi_Yonerge.txt</data>
+      <data key="d12">1765286700</data>
+      <data key="d13" />
+    </edge>
+    <edge source="ANAYASA" target="Tarih Bölümü">
+      <data key="d7">1.0</data>
+      <data key="d8">The Department of History is part of the ANAYASA (Constitution Department) at Hacettepe University.</data>
+      <data key="d9">department relationship,governing body</data>
+      <data key="d10">chunk-5115662827ce22b026b9d9c87eb1a801</data>
+      <data key="d11">Hacettepe_Tarih_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d12">1765286890</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Tarih Bölümü" target="HACETTEPE-EDB-HIST-302">
+      <data key="d7">1.0</data>
+      <data key="d8">The Department of History is responsible for establishing and enforcing the academic policies outlined in the document HACETTEPE-EDB-HIST-302.</data>
+      <data key="d9">academic policies,department relationship</data>
+      <data key="d10">chunk-5115662827ce22b026b9d9c87eb1a801</data>
+      <data key="d11">Hacettepe_Tarih_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d12">1765286889</data>
+      <data key="d13" />
+    </edge>
+    <edge source="HACETTEPE-EDB-HIST-302" target="Tarih Bölümü Kurulu 2023">
+      <data key="d7">1.0</data>
+      <data key="d8">The document HACETTEPE-EDB-HIST-302 was created as a result of the 2023 Meeting of the Department of History.</data>
+      <data key="d9">document creation,meeting resolution</data>
+      <data key="d10">chunk-5115662827ce22b026b9d9c87eb1a801</data>
+      <data key="d11">Hacettepe_Tarih_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d12">1765286890</data>
+      <data key="d13" />
+    </edge>
+    <edge source="HACETTEPE-EDB-HIST-302" target="Üniversitenin Bilimsel Etik İlkeleri">
+      <data key="d7">1.0</data>
+      <data key="d8">The document HACETTEPE-EDB-HIST-302 emphasizes the importance of adhering to the university's scientific ethics rules for archival work.</data>
+      <data key="d9">academic integrity,document relevance</data>
+      <data key="d10">chunk-5115662827ce22b026b9d9c87eb1a801</data>
+      <data key="d11">Hacettepe_Tarih_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d12">1765286892</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Tarih Bölümü Kurulu 2023" target="Arşiv Çalışmaları">
+      <data key="d7">1.0</data>
+      <data key="d8">The 2023 Meeting of the Department of History established guidelines for archival studies based on the university's scientific ethics rules.</data>
+      <data key="d9">archival standards,meeting outcome</data>
+      <data key="d10">chunk-5115662827ce22b026b9d9c87eb1a801</data>
+      <data key="d11">Hacettepe_Tarih_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d12">1765286889</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Arşiv Çalışmaları" target="Üniversitenin Bilimsel Etik İlkeleri">
+      <data key="d7">1.0</data>
+      <data key="d8">Arşiv studies must adhere to the university's scientific ethics rules for academic integrity and credibility.</data>
+      <data key="d9">archival studies,scientific ethics</data>
+      <data key="d10">chunk-5115662827ce22b026b9d9c87eb1a801</data>
+      <data key="d11">Hacettepe_Tarih_Bolumu_Duzenlemeleri.txt</data>
+      <data key="d12">1765286890</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Akademik Takvim" target="Program Düzenleme">
+      <data key="d7">1.0</data>
+      <data key="d8">The Academic Calendar serves as a tool to organize and schedule academic activities within Hacettepe University's programs.</data>
+      <data key="d9">academic planning,scheduling</data>
+      <data key="d10">chunk-178dfac6a54a061983550e24544941f3</data>
+      <data key="d11">hacettepe.txt</data>
+      <data key="d12">1765286890</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Yükseköğretim Kurulu" target="universities">
+      <data key="d7">1.0</data>
+      <data key="d8">Yükseköğretim Kurulu regulates universities in terms of academic and administrative structures.</data>
+      <data key="d9">accreditation,organization-university relationship</data>
+      <data key="d10">chunk-e05bb3a49124cede3cdc81e97398a0f8</data>
+      <data key="d11">yükseköğretimkurumu.txt</data>
+      <data key="d12">1765287460</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Hacettepe Üniversitesi Mühendislik Fakültesi" target="Mühendislik Fakültesi Öğretim ve Yapılanma Yönergesi">
+      <data key="d7">2.0</data>
+      <data key="d8">This regulation applies to Hacettepe Üniversitesi Mühendislik Fakültesi.&lt;SEP&gt;Hacettepe Üniversitesi Mühendislik Fakültesi issues this regulation.</data>
+      <data key="d9">document creation,faculty authority,faculty regulation,regulation application</data>
+      <data key="d10">chunk-88071a7f4b538a317089e9404c7fbfd1</data>
+      <data key="d11">mühendislikfak.txt</data>
+      <data key="d12">1765287097</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Mühendislik Fakültesi Öğretim ve Yapılanma Yönergesi" target="Laboratuvarlar">
+      <data key="d7">1.0</data>
+      <data key="d8">Laboratuvarların güvenlik ve bakım standartlarına uygun denetim raporu düzenlemesi is a requirement for laboratories in the Mühendislik Fakültesi Öğretim ve Yapılanma Yönergesi.</data>
+      <data key="d9">faculty document,laboratory regulation</data>
+      <data key="d10">chunk-88071a7f4b538a317089e9404c7fbfd1</data>
+      <data key="d11">mühendislikfak.txt</data>
+      <data key="d12">1765287098</data>
+      <data key="d13" />
+    </edge>
+    <edge source="hacettepe_muhendislik_fakultesi_kurul_2023" target="Bölümler">
+      <data key="d7">1.0</data>
+      <data key="d8">Bölümlerin ders planı güncellemelerini yılda en az bir kez Fakülte Kuruluna sunması is a requirement for departments in the hacettepe_muhendislik_fakultesi_kurul_2023 document.</data>
+      <data key="d9">committee document,department regulation</data>
+      <data key="d10">chunk-88071a7f4b538a317089e9404c7fbfd1</data>
+      <data key="d11">mühendislikfak.txt</data>
+      <data key="d12">1765287097</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Mühendislik Fakültesi" target="Zorunlu Temel Laboratuvar Güvenliği Eğitimi">
+      <data key="d7">1.0</data>
+      <data key="d8">The mandatory basic laboratory safety training is organized by the Faculty of Engineering for all students who work with chemicals.</data>
+      <data key="d9">faculty participation,training program</data>
+      <data key="d10">chunk-e5024abcab84fdfd5820bbe3c704f38e</data>
+      <data key="d11">Ozel_Kanun_Fakulte_Muhendislik_LabGuvenligi.txt</data>
+      <data key="d12">1765287098</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Mühendislik Fakültesi" target="Laboratuvar Güvenliği ve Zorunlu Eğitim Esasları">
+      <data key="d7">1.0</data>
+      <data key="d8">The Faculty of Engineering is responsible for implementing the laboratory safety regulations outlined in this document.</data>
+      <data key="d9">policy implementation,regulation application</data>
+      <data key="d10">chunk-e5024abcab84fdfd5820bbe3c704f38e</data>
+      <data key="d11">Ozel_Kanun_Fakulte_Muhendislik_LabGuvenligi.txt</data>
+      <data key="d12">1765287099</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Üniversite_Güvenlik_Yönergesi" target="Laboratuvar Güvenliği ve Zorunlu Eğitim Esasları">
+      <data key="d7">1.0</data>
+      <data key="d8">This document outlines safety protocols for laboratory use, which are covered in the broader university security policy.</data>
+      <data key="d9">related documents,security guidelines</data>
+      <data key="d10">chunk-e5024abcab84fdfd5820bbe3c704f38e</data>
+      <data key="d11">Ozel_Kanun_Fakulte_Muhendislik_LabGuvenligi.txt</data>
+      <data key="d12">1765287096</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Laboratuvar Güvenliği ve Zorunlu Eğitim Esasları" target="Zorunlu Temel Laboratuvar Güvenliği Eğitimi">
+      <data key="d7">1.0</data>
+      <data key="d8">The training program is based on the regulatory requirements outlined in this document.</data>
+      <data key="d9">regulation implementation,training program</data>
+      <data key="d10">chunk-e5024abcab84fdfd5820bbe3c704f38e</data>
+      <data key="d11">Ozel_Kanun_Fakulte_Muhendislik_LabGuvenligi.txt</data>
+      <data key="d12">1765287097</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Bölüm Laboratuvar Sorumluları" target="Akil Tesisler">
+      <data key="d7">1.0</data>
+      <data key="d8">The department laboratory administrators are responsible for the maintenance and upkeep of emergency equipment and facilities in their respective departments.</data>
+      <data key="d9">emergency preparedness,maintenance responsibility</data>
+      <data key="d10">chunk-e5024abcab84fdfd5820bbe3c704f38e</data>
+      <data key="d11">Ozel_Kanun_Fakulte_Muhendislik_LabGuvenligi.txt</data>
+      <data key="d12">1765287096</data>
+      <data key="d13" />
+    </edge>
+    <edge source="yeni bölüm açma ölçütleri" target="Bölümler">
+      <data key="d7">1.0</data>
+      <data key="d8">Bölümlerin yeni bölüm açılış taleplerinde asgari olarak 5 tam zamanlı öğretim üyesi bulunması refers to the criteria for departments when opening new departments.</data>
+      <data key="d9">department criteria,new department opening</data>
+      <data key="d10">chunk-88071a7f4b538a317089e9404c7fbfd1</data>
+      <data key="d11">mühendislikfak.txt</data>
+      <data key="d12">1765287098</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Tıp Fakültesi" target="staj">
+      <data key="d7">1.0</data>
+      <data key="d8">The staj concept is integral to the educational process at Tıp Fakültesi.</data>
+      <data key="d9">education,faculty-concept relationship</data>
+      <data key="d10">chunk-165bba9b32ac38693476835d6cee7c29</data>
+      <data key="d11">Ozel_Kanun_Fakulte_Tip_StajYonetmeligi.txt</data>
+      <data key="d12">1765287249</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Üniversite_Ic_Staj_Yönergesi" target="Tıp Fakültesi Zorunlu Staj Uygulama Yönetmeliği">
+      <data key="d7">2.0</data>
+      <data key="d8">The Tıp Fakültesi Zorunlu Staj Uygulama Yönetmeliği is a specific policy document built upon the Üniversite_Ic_Staj_Yönergesi.&lt;SEP&gt;The Üniversite_Ic_Staj_Yönergesi is a policy document that serves as the foundation for specific faculty regulations like the Tıp Fakültesi Zorunlu Staj Uygulama Yönetmeliği.</data>
+      <data key="d9">policy-document relationship,regulation</data>
+      <data key="d10">chunk-165bba9b32ac38693476835d6cee7c29</data>
+      <data key="d11">Ozel_Kanun_Fakulte_Tip_StajYonetmeligi.txt</data>
+      <data key="d12">1765287249</data>
+      <data key="d13" />
+    </edge>
+    <edge source="657 sayılı Devlet Memurları Kanunu" target="Akademik Personel İstihdam Esasları">
+      <data key="d7">1.0</data>
+      <data key="d8">The Akademik Personel İstihdam Esasları are regulated by the 657 sayılı Devlet Memurları Kanunu.</data>
+      <data key="d9">governance,regulation</data>
+      <data key="d10">chunk-12e577a2f6c0a6830495f85343b70c78</data>
+      <data key="d11">Ozel_Kanun_Uni_Hacettepe_657AkademikIstihdam.txt</data>
+      <data key="d12">1765287251</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Hacettepe Kurumsal Kalite Güvence Çerçevesi" target="Eğitim programlarının dönemlik değerlendirilmesi zorunludur.">
+      <data key="d7">1.0</data>
+      <data key="d8">The evaluation of educational programs is mandatory according to the Hacettepe Kurumsal Kalite Güvence Çerçevesi.</data>
+      <data key="d9">academic requirement,framework implementation</data>
+      <data key="d10">chunk-2718d8e7b445b5ac5317aecfcf979db4</data>
+      <data key="d11">Ozel_Kanun_Uni_Hacettepe_KaliteGuvence.txt</data>
+      <data key="d12">1765287462</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Hacettepe Kurumsal Kalite Güvence Çerçevesi" target="Fakülte kalite komisyonu bulundurmakla yükümlüdür.">
+      <data key="d7">1.0</data>
+      <data key="d8">Each faculty must have a quality commission according to the Hacettepe Kurumsal Kalite Güvence Çerçevesi.</data>
+      <data key="d9">administrative requirement,framework implementation</data>
+      <data key="d10">chunk-2718d8e7b445b5ac5317aecfcf979db4</data>
+      <data key="d11">Ozel_Kanun_Uni_Hacettepe_KaliteGuvence.txt</data>
+      <data key="d12">1765287463</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Hacettepe Kurumsal Kalite Güvence Çerçevesi" target="Öğrenci geri bildirim raporları yılda iki kere toplanır.">
+      <data key="d7">1.0</data>
+      <data key="d8">Student feedback reports are held twice a year according to the Hacettepe Kurumsal Kalite Güvence Çerçevesi.</data>
+      <data key="d9">framework implementation,student feedback</data>
+      <data key="d10">chunk-2718d8e7b445b5ac5317aecfcf979db4</data>
+      <data key="d11">Ozel_Kanun_Uni_Hacettepe_KaliteGuvence.txt</data>
+      <data key="d12">1765287464</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Hacettepe Kurumsal Kalite Güvence Çerçevesi" target="Program çıktıları, YÖKAK standartlarıyla senkronize edilir.">
+      <data key="d7">1.0</data>
+      <data key="d8">The program outputs are synchronized with the YÖKAK standards according to the Hacettepe Kurumsal Kalite Güvence Çerçevesi.</data>
+      <data key="d9">academic requirement,framework implementation</data>
+      <data key="d10">chunk-2718d8e7b445b5ac5317aecfcf979db4</data>
+      <data key="d11">Ozel_Kanun_Uni_Hacettepe_KaliteGuvence.txt</data>
+      <data key="d12">1765287465</data>
+      <data key="d13" />
+    </edge>
+    <edge source="universities" target="program açma ve kapatma süreçleri">
+      <data key="d7">2.0</data>
+      <data key="d8">Universities follow specific procedures for opening and closing programs according to the regulations set by Yükseköğretim Kurulu.</data>
+      <data key="d9">program-opening-and-closing processes,program-opening-and-closing processes-university relationship,regulation-application</data>
+      <data key="d10">chunk-e05bb3a49124cede3cdc81e97398a0f8</data>
+      <data key="d11">yükseköğretimkurumu.txt</data>
+      <data key="d12">1765287462</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Kurul" target="Tüm Üniversiteler">
+      <data key="d7">2.0</data>
+      <data key="d8">Yükseköğretim Kurulu's regulations apply to all universities in Turkey.&lt;SEP&gt;All universities are subject to the regulations set by Yükseköğretim Kurulu.</data>
+      <data key="d9">regulation-application</data>
+      <data key="d10">chunk-e05bb3a49124cede3cdc81e97398a0f8</data>
+      <data key="d11">yükseköğretimkurumu.txt</data>
+      <data key="d12">1765287462</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Tüm Üniversiteler" target="minimum kadro standartları">
+      <data key="d7">1.0</data>
+      <data key="d8">Yükseköğretim Kurulu's regulations specify minimum staffing requirements for all universities in Turkey.</data>
+      <data key="d9">regulation-application,staffing requirements- university relationship</data>
+      <data key="d10">chunk-e05bb3a49124cede3cdc81e97398a0f8</data>
+      <data key="d11">yükseköğretimkurumu.txt</data>
+      <data key="d12">1765287463</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Tüm Üniversiteler" target="fiziksel altyapı standartları">
+      <data key="d7">1.0</data>
+      <data key="d8">Universities must meet the physical infrastructure standards set by Yükseköğretim Kurulu.</data>
+      <data key="d9">physical infrastructure standards- university relationship,regulation-application</data>
+      <data key="d10">chunk-e05bb3a49124cede3cdc81e97398a0f8</data>
+      <data key="d11">yükseköğretimkurumu.txt</data>
+      <data key="d12">1765287464</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Tüm Üniversiteler" target="öğretim planı standartları">
+      <data key="d7">1.0</data>
+      <data key="d8">Yükseköğretim Kurulu's regulations specify curriculum standards for all universities in Turkey.</data>
+      <data key="d9">curriculum standards- university relationship,regulation-application</data>
+      <data key="d10">chunk-e05bb3a49124cede3cdc81e97398a0f8</data>
+      <data key="d11">yükseköğretimkurumu.txt</data>
+      <data key="d12">1765287465</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Fakülte" target="Fakülte Araştırma Yöntemleri ve Etik Esasları">
+      <data key="d7">1.0</data>
+      <data key="d8">The Fakülte Araştırma Yöntemleri ve Etik Esasları document outlines research methods and ethics for the Fakülte.</data>
+      <data key="d9">document and organization,policy implementation</data>
+      <data key="d10">chunk-0ded6e614525a040db3a57de81d5a8a3</data>
+      <data key="d11">Ozel_Kanun_Fakulte_IIBF_ArastirmaYontemleriEsaslari.txt</data>
+      <data key="d12">1765287690</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Fakülte" target="Ekonometrik çalışma">
+      <data key="d7">1.0</data>
+      <data key="d8">Ekonometrik work is a type of research conducted within the Fakülte, emphasizing the importance of transparency in data sources.</data>
+      <data key="d9">method application,research activities</data>
+      <data key="d10">chunk-0ded6e614525a040db3a57de81d5a8a3</data>
+      <data key="d11">Ozel_Kanun_Fakulte_IIBF_ArastirmaYontemleriEsaslari.txt</data>
+      <data key="d12">1765287691</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Fakülte" target="Anket çalışmalarında katılımcı aydınlatma yükümlülüğü">
+      <data key="d7">1.0</data>
+      <data key="d8">In surveys, participants must be informed about their rights and obligations within the Fakülte's research framework.</data>
+      <data key="d9">participant requirements,research activities</data>
+      <data key="d10">chunk-0ded6e614525a040db3a57de81d5a8a3</data>
+      <data key="d11">Ozel_Kanun_Fakulte_IIBF_ArastirmaYontemleriEsaslari.txt</data>
+      <data key="d12">1765287692</data>
+      <data key="d13" />
+    </edge>
+    <edge source="Fakülte" target="Öğrenci lisans tezlerinde açık veri kullanımı">
+      <data key="d7">1.0</data>
+      <data key="d8">Students in the Fakülte are encouraged to use open data in their undergraduate theses.</data>
+      <data key="d9">data usage,student thesis</data>
+      <data key="d10">chunk-0ded6e614525a040db3a57de81d5a8a3</data>
+      <data key="d11">Ozel_Kanun_Fakulte_IIBF_ArastirmaYontemleriEsaslari.txt</data>
+      <data key="d12">1765287692</data>
+      <data key="d13" />
+    </edge>
+  </graph>
+</graphml>

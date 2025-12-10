@@ -1,0 +1,308 @@
+{
+  "doc-3f71a51c52164168ce28fdda1c0e5855": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-3f71a51c52164168ce28fdda1c0e5855"
+    ],
+    "content_summary": "=== METADATA ===\r\ndoc_id: HACETTEPE-MF-CS-101\r\ntitle: Bilgisayar Mühendisliği Bölümü İç Düzenlemeleri\r\nlevel: 4\r\npath: ANAYASA/YOK/HACETTEPE/FAKULTE-MUHENDISLIK/BOLUM-BILGISAYAR\r\njurisdiction: hacettepe\r\neffective_date: 2023-03-01\r\nsection_type: bölü...",
+    "content_length": 1069,
+    "created_at": "2025-12-09T13:13:11.472431+00:00",
+    "updated_at": "2025-12-09T13:14:56.990631+00:00",
+    "file_path": "bilgisayar.txt",
+    "track_id": "upload_20251209_161311_aa0a9cac",
+    "metadata": {
+      "processing_start_time": 1765285991,
+      "processing_end_time": 1765286096
+    }
+  },
+  "doc-16649cf90ebb35d015ac11b8b1e554dc": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-16649cf90ebb35d015ac11b8b1e554dc"
+    ],
+    "content_summary": "=== METADATA ===\r\ndoc_id: HACETTEPE-SBF-BD-202\r\ntitle: Beslenme ve Diyetetik Bölümü Akademik Kuralları\r\nlevel: 4\r\npath: ANAYASA/YOK/HACETTEPE/FAKULTE-SAGLIK/BOLUM-BESLENME\r\njurisdiction: hacettepe\r\neffective_date: 2023-02-12\r\nsection_type: bölüm_kura...",
+    "content_length": 588,
+    "created_at": "2025-12-09T13:13:11.505143+00:00",
+    "updated_at": "2025-12-09T13:17:22.052919+00:00",
+    "file_path": "Hacettepe_Beslenme_Diyetetik_Bolumu_Kurallari.txt",
+    "track_id": "upload_20251209_161311_0d0f1402",
+    "metadata": {
+      "processing_start_time": 1765286097,
+      "processing_end_time": 1765286242
+    }
+  },
+  "doc-03fb27afe403a1a228a11272eeadf554": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-03fb27afe403a1a228a11272eeadf554"
+    ],
+    "content_summary": "=== METADATA ===\r\ndoc_id: HACETTEPE-EDB-300\r\ntitle: Edebiyat Fakültesi Akademik Yönetmelik Esasları\r\nlevel: 3\r\npath: ANAYASA/YOK/HACETTEPE/FAKULTE-EDEBIYAT\r\njurisdiction: hacettepe\r\neffective_date: 2023-01-25\r\nsection_type: yönerge\r\npriority: 5\r\nsour...",
+    "content_length": 558,
+    "created_at": "2025-12-09T13:13:11.731195+00:00",
+    "updated_at": "2025-12-09T13:17:21.791452+00:00",
+    "file_path": "Hacettepe_Edebiyat_Fakultesi_Yonerge.txt",
+    "track_id": "upload_20251209_161311_dfdca338",
+    "metadata": {
+      "processing_start_time": 1765286097,
+      "processing_end_time": 1765286241
+    }
+  },
+  "doc-c35646b33216d1cd423aa783e7c56448": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-c35646b33216d1cd423aa783e7c56448"
+    ],
+    "content_summary": "=== METADATA ===\r\ndoc_id: HACETTEPE-SBF-FTR-201\r\ntitle: Fizyoterapi ve Rehabilitasyon Bölümü İç İşleyiş Kuralları\r\nlevel: 4\r\npath: ANAYASA/YOK/HACETTEPE/FAKULTE-SAGLIK/BOLUM-FIZYOTERAPI\r\njurisdiction: hacettepe\r\neffective_date: 2023-02-10\r\nsection_ty...",
+    "content_length": 587,
+    "created_at": "2025-12-09T13:13:11.748623+00:00",
+    "updated_at": "2025-12-09T13:20:20.875114+00:00",
+    "file_path": "Hacettepe_Fizyoterapi_Bolumu_Kurallari.txt",
+    "track_id": "upload_20251209_161311_a93a0c2a",
+    "metadata": {
+      "processing_start_time": 1765286241,
+      "processing_end_time": 1765286420
+    }
+  },
+  "doc-e44b9a9c5e6c61a47f478a062c5538a8": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-e44b9a9c5e6c61a47f478a062c5538a8"
+    ],
+    "content_summary": "=== METADATA ===\r\ndoc_id: HACETTEPE-IIBF-001\r\ntitle: İktisadi ve İdari Bilimler Fakültesi Akademik Yönergesi\r\nlevel: 3\r\npath: ANAYASA/YOK/HACETTEPE/FAKULTE-IIBF\r\njurisdiction: hacettepe\r\neffective_date: 2023-01-10\r\nsection_type: yönerge\r\npriority: 5\r...",
+    "content_length": 701,
+    "created_at": "2025-12-09T13:13:11.760738+00:00",
+    "updated_at": "2025-12-09T13:20:19.780213+00:00",
+    "file_path": "Hacettepe_Iktisadi_Idari_Bilimler_Fakultesi_Yonerge.txt",
+    "track_id": "upload_20251209_161311_dedfbef4",
+    "metadata": {
+      "processing_start_time": 1765286242,
+      "processing_end_time": 1765286419
+    }
+  },
+  "doc-5401104e1cc87fdcc564cb1d91814621": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-5401104e1cc87fdcc564cb1d91814621"
+    ],
+    "content_summary": "=== METADATA ===\r\ndoc_id: HACETTEPE-IIBF-ECON-010\r\ntitle: İktisat Bölümü İç Düzenleme Metni\r\nlevel: 4\r\npath: ANAYASA/YOK/HACETTEPE/FAKULTE-IIBF/BOLUM-IKTISAT\r\njurisdiction: hacettepe\r\neffective_date: 2023-04-05\r\nsection_type: bölüm_kuralları\r\npriorit...",
+    "content_length": 623,
+    "created_at": "2025-12-09T13:13:11.769778+00:00",
+    "updated_at": "2025-12-09T13:22:20.343244+00:00",
+    "file_path": "Hacettepe_Iktisat_Bolumu_Duzenlemeleri.txt",
+    "track_id": "upload_20251209_161311_e49800c0",
+    "metadata": {
+      "processing_start_time": 1765286419,
+      "processing_end_time": 1765286540
+    }
+  },
+  "doc-14ac86eb0d95052192256382f4b0ca4d": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-14ac86eb0d95052192256382f4b0ca4d"
+    ],
+    "content_summary": "=== METADATA ===\r\ndoc_id: HACETTEPE-IIBF-BUS-011\r\ntitle: İşletme Bölümü Akademik Kuralları\r\nlevel: 4\r\npath: ANAYASA/YOK/HACETTEPE/FAKULTE-IIBF/BOLUM-ISLETME\r\njurisdiction: hacettepe\r\neffective_date: 2023-03-22\r\nsection_type: bölüm_kuralları\r\npriority...",
+    "content_length": 587,
+    "created_at": "2025-12-09T13:13:11.774106+00:00",
+    "updated_at": "2025-12-09T13:22:20.626671+00:00",
+    "file_path": "Hacettepe_Isletme_Bolumu_Duzenlemeleri.txt",
+    "track_id": "upload_20251209_161311_300acc1d",
+    "metadata": {
+      "processing_start_time": 1765286420,
+      "processing_end_time": 1765286540
+    }
+  },
+  "doc-01f834e4cde6e65bd465a374d56610f6": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-01f834e4cde6e65bd465a374d56610f6"
+    ],
+    "content_summary": "=== METADATA ===\r\ndoc_id: HACETTEPE-EDB-PSY-301\r\ntitle: Psikoloji Bölümü İç Düzenleme Metni\r\nlevel: 4\r\npath: ANAYASA/YOK/HACETTEPE/FAKULTE-EDEBIYAT/BOLUM-PSIKOLOJI\r\njurisdiction: hacettepe\r\neffective_date: 2023-04-01\r\nsection_type: bölüm_kuralları\r\np...",
+    "content_length": 574,
+    "created_at": "2025-12-09T13:13:11.795331+00:00",
+    "updated_at": "2025-12-09T13:25:04.161115+00:00",
+    "file_path": "Hacettepe_Psikoloji_Bolumu_Duzenlemeleri.txt",
+    "track_id": "upload_20251209_161311_a16634be",
+    "metadata": {
+      "processing_start_time": 1765286540,
+      "processing_end_time": 1765286704
+    }
+  },
+  "doc-032f5071d0e5243079508ae6f7039490": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-032f5071d0e5243079508ae6f7039490"
+    ],
+    "content_summary": "=== METADATA ===\r\ndoc_id: HACETTEPE-SBF-100\r\ntitle: Sağlık Bilimleri Fakültesi Akademik Esaslar Yönergesi\r\nlevel: 3\r\npath: ANAYASA/YOK/HACETTEPE/FAKULTE-SAGLIK\r\njurisdiction: hacettepe\r\neffective_date: 2022-11-14\r\nsection_type: yönerge\r\npriority: 5\r\n...",
+    "content_length": 572,
+    "created_at": "2025-12-09T13:13:11.806619+00:00",
+    "updated_at": "2025-12-09T13:25:03.327452+00:00",
+    "file_path": "Hacettepe_Saglik_Bilimleri_Fakultesi_Yonerge.txt",
+    "track_id": "upload_20251209_161311_865fdf42",
+    "metadata": {
+      "processing_start_time": 1765286540,
+      "processing_end_time": 1765286703
+    }
+  },
+  "doc-5115662827ce22b026b9d9c87eb1a801": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-5115662827ce22b026b9d9c87eb1a801"
+    ],
+    "content_summary": "=== METADATA ===\r\ndoc_id: HACETTEPE-EDB-HIST-302\r\ntitle: Tarih Bölümü Akademik Esasları\r\nlevel: 4\r\npath: ANAYASA/YOK/HACETTEPE/FAKULTE-EDEBIYAT/BOLUM-TARIH\r\njurisdiction: hacettepe\r\neffective_date: 2023-04-03\r\nsection_type: bölüm_kuralları\r\npriority:...",
+    "content_length": 570,
+    "created_at": "2025-12-09T13:13:11.818213+00:00",
+    "updated_at": "2025-12-09T13:28:12.848402+00:00",
+    "file_path": "Hacettepe_Tarih_Bolumu_Duzenlemeleri.txt",
+    "track_id": "upload_20251209_161311_0bed64d0",
+    "metadata": {
+      "processing_start_time": 1765286703,
+      "processing_end_time": 1765286892
+    }
+  },
+  "doc-178dfac6a54a061983550e24544941f3": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-178dfac6a54a061983550e24544941f3"
+    ],
+    "content_summary": "=== METADATA ===\r\ndoc_id: HACETTEPE-010\r\ntitle: Hacettepe Üniversitesi Akademik Yapılanma Genelgesi\r\nlevel: 2\r\npath: ANAYASA/YOK/HACETTEPE\r\njurisdiction: hacettepe\r\neffective_date: 2022-09-01\r\nsection_type: genelge\r\npriority: 7\r\nsource: hacettepe_rek...",
+    "content_length": 876,
+    "created_at": "2025-12-09T13:13:11.828008+00:00",
+    "updated_at": "2025-12-09T13:28:14.365994+00:00",
+    "file_path": "hacettepe.txt",
+    "track_id": "upload_20251209_161311_c790249d",
+    "metadata": {
+      "processing_start_time": 1765286704,
+      "processing_end_time": 1765286894
+    }
+  },
+  "doc-88071a7f4b538a317089e9404c7fbfd1": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-88071a7f4b538a317089e9404c7fbfd1"
+    ],
+    "content_summary": "=== METADATA ===\r\ndoc_id: HACETTEPE-MF-003\r\ntitle: Mühendislik Fakültesi Öğretim ve Yapılanma Yönergesi\r\nlevel: 3\r\npath: ANAYASA/YOK/HACETTEPE/FAKULTE-MUHENDISLIK\r\njurisdiction: hacettepe\r\neffective_date: 2023-02-15\r\nsection_type: yönerge\r\npriority: ...",
+    "content_length": 1033,
+    "created_at": "2025-12-09T13:13:11.840302+00:00",
+    "updated_at": "2025-12-09T13:31:39.263570+00:00",
+    "file_path": "mühendislikfak.txt",
+    "track_id": "upload_20251209_161311_ac167b65",
+    "metadata": {
+      "processing_start_time": 1765286892,
+      "processing_end_time": 1765287099
+    }
+  },
+  "doc-e5024abcab84fdfd5820bbe3c704f38e": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-e5024abcab84fdfd5820bbe3c704f38e"
+    ],
+    "content_summary": "[METADATA]\r\nlayer: faculty-law\r\nuniversity: Hacettepe Üniversitesi\r\nfaculty: Mühendislik Fakültesi\r\nparent: Üniversite_Güvenlik_Yönergesi\r\nlaw_title: Laboratuvar Güvenliği ve Zorunlu Eğitim Esasları\r\nversion: 2021-Rev2\r\n\r\n[CONTENT]\r\nBu belge, mühendi...",
+    "content_length": 765,
+    "created_at": "2025-12-09T13:13:11.862629+00:00",
+    "updated_at": "2025-12-09T13:31:39.551903+00:00",
+    "file_path": "Ozel_Kanun_Fakulte_Muhendislik_LabGuvenligi.txt",
+    "track_id": "upload_20251209_161311_83f45124",
+    "metadata": {
+      "processing_start_time": 1765286954,
+      "processing_end_time": 1765287099
+    }
+  },
+  "doc-165bba9b32ac38693476835d6cee7c29": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-165bba9b32ac38693476835d6cee7c29"
+    ],
+    "content_summary": "[METADATA]\r\nlayer: faculty-law\r\nuniversity: Hacettepe Üniversitesi\r\nfaculty: Tıp Fakültesi\r\nparent: Üniversite_Ic_Staj_Yönergesi\r\nlaw_title: Tıp Fakültesi Zorunlu Staj Uygulama Yönetmeliği\r\nversion: 2024-Rev1\r\n\r\n[CONTENT]\r\nBu belge, Hacettepe Ünivers...",
+    "content_length": 776,
+    "created_at": "2025-12-09T13:13:11.872746+00:00",
+    "updated_at": "2025-12-09T13:34:10.139026+00:00",
+    "file_path": "Ozel_Kanun_Fakulte_Tip_StajYonetmeligi.txt",
+    "track_id": "upload_20251209_161311_446c688d",
+    "metadata": {
+      "processing_start_time": 1765287099,
+      "processing_end_time": 1765287250
+    }
+  },
+  "doc-12e577a2f6c0a6830495f85343b70c78": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-12e577a2f6c0a6830495f85343b70c78"
+    ],
+    "content_summary": "[METADATA]\r\nlayer: university-law\r\nuniversity: Hacettepe Üniversitesi\r\nparent: Yükseköğretim Kurulu Kanunları\r\nlaw_title: 657 Akademik İstihdam Uygulama Esasları\r\nversion: 2023-Rev2\r\n\r\n[CONTENT]\r\nBu belge, Hacettepe Üniversitesi'nde 657 sayılı Devlet...",
+    "content_length": 776,
+    "created_at": "2025-12-09T13:13:11.885106+00:00",
+    "updated_at": "2025-12-09T13:35:53.812010+00:00",
+    "file_path": "Ozel_Kanun_Uni_Hacettepe_657AkademikIstihdam.txt",
+    "track_id": "upload_20251209_161311_fc054c59",
+    "metadata": {
+      "processing_start_time": 1765287099,
+      "processing_end_time": 1765287353
+    }
+  },
+  "doc-2718d8e7b445b5ac5317aecfcf979db4": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-2718d8e7b445b5ac5317aecfcf979db4"
+    ],
+    "content_summary": "[METADATA]\r\nlayer: university-law\r\nuniversity: Hacettepe Üniversitesi\r\nparent: YÖK_Kalite_Güvencesi_Yönergesi\r\nlaw_title: Hacettepe Kurumsal Kalite Güvence Çerçevesi\r\nversion: 2022-Rev1\r\n\r\n[CONTENT]\r\nBu belge, Hacettepe Üniversitesi iç kalite güvence...",
+    "content_length": 636,
+    "created_at": "2025-12-09T13:13:11.897008+00:00",
+    "updated_at": "2025-12-09T13:37:45.621319+00:00",
+    "file_path": "Ozel_Kanun_Uni_Hacettepe_KaliteGuvence.txt",
+    "track_id": "upload_20251209_161311_e4291b36",
+    "metadata": {
+      "processing_start_time": 1765287250,
+      "processing_end_time": 1765287465
+    }
+  },
+  "doc-e05bb3a49124cede3cdc81e97398a0f8": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-e05bb3a49124cede3cdc81e97398a0f8"
+    ],
+    "content_summary": "=== METADATA ===\r\ndoc_id: YOK-001\r\ntitle: Yükseköğretim Kurulu Temel İlke ve Düzenlemeleri\r\nlevel: 1\r\npath: ANAYASA/YOK\r\njurisdiction: ulusal\r\neffective_date: 2020-07-01\r\nsection_type: kurul_kararı\r\npriority: 10\r\nsource: resmi_gazete_2020_07_01\r\npare...",
+    "content_length": 875,
+    "created_at": "2025-12-09T13:13:11.908803+00:00",
+    "updated_at": "2025-12-09T13:37:45.688979+00:00",
+    "file_path": "yükseköğretimkurumu.txt",
+    "track_id": "upload_20251209_161311_518329bc",
+    "metadata": {
+      "processing_start_time": 1765287354,
+      "processing_end_time": 1765287465
+    }
+  },
+  "doc-0ded6e614525a040db3a57de81d5a8a3": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-0ded6e614525a040db3a57de81d5a8a3"
+    ],
+    "content_summary": "[METADATA]\r\nlayer: faculty-law\r\nuniversity: Hacettepe Üniversitesi\r\nfaculty: İktisadi ve İdari Bilimler Fakültesi\r\nparent: Üniversite_Akademik_Standartlar\r\nlaw_title: Fakülte Araştırma Yöntemleri ve Etik Esasları\r\nversion: 2023-Rev3\r\n\r\n[CONTENT]\r\nBu ...",
+    "content_length": 752,
+    "created_at": "2025-12-09T13:39:40.442416+00:00",
+    "updated_at": "2025-12-09T13:41:32.542262+00:00",
+    "file_path": "Ozel_Kanun_Fakulte_IIBF_ArastirmaYontemleriEsaslari.txt",
+    "track_id": "upload_20251209_163940_5fea818b",
+    "metadata": {
+      "processing_start_time": 1765287580,
+      "processing_end_time": 1765287692
+    }
+  }
+}
